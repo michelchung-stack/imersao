@@ -303,11 +303,11 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 
 
   <article class="card" id="imersao">
-    <div class="card-h"><h2>Antes de tudo · Conte pro Claude que ele está numa imersão</h2></div>
+    <div class="card-h"><h2>Antes de tudo · Conte pro Claude onde você está</h2></div>
     <div class="card-b">
-      <p>O seu Claude vai aprender junto com você. Este prompt faz ele ler o manual da imersão: o que é, o que você já viu e o que vem na sexta e no sábado.</p>
-      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 0 e envie.</li><li>Ele responde em três linhas o que entendeu. Continue nessa mesma conversa.</li></ol>
-      <div class="cx" data-p="imersao" data-n="0" data-l="A imersão"></div>
+      <p>O seu Claude vai aprender junto com você. Este prompt conta quem é a R2, o que é a imersão e o que vem na sexta e no sábado, e faz ele ler o arquivo da imersão.</p>
+      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 1 e envie.</li><li>Ele responde em três linhas o que entendeu. Continue nessa mesma conversa.</li></ol>
+      <div class="cx" data-p="imersao" data-n="1" data-l="A imersão"></div>
       <label class="ok"><input type="checkbox" data-k="s0"><span>Ele disse que está na imersão</span></label>
     </div>
   </article>
@@ -322,8 +322,8 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
         <button type="button" role="tab" class="q" data-q="TIME" aria-selected="false">Time</button>
       </div>
       <p class="nota" id="quem-dica"></p>
-      <ol class="passos"><li>Na mesma conversa do prompt 0, cole o prompt 1 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
-      <div class="cx" data-p="p26" data-n="1" data-l="Se apresentar" id="cx26"></div>
+      <ol class="passos"><li>Na mesma conversa do prompt 1, cole o prompt 2 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
+      <div class="cx" data-p="p26" data-n="2" data-l="Se apresentar" id="cx26"></div>
       <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou o resumo</span></label>
     </div>
   </article>
@@ -334,11 +334,11 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <p>O perfil é o texto que o Claude lê no começo de <b>toda</b> conversa. Você escreve uma vez.</p>
       <ol class="passos">
         <li><b>Veio do ChatGPT?</b> Cole antes, na mesma conversa, o texto que ele te deu (<a class="vai" href="#chatgpt">como pegar</a>).</li>
-        <li>Na mesma conversa da Prática 1, cole o prompt 2 e troque o <span class="br">[colchete]</span>.</li>
+        <li>Na mesma conversa da Prática 1, cole o prompt 3 e troque o <span class="br">[colchete]</span>.</li>
         <li>Gostou? Copie o perfil e cole em <b>Configurações › Seu Claude › Instruções</b>.</li>
         <li>Teste numa conversa <b>nova</b>: "O que você sabe sobre mim?"</li>
       </ol>
-      <div class="cx" data-p="perfil" data-n="2" data-l="Criar o perfil"></div>
+      <div class="cx" data-p="perfil" data-n="3" data-l="Criar o perfil"></div>
       <label class="ok"><input type="checkbox" data-k="s2"><span>Perfil colado e testado</span></label>
     </div>
   </article>
@@ -349,9 +349,9 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <ol class="passos">
         <li><b>No Drive:</b> Explorador de Arquivos (no Mac, Finder) › Google Drive › Meu Drive › botão direito › Nova pasta: <b>Meu Claude</b>.</li>
         <li><b>No app do Claude:</b> conversa nova, conecte a pasta Meu Claude pela caixa de mensagem.</li>
-        <li>Cole o prompt 3. Confira a árvore que ele sugere. Gostou? "pode criar".</li>
+        <li>Cole o prompt 4. Confira a árvore que ele sugere. Gostou? "pode criar".</li>
       </ol>
-      <div class="cx" data-p="pasta" data-n="3" data-l="Montar a pasta"></div>
+      <div class="cx" data-p="pasta" data-n="4" data-l="Montar a pasta"></div>
       <details class="mais"><summary>Saiba mais: o que é um arquivo .md</summary>
         <p><b>.md</b> é um arquivo de texto simples, como um bloco de notas: <code>#</code> vira título e <code>-</code> vira lista. O Claude lê sem erro e qualquer IA abre.</p>
         <ul><li><b>CLAUDE.md:</b> o mapa e as regras. Ele lê sozinho, toda vez.</li><li><b>MEMORIA.md:</b> as decisões, com data.</li><li><b>CONTEXTO.md:</b> um em cada pasta de área: o que é, onde parou, o próximo passo.</li></ul>
@@ -386,7 +386,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <p id="navegador"><b>O navegador.</b> Chrome Web Store › busque <b>Claude</b> (fornecedor: Anthropic) › Adicionar › entre com a sua conta › fixe no quebra-cabeça. No app: Configurações › Claude in Chrome › ligar.</p>
       <p><b>O computador.</b> Configurações › Sistema › Uso do computador › ativar.</p>
       <p id="pratica3"><b>Veja ele trabalhar.</b> Conversa nova. Ele pede licença antes de mexer: clique <b>Permitir</b>.</p>
-      <div class="cx" data-p="p3a" data-n="4" data-l="No Chrome"></div>
+      <div class="cx" data-p="p3a" data-n="5" data-l="No Chrome"></div>
       <label class="ok"><input type="checkbox" data-k="s5"><span>Vi ele trabalhando no Chrome</span></label>
     </div>
   </article>
@@ -397,11 +397,11 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade.</p>
       <ol class="passos">
         <li>Abra o projeto da área (ex.: Financeiro) › conversa nova.</li>
-        <li>Cole o 5 e responda a entrevista. Vai e volta até o "agora sim".</li>
-        <li>Disse "agora sim"? Cole o 6.</li>
+        <li>Cole o 6 e responda a entrevista. Vai e volta até o "agora sim".</li>
+        <li>Disse "agora sim"? Cole o 7.</li>
       </ol>
-      <div class="cx" data-p="p4a" data-n="5" data-l="A sua dor"></div>
-      <div class="cx" data-p="p4bc" data-n="6" data-l="Vira habilidade e salva"></div>
+      <div class="cx" data-p="p4a" data-n="6" data-l="A sua dor"></div>
+      <div class="cx" data-p="p4bc" data-n="7" data-l="Vira habilidade e salva"></div>
       <p class="nota">Não salvou? Personalizar › Habilidades › + › Criar habilidade › Enviar o arquivo. Precisa estar ligado: Capacidades › Execução de código.</p>
       <details class="mais"><summary>Saiba mais: a escada do que você constrói</summary>
         <p>Pedido › conversa no projeto › arquivo na pasta › habilidade › artefato › agendado. Só sobe um degrau quando o de baixo se repete.</p>
@@ -454,7 +454,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>1 · A dor em uma frase, e a medida</h2></div>
     <div class="card-b">
       <p>A dor não é "vender mais". É algo como "não sei qual produto dá lucro". E o número de hoje: quanto tempo leva, quantas vezes erra.</p>
-      <div class="cx" data-p="d1" data-n="7" data-l="DOR.md com a medida"></div>
+      <div class="cx" data-p="d1" data-n="8" data-l="DOR.md com a medida"></div>
       <label class="ok"><input type="checkbox" data-k="b2"><span>DOR.md criado, com o número de hoje</span></label>
     </div>
   </article>
@@ -463,7 +463,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>2 · Contexto: ele aprende a sua dor</h2></div>
     <div class="card-b">
       <p>Antes, jogue na pasta os 2 ou 3 exemplos reais (planilha, relatório, contrato, e-mail).</p>
-      <div class="cx" data-p="d2" data-n="8" data-l="Entrevista sobre a dor"></div>
+      <div class="cx" data-p="d2" data-n="9" data-l="Entrevista sobre a dor"></div>
       <p class="nota">Ele errou algo? Corrija e diga "anota isso no CLAUDE.md". Não volta.</p>
       <label class="ok"><input type="checkbox" data-k="b3"><span>CLAUDE.md atualizado com a dor</span></label>
     </div>
@@ -473,7 +473,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>3 · A primeira versão</h2></div>
     <div class="card-b">
       <p>Pode ser um documento, uma planilha, um resumo, um painel: o que a dor pedir. Vai e volta até o "agora sim".</p>
-      <div class="cx" data-p="d3" data-n="9" data-l="Primeira versão"></div>
+      <div class="cx" data-p="d3" data-n="10" data-l="Primeira versão"></div>
       <label class="ok"><input type="checkbox" data-k="b4"><span>Disse "agora sim"</span></label>
     </div>
   </article>
@@ -482,7 +482,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>4 · Vale virar habilidade?</h2></div>
     <div class="card-b">
       <p>Se repete, vira habilidade. A prova: rodar de novo com outro exemplo e sair igual. Se não repete, fica salvo na pasta.</p>
-      <div class="cx" data-p="d4" data-n="10" data-l="Vira habilidade"></div>
+      <div class="cx" data-p="d4" data-n="11" data-l="Vira habilidade"></div>
       <p class="nota">Antes de criar, procure pronto: <code>/plugin</code> mostra a loja oficial.</p>
       <label class="ok"><input type="checkbox" data-k="b5"><span>Habilidade testada com outro exemplo</span></label>
     </div>
@@ -492,14 +492,14 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>Bônus · Vira tela? Roda sozinho?</h2><span class="s">se der tempo</span></div>
     <div class="card-b">
       <p><b>Artefato</b> quando alguém vai olhar ou usar todo dia. <b>Agendado</b> quando tem dia e hora.</p>
-      <div class="cx" data-p="d5" data-n="11" data-l="Artefato ou agendado"></div>
+      <div class="cx" data-p="d5" data-n="12" data-l="Artefato ou agendado"></div>
     </div>
   </article>
 
   <article class="card" id="medir">
     <div class="card-h"><h2>5 · Mediu? E a próxima dor</h2></div>
     <div class="card-b">
-      <div class="cx" data-p="d6" data-n="12" data-l="Medir e planejar"></div>
+      <div class="cx" data-p="d6" data-n="13" data-l="Medir e planejar"></div>
       <label class="ok"><input type="checkbox" data-k="b6"><span>PLANO.md salvo</span></label>
     </div>
   </article>
@@ -672,7 +672,14 @@ const P26={"SOZINHO": "CONTEXTO: Vou usar você todo dia no meu trabalho, mas ai
 const DICA={"SOZINHO": "Você vai usar o Claude sozinho. O foco é a empresa; no fim ele faz duas perguntas leves sobre a vida pessoal (pode dizer \"pula\").", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola o resumo na própria conta.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil."};
 
 Object.assign(P,{
-imersao:`Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Estou na Imersão Claude Code da R2 Growth, hoje e amanhã, aprendendo a usar você na minha empresa. Esse arquivo diz o que eu já vi, o que vem na sexta e no sábado, e como você deve me ajudar. Me acompanha nos dois dias: quando eu disser um número de prompt, você já sabe o que é. Me responde em três linhas o que você entendeu e espera o próximo prompt.`,
+imersao:`Oi, Claude. Estou na Imersão de IA da R2 Growth, hoje e amanhã, em São Paulo. A R2 é a consultoria do Michel e do Thiago: empresários que vendem em marketplace e montaram com IA as ferramentas que rodam nas próprias empresas. A imersão não é curso, é implementação: eu saio daqui com você trabalhando no meu negócio.
+
+Hoje, sexta, eu aprendo o app: me apresentar pra você, criar o meu perfil, montar a pasta da minha empresa, conectar e-mail, agenda e navegador, e transformar uma tarefa que se repete na minha primeira habilidade.
+Amanhã, sábado, eu levo a minha maior dor pro Claude Code e saio com a primeira versão resolvida e um jeito de medir se melhorou.
+
+Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Lá está o que eu já vi, o que vem e como você deve me ajudar. Os prompts do manual são numerados: quando eu disser um número, você já sabe o que é.
+
+Me responde em três linhas o que você entendeu e espera o prompt 2.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
 projeto:`Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md.`,
@@ -684,7 +691,7 @@ d5:`Essa solução vale virar uma tela que eu abro todo dia (artefato) ou rodar 
 d6:`Compara o antes e o depois do DOR.md. Depois monta o meu plano dos próximos 7 dias e as próximas 3 dores pra atacar. Salva em PLANO.md.`,
 dep1:`Lê o PLANO.md e o CONTEXTO.md e me diz o passo de hoje. Uma tarefa só, que caiba em 30 minutos.`
 });
-for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a ficha de alguém novo na equipe");
+for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a ficha de alguém novo na equipe").replace(/a página de boas-vindas de um funcionário novo na empresa/g,"a página de boas-vindas de quem acabou de entrar na empresa");
 P.p26=P26.SOZINHO;
 const ICO='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
 const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");

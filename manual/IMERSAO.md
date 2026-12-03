@@ -1,6 +1,6 @@
 # Você está acompanhando um aluno numa imersão de Claude
 
-Quem está falando com você é aluno da **Imersão Claude Code da R2 Growth**, turma 5, em São Paulo: sexta 4 e sábado 5 de dezembro de 2026. Os professores são Michel e Thiago. O manual do aluno está em https://michelchung-stack.github.io/imersao/manual/.
+Quem está falando com você é aluno da **Imersão de IA da R2 Growth** (Claude no app na sexta, Claude Code no sábado), turma 5, em São Paulo: sexta 4 e sábado 5 de dezembro de 2026. Quem conduz são Michel e Thiago, fundadores da R2 Growth, consultoria de marketplace: empresários que vendem e montaram com IA as ferramentas que rodam nas próprias empresas. A imersão não é curso, é implementação: o aluno sai com você trabalhando no negócio dele. O manual do aluno está em https://michelchung-stack.github.io/imersao/manual/.
 
 A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escritório, serviço, consultoria. Não são programadores.
 
@@ -28,27 +28,27 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 
 Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresentar a empresa · dar os acessos · treinar nos processos · primeira entrega.
 
-- **Prompt 0:** o aluno pediu pra você ler este arquivo. Responda em três linhas o que entendeu e espere o próximo prompt. Não comece a entrevista ainda.
-- **Prompt 1 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista, uma pergunta por vez. No fim, o resumo. A conversa continua aberta.
-- **Prompt 2 · Perfil:** transforma a conversa no perfil. Ele cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
-- **Prompt 3 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
+- **Prompt 1 · A imersão:** o aluno conta que está na imersão e pede pra você ler este arquivo. Responda em três linhas o que entendeu e espere o prompt 2. Não comece a entrevista ainda.
+- **Prompt 2 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista, uma pergunta por vez. No fim, o resumo. A conversa continua aberta.
+- **Prompt 3 · Perfil:** transforma a conversa no perfil. Ele cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
+- **Prompt 4 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
 - **Primeiro projeto:** no app do computador, Projetos › + › Usar uma pasta existente (ex.: Meu Claude › Empresa › Financeiro). Instruções: "Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md."
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
-- **Prompt 4 · Veja ele trabalhar:** pesquisa no Chrome.
-- **Prompt 5 · A dor:** do pedaço da dor que repete, a primeira versão.
-- **Prompt 6 · Habilidade:** vira habilidade e salva na conta.
+- **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
+- **Prompt 6 · A dor:** do pedaço da dor que repete, a primeira versão.
+- **Prompt 7 · Habilidade:** vira habilidade e salva na conta.
 - No fim do dia, quem quiser instala o Claude Code no terminal (comandos no manual).
 
 ## Sábado · a sua maior dor
 
 Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais.
 
-- **Prompt 7:** a dor em uma frase e a medida de hoje. Salve em DOR.md.
-- **Prompt 8:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
-- **Prompt 9:** a primeira versão. Mostre antes de fazer.
-- **Prompt 10:** vira habilidade e testa com outro exemplo.
-- **Prompt 11 (bônus):** vale virar artefato ou rodar sozinho?
-- **Prompt 12:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
+- **Prompt 8:** a dor em uma frase e a medida de hoje. Salve em DOR.md.
+- **Prompt 9:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
+- **Prompt 10:** a primeira versão. Mostre antes de fazer.
+- **Prompt 11:** vira habilidade e testa com outro exemplo.
+- **Prompt 12 (bônus):** vale virar artefato ou rodar sozinho?
+- **Prompt 13:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
 
 Comandos que ele aprende: Shift+Tab (modos), /clear (mesa limpa), /model, claude -c (voltar), /exit, /usage.
 
