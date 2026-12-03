@@ -302,12 +302,28 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
   <p class="regra">Na dúvida, chat. Virou sistema, Claude Code.</p>
 
 
-  <article class="card" id="pratica1">
-    <div class="card-h"><h2>Prática 1 · Ele entra na imersão e te conhece</h2></div>
+  <article class="card" id="imersao">
+    <div class="card-h"><h2>Antes de tudo · Conte pro Claude que ele está numa imersão</h2></div>
     <div class="card-b">
-      <p>O seu Claude vai aprender junto com você. Este prompt faz ele ler o manual da imersão e começar a te entrevistar.</p>
-      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 1 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
-      <div class="cx" data-p="imersao" data-n="1" data-l="Imersão e entrevista" id="imersao"></div>
+      <p>O seu Claude vai aprender junto com você. Este prompt faz ele ler o manual da imersão: o que é, o que você já viu e o que vem na sexta e no sábado.</p>
+      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 0 e envie.</li><li>Ele responde em três linhas o que entendeu. Continue nessa mesma conversa.</li></ol>
+      <div class="cx" data-p="imersao" data-n="0" data-l="A imersão"></div>
+      <label class="ok"><input type="checkbox" data-k="s0"><span>Ele disse que está na imersão</span></label>
+    </div>
+  </article>
+
+  <article class="card" id="pratica1">
+    <div class="card-h"><h2>Prática 1 · Se apresente</h2></div>
+    <div class="card-b">
+      <p>Escolha o seu caso e copie o prompt.</p>
+      <div class="quem" role="tablist" aria-label="Quem vai usar">
+        <button type="button" role="tab" class="q" data-q="SOZINHO" aria-selected="true">Sozinho</button>
+        <button type="button" role="tab" class="q" data-q="CASAL" aria-selected="false">Casal</button>
+        <button type="button" role="tab" class="q" data-q="TIME" aria-selected="false">Time</button>
+      </div>
+      <p class="nota" id="quem-dica"></p>
+      <ol class="passos"><li>Na mesma conversa do prompt 0, cole o prompt 1 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
+      <div class="cx" data-p="p26" data-n="1" data-l="Se apresentar" id="cx26"></div>
       <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou o resumo</span></label>
     </div>
   </article>
@@ -581,7 +597,7 @@ SUCESSO: Eu leio o resumo e penso: "sou eu".
 CONFERIR: Antes de entregar, confere se cada linha veio de uma resposta minha. O que eu não respondi, marca como FALTOU.
 TAREFA: Me entrevista. Começa pelo básico: o que eu faço, o que eu vendo, pra quem, e qual é o meu papel. Depois, as minhas dores: o que hoje mais me toma tempo, dá errado ou me tira o sono no trabalho. Em seguida, qual dessas é a dor principal e qual é o meu objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no meu negócio, como eu decido, como você deve falar comigo, quando você age sem eu pedir, o que você nunca deve fazer e como eu gosto de receber as respostas. No fim, duas perguntas sobre a vida pessoal: como é a minha rotina fora do trabalho (família, casa, saúde) e o que mais pesa nela hoje.
 FORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo quatorze. No fim, o resumo em seis blocos com esses nomes, mais "Dores e objetivo" e um bloco curto "Vida pessoal". Até 500 palavras. Depois do resumo, me sugere uma primeira tarefa simples pra gente fazer juntos essa semana, que ataque a dor principal.
-EXEMPLO: Como a ficha de um funcionário novo: curta, em tópicos.
+EXEMPLO: Como a ficha de alguém novo na equipe: curta, em tópicos.
 RESTRIÇÕES: Nada de inventar o que eu não disse. Nada de adjetivo vago ("seja direto"): cada regra vira uma frase que dá pra seguir. A vida pessoal só entra se eu quiser responder: se eu disser "pula", pula.
 ANTES: Só escreve o resumo depois de terminar as perguntas. Começa agora pela primeira.`,
 p26b:`Com base no que eu te contei, me diz três coisas que eu deveria delegar primeiro, e por quê.`,
@@ -652,11 +668,11 @@ fullwin:`& "$env:USERPROFILE\\.local\\bin\\claude.exe"`,
 casa:`cd ~`,
 tlswin:`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://claude.ai/install.ps1 | iex`,
 };
-
-
+const P26={"SOZINHO": "CONTEXTO: Vou usar você todo dia no meu trabalho, mas ainda não te contei nada sobre mim nem sobre o meu negócio.\nPÚBLICO: Eu. No próximo passo, esse resumo vira o meu perfil, que você lê no começo de toda conversa.\nINSUMOS: Só as minhas respostas. Vou responder escrevendo ou falando no microfone.\nOBJETIVO: Que você me conheça de verdade, pra eu não precisar me explicar de novo a cada conversa. O foco é o trabalho, mas também quero ajuda na vida pessoal.\nSUCESSO: Eu leio o resumo e penso: \"sou eu\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta minha. O que eu não respondi, marca como FALTOU.\nTAREFA: Me entrevista. Começa pelo básico: o que eu faço, o que eu vendo, pra quem, e qual é o meu papel. Depois, as minhas dores: o que hoje mais me toma tempo, dá errado ou me tira o sono no trabalho. Em seguida, qual dessas é a dor principal e qual é o meu objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no meu negócio, como eu decido, como você deve falar comigo, quando você age sem eu pedir, o que você nunca deve fazer e como eu gosto de receber as respostas. No fim, duas perguntas sobre a vida pessoal: como é a minha rotina fora do trabalho (família, casa, saúde) e o que mais pesa nela hoje.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo quatorze. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\" e um bloco curto \"Vida pessoal\". Até 500 palavras. Depois do resumo, me sugere uma primeira tarefa simples pra gente fazer juntos essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de alguém novo na equipe: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que eu não disse. Nada de adjetivo vago (\"seja direto\"): cada regra vira uma frase que dá pra seguir. A vida pessoal só entra se eu quiser responder: se eu disser \"pula\", pula.\nANTES: Só escreve o resumo depois de terminar as perguntas. Começa agora pela primeira.", "CASAL": "CONTEXTO: Somos um casal e tocamos o negócio juntos. Vamos usar você todo dia no trabalho, mas ainda não te contamos nada sobre nós nem sobre o negócio.\nPÚBLICO: Nós dois. No próximo passo, esse resumo vira o perfil de cada um (cada um cola na sua conta) e mostra que somos dois decidindo.\nINSUMOS: Só as nossas respostas. Vamos responder juntos, escrevendo ou falando no microfone.\nOBJETIVO: Que você conheça os dois e como a gente divide o negócio, pra ajudar sem a gente precisar se explicar de novo, e pra sugerir planos que funcionem pros dois.\nSUCESSO: Os dois leem o resumo e pensam: \"somos nós\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se ficou claro quem cuida de quê. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista nós dois. Começa pelo básico: o que fazemos, o que vendemos, pra quem, e o papel de cada um. Depois, as nossas dores: o que hoje mais toma tempo, dá errado ou tira o sono de cada um no negócio. Em seguida, qual é a dor principal e qual é o nosso objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no negócio, como decidimos (sozinhos ou juntos, e quem dá a palavra final em quê), como você deve falar com cada um, quando você age sem pedir, o que você nunca deve fazer e como gostamos de receber as respostas. No fim, uma pergunta sobre a vida a dois: o que pesa hoje em conciliar casa e negócio.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta; quando a resposta puder ser diferente pra cada um, pergunta pros dois. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem cuida de quê\" e \"Vida a dois\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pra fazermos juntos com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de uma dupla de sócios nova: curta, em tópicos, com o nome de cada um quando for diferente.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Se a gente discordar numa resposta, registra as duas visões em vez de escolher uma.\nANTES: Primeiro pergunta o nome dos dois. Só escreve o resumo depois de terminar as perguntas. Começa agora.", "TIME": "CONTEXTO: Estamos em um time da mesma empresa, fazendo isso juntos. Vamos usar você todo dia, mas ainda não te contamos nada sobre a empresa nem sobre quem faz o quê.\nPÚBLICO: O time inteiro. O resumo vai virar o \"manual do time\": a base que cada um cola no próprio perfil e que, mais tarde, vira o CLAUDE.md da pasta da empresa.\nINSUMOS: Só as nossas respostas. Uma pessoa digita; todo mundo responde, falando ou escrevendo.\nOBJETIVO: Que você conheça a empresa e o papel de cada um, pra qualquer pessoa do time conseguir pedir ajuda sem se explicar do zero.\nSUCESSO: Qualquer um do time lê o resumo e pensa: \"é assim que a gente trabalha\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se cada pessoa aparece com o seu papel. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista o time. Começa pelo básico: o que a empresa faz, o que vende, pra quem, e quem está aqui (nome e função de cada um). Depois, as dores do time: o que hoje mais toma tempo ou dá errado no trabalho de cada um. Em seguida, qual é a dor principal da empresa e qual é o objetivo do time pros próximos meses. Depois cobre seis assuntos: o que é fixo na empresa, como o time decide (quem aprova o quê), como você deve falar com o time, quando você age sem pedir, o que você nunca deve fazer e como o time gosta de receber as respostas. No fim, uma pergunta: onde o trabalho mais trava entre uma pessoa e outra.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem é quem\" e \"Onde trava\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pro time fazer com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a página de boas-vindas de um funcionário novo na empresa: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Nada de vida pessoal aqui: é o manual do time.\nANTES: Primeiro pergunta quem está no time. Só escreve o resumo depois de terminar as perguntas. Começa agora."};
+const DICA={"SOZINHO": "Você vai usar o Claude sozinho. O foco é a empresa; no fim ele faz duas perguntas leves sobre a vida pessoal (pode dizer \"pula\").", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola o resumo na própria conta.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil."};
 
 Object.assign(P,{
-imersao:`Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Estou numa imersão de Claude agora, aprendendo a usar você na minha empresa. Me acompanha nos dois dias: fala simples, uma pergunta por vez, e quando eu disser um número de prompt você já sabe o que é. Pra começar, me entrevista: quem eu sou, o que eu vendo, pra quem, e qual é a minha maior dor. No fim, me entrega um resumo curto.`,
+imersao:`Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Estou na Imersão Claude Code da R2 Growth, hoje e amanhã, aprendendo a usar você na minha empresa. Esse arquivo diz o que eu já vi, o que vem na sexta e no sábado, e como você deve me ajudar. Me acompanha nos dois dias: quando eu disser um número de prompt, você já sabe o que é. Me responde em três linhas o que você entendeu e espera o próximo prompt.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
 projeto:`Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md.`,
@@ -668,6 +684,8 @@ d5:`Essa solução vale virar uma tela que eu abro todo dia (artefato) ou rodar 
 d6:`Compara o antes e o depois do DOR.md. Depois monta o meu plano dos próximos 7 dias e as próximas 3 dores pra atacar. Salva em PLANO.md.`,
 dep1:`Lê o PLANO.md e o CONTEXTO.md e me diz o passo de hoje. Uma tarefa só, que caiba em 30 minutos.`
 });
+for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a ficha de alguém novo na equipe");
+P.p26=P26.SOZINHO;
 const ICO='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
 const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const pinta=t=>esc(t).replace(/\[[^\]\n]*\]/g,m=>'<span class="br">'+m+'</span>');
@@ -688,6 +706,15 @@ document.querySelectorAll(".cx").forEach(el=>{
     try{navigator.clipboard.writeText(t).then(ok,falha)}catch(e){falha()}
   }));
 });
+function poeQuem(q){
+  P.p26=P26[q];
+  document.querySelectorAll(".quem .q").forEach(x=>x.setAttribute("aria-selected",x.dataset.q===q));
+  document.getElementById("quem-dica").textContent=DICA[q];
+  const pre=document.querySelector("#cx26 pre");if(pre)pre.innerHTML=pinta(P26[q]);
+  LS.set("quem",q);
+}
+document.querySelectorAll(".quem .q").forEach(b=>b.addEventListener("click",()=>poeQuem(b.dataset.q)));
+poeQuem(P26[LS.get("quem")]?LS.get("quem"):"SOZINHO");
 const DIAS=["antes","sexta","sabado","depois"];
 function abre(dia){
   DIAS.forEach(d=>{const on=d===dia;document.getElementById(d).hidden=!on;document.getElementById("t-"+d).setAttribute("aria-selected",on)});

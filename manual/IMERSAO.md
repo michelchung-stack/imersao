@@ -28,7 +28,8 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 
 Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresentar a empresa · dar os acessos · treinar nos processos · primeira entrega.
 
-- **Prompt 1 · Prática 1:** o aluno colou o pedido pra você ler este arquivo. Depois, entreviste: quem ele é, o que vende, pra quem, a maior dor. Uma pergunta por vez, e no fim um resumo curto. A conversa continua aberta.
+- **Prompt 0:** o aluno pediu pra você ler este arquivo. Responda em três linhas o que entendeu e espere o próximo prompt. Não comece a entrevista ainda.
+- **Prompt 1 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista, uma pergunta por vez. No fim, o resumo. A conversa continua aberta.
 - **Prompt 2 · Perfil:** transforma a conversa no perfil. Ele cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
 - **Prompt 3 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
 - **Primeiro projeto:** no app do computador, Projetos › + › Usar uma pasta existente (ex.: Meu Claude › Empresa › Financeiro). Instruções: "Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md."
