@@ -242,22 +242,22 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <div class="os-p" data-os="mac">
         <ol class="passos">
           <li><b>Abra o Terminal:</b> <code>Cmd + Espaço</code>, digite <code>Terminal</code> e Enter.</li>
-          <li><b>Copie o 14</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Terminou quando aparecer <code>successfully installed</code>.</li>
+          <li><b>Copie o comando</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Terminou quando aparecer <code>successfully installed</code>.</li>
         </ol>
-        <div class="cx" data-p="mac" data-n="14" data-l="Instalar no Mac" data-t="Comando"></div>
+        <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div>
         <ol class="passos" start="3">
-          <li><b>Feche o Terminal inteiro</b> (<code>Cmd + Q</code>) e abra de novo. Cole o 16. Apareceu um número? Pronto.</li>
+          <li><b>Feche o Terminal inteiro</b> (<code>Cmd + Q</code>) e abra de novo. Cole o comando de conferir. Apareceu um número? Pronto.</li>
         </ol>
       </div>
       <div class="os-p" data-os="win" hidden>
         <ol class="passos">
           <li><b>Abra o PowerShell:</b> menu Iniciar, digite <code>PowerShell</code> e Enter. A linha tem que começar com <code>PS C:\</code>.</li>
-          <li><b>Copie o 15</b> inteiro, cole (<code>Ctrl + V</code>) e Enter. Parece parado, mas está baixando. No fim aparece um número, tipo <code>2.1.3xx (Claude Code)</code>. Pronto.</li>
+          <li><b>Copie o comando</b> inteiro, cole (<code>Ctrl + V</code>) e Enter. Parece parado, mas está baixando. No fim aparece um número, tipo <code>2.1.3xx (Claude Code)</code>. Pronto.</li>
         </ol>
-        <div class="cx" data-p="win" data-n="15" data-l="Instalar no Windows" data-t="Comando"></div>
-        <p class="nota">Deu <code>não é reconhecido</code>? Feche <b>todas</b> as janelas do PowerShell, abra uma nova e cole o 16.</p>
+        <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div>
+        <p class="nota">Deu <code>não é reconhecido</code>? Feche <b>todas</b> as janelas do PowerShell, abra uma nova e cole o comando de conferir.</p>
       </div>
-      <div class="cx" data-p="ver" data-n="16" data-l="Conferir" data-t="Comando"></div>
+      <div class="cx" data-p="ver" data-l="Conferir" data-t="Comando"></div>
       <p><b>Último passo:</b> digite <code>claude</code> e Enter. Ele abre o navegador: entre com a mesma conta do app. Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
       <details class="erros">
         <summary>Deu erro? Ache a mensagem aqui</summary>
@@ -301,31 +301,13 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
   <div class="sai"><b>Hoje você sai com:</b> o seu perfil, a pasta da empresa, o primeiro projeto, o e-mail ligado e a sua primeira habilidade (skill).</div>
   <p class="regra">Na dúvida, chat. Virou sistema, Claude Code.</p>
 
-  <article class="card" id="imersao">
-    <div class="card-h"><h2>Comece aqui: avise o seu Claude</h2><span class="s">1 minuto</span></div>
-    <div class="card-b">
-      <p>O seu Claude vai aprender junto com você. Cole isto numa conversa nova no app: ele lê o manual da imersão e passa a te acompanhar.</p>
-      <div class="cx" data-p="imersao" data-l="Pra colar no Claude"></div>
-      <label class="ok"><input type="checkbox" data-k="s0"><span>Ele respondeu que leu</span></label>
-    </div>
-  </article>
 
   <article class="card" id="pratica1">
-    <div class="card-h"><h2>Prática 1 · Deixe ele te conhecer</h2></div>
+    <div class="card-h"><h2>Prática 1 · Ele entra na imersão e te conhece</h2></div>
     <div class="card-b">
-      <p>Escolha o seu caso e copie o prompt.</p>
-      <div class="quem" role="tablist" aria-label="Quem vai usar">
-        <button type="button" role="tab" class="q" data-q="SOZINHO" aria-selected="true">Sozinho</button>
-        <button type="button" role="tab" class="q" data-q="CASAL" aria-selected="false">Casal</button>
-        <button type="button" role="tab" class="q" data-q="TIME" aria-selected="false">Time</button>
-      </div>
-      <p class="nota" id="quem-dica"></p>
-      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
-      <div class="cx" data-p="p26" data-n="1" data-l="Prática 1" id="cx26"></div>
-      <details class="mais"><summary>Saiba mais: a receita completa de um bom pedido</summary>
-        <p>Pra pedido grande (relatório, análise, sistema). Copie o molde e preencha cada linha.</p>
-        <div class="cx" data-p="receita" data-l="Molde pra qualquer pedido grande"></div>
-      </details>
+      <p>O seu Claude vai aprender junto com você. Este prompt faz ele ler o manual da imersão e começar a te entrevistar.</p>
+      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 1 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
+      <div class="cx" data-p="imersao" data-n="1" data-l="Imersão e entrevista" id="imersao"></div>
       <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou o resumo</span></label>
     </div>
   </article>
@@ -389,8 +371,6 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <p><b>O computador.</b> Configurações › Sistema › Uso do computador › ativar.</p>
       <p id="pratica3"><b>Veja ele trabalhar.</b> Conversa nova. Ele pede licença antes de mexer: clique <b>Permitir</b>.</p>
       <div class="cx" data-p="p3a" data-n="4" data-l="No Chrome"></div>
-      <div class="cx" data-p="p3b" data-n="5" data-l="No computador"></div>
-      <div class="cx" data-p="p3c" data-n="6" data-l="No site que você usa toda semana"></div>
       <label class="ok"><input type="checkbox" data-k="s5"><span>Vi ele trabalhando no Chrome</span></label>
     </div>
   </article>
@@ -401,12 +381,11 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
       <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade.</p>
       <ol class="passos">
         <li>Abra o projeto da área (ex.: Financeiro) › conversa nova.</li>
-        <li>Cole o 7 e responda a entrevista. Vai e volta até o "agora sim".</li>
-        <li>Disse "agora sim"? Cole o 8 e depois o 9.</li>
+        <li>Cole o 5 e responda a entrevista. Vai e volta até o "agora sim".</li>
+        <li>Disse "agora sim"? Cole o 6.</li>
       </ol>
-      <div class="cx" data-p="p4a" data-n="7" data-l="A sua dor"></div>
-      <div class="cx" data-p="p4b" data-n="8" data-l="Vira habilidade"></div>
-      <div class="cx" data-p="p4c" data-n="9" data-l="Salvar na conta"></div>
+      <div class="cx" data-p="p4a" data-n="5" data-l="A sua dor"></div>
+      <div class="cx" data-p="p4bc" data-n="6" data-l="Vira habilidade e salva"></div>
       <p class="nota">Não salvou? Personalizar › Habilidades › + › Criar habilidade › Enviar o arquivo. Precisa estar ligado: Capacidades › Execução de código.</p>
       <details class="mais"><summary>Saiba mais: a escada do que você constrói</summary>
         <p>Pedido › conversa no projeto › arquivo na pasta › habilidade › artefato › agendado. Só sobe um degrau quando o de baixo se repete.</p>
@@ -415,16 +394,6 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     </div>
   </article>
 
-  <article class="card" id="livre">
-    <div class="card-h"><h2>Prática livre</h2></div>
-    <div class="card-b">
-      <p>Escolha por onde seguir. Um prompt por vez, cada um numa conversa nova.</p>
-      <div class="cx" data-p="l1" data-n="10" data-l="Contar mais"></div>
-      <div class="cx" data-p="l2" data-n="11" data-l="Dar acesso"></div>
-      <div class="cx" data-p="l3" data-n="12" data-l="Pôr pra trabalhar"></div>
-      <div class="cx" data-p="l4" data-n="13" data-l="Perguntar"></div>
-    </div>
-  </article>
 
   <article class="card" id="fim-sexta">
     <div class="card-h"><h2>Pra amanhã</h2></div>
@@ -469,7 +438,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>1 · A dor em uma frase, e a medida</h2></div>
     <div class="card-b">
       <p>A dor não é "vender mais". É algo como "não sei qual produto dá lucro". E o número de hoje: quanto tempo leva, quantas vezes erra.</p>
-      <div class="cx" data-p="d1" data-n="17" data-l="DOR.md com a medida"></div>
+      <div class="cx" data-p="d1" data-n="7" data-l="DOR.md com a medida"></div>
       <label class="ok"><input type="checkbox" data-k="b2"><span>DOR.md criado, com o número de hoje</span></label>
     </div>
   </article>
@@ -478,7 +447,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>2 · Contexto: ele aprende a sua dor</h2></div>
     <div class="card-b">
       <p>Antes, jogue na pasta os 2 ou 3 exemplos reais (planilha, relatório, contrato, e-mail).</p>
-      <div class="cx" data-p="d2" data-n="18" data-l="Entrevista sobre a dor"></div>
+      <div class="cx" data-p="d2" data-n="8" data-l="Entrevista sobre a dor"></div>
       <p class="nota">Ele errou algo? Corrija e diga "anota isso no CLAUDE.md". Não volta.</p>
       <label class="ok"><input type="checkbox" data-k="b3"><span>CLAUDE.md atualizado com a dor</span></label>
     </div>
@@ -488,7 +457,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>3 · A primeira versão</h2></div>
     <div class="card-b">
       <p>Pode ser um documento, uma planilha, um resumo, um painel: o que a dor pedir. Vai e volta até o "agora sim".</p>
-      <div class="cx" data-p="d3" data-n="19" data-l="Primeira versão"></div>
+      <div class="cx" data-p="d3" data-n="9" data-l="Primeira versão"></div>
       <label class="ok"><input type="checkbox" data-k="b4"><span>Disse "agora sim"</span></label>
     </div>
   </article>
@@ -497,7 +466,7 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>4 · Vale virar habilidade?</h2></div>
     <div class="card-b">
       <p>Se repete, vira habilidade. A prova: rodar de novo com outro exemplo e sair igual. Se não repete, fica salvo na pasta.</p>
-      <div class="cx" data-p="d4" data-n="20" data-l="Vira habilidade"></div>
+      <div class="cx" data-p="d4" data-n="10" data-l="Vira habilidade"></div>
       <p class="nota">Antes de criar, procure pronto: <code>/plugin</code> mostra a loja oficial.</p>
       <label class="ok"><input type="checkbox" data-k="b5"><span>Habilidade testada com outro exemplo</span></label>
     </div>
@@ -507,14 +476,14 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
     <div class="card-h"><h2>Bônus · Vira tela? Roda sozinho?</h2><span class="s">se der tempo</span></div>
     <div class="card-b">
       <p><b>Artefato</b> quando alguém vai olhar ou usar todo dia. <b>Agendado</b> quando tem dia e hora.</p>
-      <div class="cx" data-p="d5" data-n="21" data-l="Artefato ou agendado"></div>
+      <div class="cx" data-p="d5" data-n="11" data-l="Artefato ou agendado"></div>
     </div>
   </article>
 
   <article class="card" id="medir">
     <div class="card-h"><h2>5 · Mediu? E a próxima dor</h2></div>
     <div class="card-b">
-      <div class="cx" data-p="d6" data-n="22" data-l="Medir e planejar"></div>
+      <div class="cx" data-p="d6" data-n="12" data-l="Medir e planejar"></div>
       <label class="ok"><input type="checkbox" data-k="b6"><span>PLANO.md salvo</span></label>
     </div>
   </article>
@@ -683,11 +652,12 @@ fullwin:`& "$env:USERPROFILE\\.local\\bin\\claude.exe"`,
 casa:`cd ~`,
 tlswin:`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://claude.ai/install.ps1 | iex`,
 };
-const P26={"SOZINHO": "CONTEXTO: Vou usar você todo dia no meu trabalho, mas ainda não te contei nada sobre mim nem sobre o meu negócio.\nPÚBLICO: Eu. No próximo passo, esse resumo vira o meu perfil, que você lê no começo de toda conversa.\nINSUMOS: Só as minhas respostas. Vou responder escrevendo ou falando no microfone.\nOBJETIVO: Que você me conheça de verdade, pra eu não precisar me explicar de novo a cada conversa. O foco é o trabalho, mas também quero ajuda na vida pessoal.\nSUCESSO: Eu leio o resumo e penso: \"sou eu\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta minha. O que eu não respondi, marca como FALTOU.\nTAREFA: Me entrevista. Começa pelo básico: o que eu faço, o que eu vendo, pra quem, e qual é o meu papel. Depois, as minhas dores: o que hoje mais me toma tempo, dá errado ou me tira o sono no trabalho. Em seguida, qual dessas é a dor principal e qual é o meu objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no meu negócio, como eu decido, como você deve falar comigo, quando você age sem eu pedir, o que você nunca deve fazer e como eu gosto de receber as respostas. No fim, duas perguntas sobre a vida pessoal: como é a minha rotina fora do trabalho (família, casa, saúde) e o que mais pesa nela hoje.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo quatorze. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\" e um bloco curto \"Vida pessoal\". Até 500 palavras. Depois do resumo, me sugere uma primeira tarefa simples pra gente fazer juntos essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de um funcionário novo: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que eu não disse. Nada de adjetivo vago (\"seja direto\"): cada regra vira uma frase que dá pra seguir. A vida pessoal só entra se eu quiser responder: se eu disser \"pula\", pula.\nANTES: Só escreve o resumo depois de terminar as perguntas. Começa agora pela primeira.", "CASAL": "CONTEXTO: Somos um casal e tocamos o negócio juntos. Vamos usar você todo dia no trabalho, mas ainda não te contamos nada sobre nós nem sobre o negócio.\nPÚBLICO: Nós dois. No próximo passo, esse resumo vira o perfil de cada um (cada um cola na sua conta) e mostra que somos dois decidindo.\nINSUMOS: Só as nossas respostas. Vamos responder juntos, escrevendo ou falando no microfone.\nOBJETIVO: Que você conheça os dois e como a gente divide o negócio, pra ajudar sem a gente precisar se explicar de novo, e pra sugerir planos que funcionem pros dois.\nSUCESSO: Os dois leem o resumo e pensam: \"somos nós\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se ficou claro quem cuida de quê. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista nós dois. Começa pelo básico: o que fazemos, o que vendemos, pra quem, e o papel de cada um. Depois, as nossas dores: o que hoje mais toma tempo, dá errado ou tira o sono de cada um no negócio. Em seguida, qual é a dor principal e qual é o nosso objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no negócio, como decidimos (sozinhos ou juntos, e quem dá a palavra final em quê), como você deve falar com cada um, quando você age sem pedir, o que você nunca deve fazer e como gostamos de receber as respostas. No fim, uma pergunta sobre a vida a dois: o que pesa hoje em conciliar casa e negócio.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta; quando a resposta puder ser diferente pra cada um, pergunta pros dois. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem cuida de quê\" e \"Vida a dois\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pra fazermos juntos com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de uma dupla de sócios nova: curta, em tópicos, com o nome de cada um quando for diferente.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Se a gente discordar numa resposta, registra as duas visões em vez de escolher uma.\nANTES: Primeiro pergunta o nome dos dois. Só escreve o resumo depois de terminar as perguntas. Começa agora.", "TIME": "CONTEXTO: Estamos em um time da mesma empresa, fazendo isso juntos. Vamos usar você todo dia, mas ainda não te contamos nada sobre a empresa nem sobre quem faz o quê.\nPÚBLICO: O time inteiro. O resumo vai virar o \"manual do time\": a base que cada um cola no próprio perfil e que, mais tarde, vira o CLAUDE.md da pasta da empresa.\nINSUMOS: Só as nossas respostas. Uma pessoa digita; todo mundo responde, falando ou escrevendo.\nOBJETIVO: Que você conheça a empresa e o papel de cada um, pra qualquer pessoa do time conseguir pedir ajuda sem se explicar do zero.\nSUCESSO: Qualquer um do time lê o resumo e pensa: \"é assim que a gente trabalha\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se cada pessoa aparece com o seu papel. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista o time. Começa pelo básico: o que a empresa faz, o que vende, pra quem, e quem está aqui (nome e função de cada um). Depois, as dores do time: o que hoje mais toma tempo ou dá errado no trabalho de cada um. Em seguida, qual é a dor principal da empresa e qual é o objetivo do time pros próximos meses. Depois cobre seis assuntos: o que é fixo na empresa, como o time decide (quem aprova o quê), como você deve falar com o time, quando você age sem pedir, o que você nunca deve fazer e como o time gosta de receber as respostas. No fim, uma pergunta: onde o trabalho mais trava entre uma pessoa e outra.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem é quem\" e \"Onde trava\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pro time fazer com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a página de boas-vindas de um funcionário novo na empresa: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Nada de vida pessoal aqui: é o manual do time.\nANTES: Primeiro pergunta quem está no time. Só escreve o resumo depois de terminar as perguntas. Começa agora."};
-const DICA={"SOZINHO": "Você vai usar o Claude sozinho. O foco é a empresa; no fim ele faz duas perguntas leves sobre a vida pessoal (pode dizer \"pula\").", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola o resumo na própria conta.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil."};
+
+
 
 Object.assign(P,{
-imersao:`Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Estou nessa imersão agora. Me acompanha: quando eu falar um número de prompt ou uma prática, você já sabe do que se trata. Me responde em duas linhas o que você entendeu.`,
+imersao:`Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Estou numa imersão de Claude agora, aprendendo a usar você na minha empresa. Me acompanha nos dois dias: fala simples, uma pergunta por vez, e quando eu disser um número de prompt você já sabe o que é. Pra começar, me entrevista: quem eu sou, o que eu vendo, pra quem, e qual é a minha maior dor. No fim, me entrega um resumo curto.`,
+p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
 projeto:`Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md.`,
 d1:`A minha maior dor é esta: [a sua dor]. Me ajuda a escrever em uma frase e a definir como eu vou saber que resolvi: o número de hoje (quanto tempo leva, quantas vezes erra) e o número que eu quero. Salva em DOR.md.`,
@@ -698,8 +668,6 @@ d5:`Essa solução vale virar uma tela que eu abro todo dia (artefato) ou rodar 
 d6:`Compara o antes e o depois do DOR.md. Depois monta o meu plano dos próximos 7 dias e as próximas 3 dores pra atacar. Salva em PLANO.md.`,
 dep1:`Lê o PLANO.md e o CONTEXTO.md e me diz o passo de hoje. Uma tarefa só, que caiba em 30 minutos.`
 });
-for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a ficha de alguém novo na equipe");
-P.p26=P26.SOZINHO;
 const ICO='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
 const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const pinta=t=>esc(t).replace(/\[[^\]\n]*\]/g,m=>'<span class="br">'+m+'</span>');
@@ -720,15 +688,6 @@ document.querySelectorAll(".cx").forEach(el=>{
     try{navigator.clipboard.writeText(t).then(ok,falha)}catch(e){falha()}
   }));
 });
-function poeQuem(q){
-  P.p26=P26[q];
-  document.querySelectorAll(".quem .q").forEach(x=>x.setAttribute("aria-selected",x.dataset.q===q));
-  document.getElementById("quem-dica").textContent=DICA[q];
-  const pre=document.querySelector("#cx26 pre");if(pre)pre.innerHTML=pinta(P26[q]);
-  LS.set("quem",q);
-}
-document.querySelectorAll(".quem .q").forEach(b=>b.addEventListener("click",()=>poeQuem(b.dataset.q)));
-poeQuem(P26[LS.get("quem")]?LS.get("quem"):"SOZINHO");
 const DIAS=["antes","sexta","sabado","depois"];
 function abre(dia){
   DIAS.forEach(d=>{const on=d===dia;document.getElementById(d).hidden=!on;document.getElementById("t-"+d).setAttribute("aria-selected",on)});

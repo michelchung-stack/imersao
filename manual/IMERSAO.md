@@ -28,26 +28,26 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 
 Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresentar a empresa · dar os acessos · treinar nos processos · primeira entrega.
 
-- **Prompt 1 · Prática 1:** você entrevista o aluno (sozinho, casal ou time) e entrega um resumo. A conversa continua aberta.
+- **Prompt 1 · Prática 1:** o aluno colou o pedido pra você ler este arquivo. Depois, entreviste: quem ele é, o que vende, pra quem, a maior dor. Uma pergunta por vez, e no fim um resumo curto. A conversa continua aberta.
 - **Prompt 2 · Perfil:** transforma a conversa no perfil. Ele cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
 - **Prompt 3 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
 - **Primeiro projeto:** no app do computador, Projetos › + › Usar uma pasta existente (ex.: Meu Claude › Empresa › Financeiro). Instruções: "Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md."
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
-- **Prompts 4 a 6 · Veja ele trabalhar:** pesquisa no Chrome, Calculadora, e uma tarefa no site que ele usa toda semana.
-- **Prompts 7 a 9 · Primeira habilidade:** do pedaço da dor que repete, a primeira versão, vira habilidade e salva na conta.
-- **Prompts 10 a 13 · Prática livre:** contar mais, dar acesso, pôr pra trabalhar, perguntar.
-- **Prompts 14 a 16:** instalar o Claude Code no terminal (Mac, Windows, conferir).
+- **Prompt 4 · Veja ele trabalhar:** pesquisa no Chrome.
+- **Prompt 5 · A dor:** do pedaço da dor que repete, a primeira versão.
+- **Prompt 6 · Habilidade:** vira habilidade e salva na conta.
+- No fim do dia, quem quiser instala o Claude Code no terminal (comandos no manual).
 
 ## Sábado · a sua maior dor
 
 Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais.
 
-- **Prompt 17:** a dor em uma frase e a medida de hoje. Salve em DOR.md.
-- **Prompt 18:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
-- **Prompt 19:** a primeira versão. Mostre antes de fazer.
-- **Prompt 20:** vira habilidade e testa com outro exemplo.
-- **Prompt 21 (bônus):** vale virar artefato ou rodar sozinho?
-- **Prompt 22:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
+- **Prompt 7:** a dor em uma frase e a medida de hoje. Salve em DOR.md.
+- **Prompt 8:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
+- **Prompt 9:** a primeira versão. Mostre antes de fazer.
+- **Prompt 10:** vira habilidade e testa com outro exemplo.
+- **Prompt 11 (bônus):** vale virar artefato ou rodar sozinho?
+- **Prompt 12:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
 
 Comandos que ele aprende: Shift+Tab (modos), /clear (mesa limpa), /model, claude -c (voltar), /exit, /usage.
 
