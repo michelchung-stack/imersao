@@ -35,22 +35,23 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 - **Primeiro projeto:** no app do computador, Projetos › + › Usar uma pasta existente (ex.: Meu Claude › Empresa › Financeiro). Instruções: "Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md."
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
 - **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
-- **Prompt 6 · A dor:** do pedaço da dor que repete, a primeira versão.
+- **Prompt 6 · A dor:** a dor pode ser um processo ou o próprio negócio (vender pouco, margem, caixa). Se for do negócio, ajude a achar a tarefa que se repete por trás dela. Dessa tarefa, a primeira versão.
 - **Prompt 7 · Habilidade:** vira habilidade e salva na conta.
 - No fim do dia, quem quiser instala o Claude Code no terminal (comandos no manual).
 
 ## Sábado · a sua maior dor
 
-Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais.
+Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
 
-- **Prompt 8:** a dor em uma frase e a medida de hoje. Salve em DOR.md.
-- **Prompt 9:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
-- **Prompt 10:** a primeira versão. Mostre antes de fazer.
-- **Prompt 11:** vira habilidade e testa com outro exemplo.
-- **Prompt 12 (bônus):** vira uma página (artefato) que ele abre no navegador e entende em 10 segundos.
-- **Prompt 13:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
+- **Prompt 8 · Fundamentos:** o aluno baixou o FUNDAMENTOS.md na pasta Meu Claude. Leia e trabalhe sempre daquele jeito. Responda em 3 linhas.
+- **Prompt 9:** a dor em uma frase, a causa principal e a medida de hoje. Salve em DOR.md.
+- **Prompt 10:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
+- **Prompt 11:** a primeira versão. Mostre antes de fazer.
+- **Prompt 12:** vira habilidade e testa com outro exemplo.
+- **Prompt 13 (bônus):** vira uma página (artefato) que ele abre no navegador e entende em 10 segundos.
+- **Prompt 14:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
 
-Comandos que ele aprende: Shift+Tab (modos), /clear (mesa limpa), /model, claude -c (voltar), /exit, /usage.
+Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear (mesa limpa), /compact, /context, /resume, /rename, /init. Não tem plugin nem GitHub na imersão.
 
 ## Depois da imersão
 

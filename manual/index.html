@@ -429,11 +429,11 @@ pre code{background:none;padding:0}
     <div class="card-b">
       <p>No sábado, cada um resolve a primeira versão da <b>sua</b> maior dor. Escolha agora:</p>
       <ol class="passos">
-        <li><b>Uma tarefa que se repete</b> e te toma tempo, dá erro ou te tira o sono. Ex.: "não sei qual produto dá lucro", "cada proposta sai do zero", "perco 40 minutos por resumo".</li>
-        <li><b>Quanto custa hoje:</b> quanto tempo leva, ou quantas vezes dá errado.</li>
+        <li><b>A dor.</b> Pode ser um <b>processo</b>, uma tarefa que toma tempo ou dá erro ("cada proposta sai do zero", "perco 40 minutos por resumo"), ou o próprio <b>negócio</b> ("as vendas caíram", "não sei qual produto dá lucro", "o caixa aperta todo mês").</li>
+        <li><b>O número de hoje:</b> horas por semana, erros por mês, ou vendas, margem, caixa.</li>
         <li><b>2 ou 3 exemplos reais</b> dela no notebook: a planilha, o relatório, o contrato, o e-mail. Sem dado de verdade, ele não resolve.</li>
       </ol>
-      <p class="nota">Dor grande demais ("organizar a empresa") não cabe num sábado. Pegue a menor parte que, resolvida, já te ajuda na segunda-feira.</p>
+      <p class="nota">Dor do negócio é grande? Tudo bem. No sábado o Claude te ajuda a achar a causa e o primeiro pedaço pra atacar, que já te ajuda na segunda-feira.</p>
     </div>
   </article>
 
@@ -612,7 +612,7 @@ pre code{background:none;padding:0}
   <article class="card" id="pratica4">
     <div class="card-h"><h2>Prática 6 · A sua primeira habilidade (skill)</h2></div>
     <div class="card-b">
-      <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade.</p>
+      <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade. A dor é do negócio ("vendo pouco")? Ele te ajuda a achar a tarefa por trás dela.</p>
       <ol class="passos">
         <li>Abra o projeto da área (ex.: Financeiro) › conversa nova.</li>
         <li>Cole o 6 e responda a entrevista. Vai e volta até o "agora sim".</li>
@@ -659,20 +659,36 @@ pre code{background:none;padding:0}
       <p><b>Diga oi</b>, com as suas palavras: "Oi! Que pasta é essa? O que você consegue fazer aqui?"</p>
       <div class="ficha">
         <div><b>Shift + Tab</b><span>troca o modo: automático, manual, edições, plano.</span></div>
+        <div><b>/exit</b> e <b>claude -c</b><span>sai e volta na mesma conversa.</span></div>
         <div><b>/clear</b><span>mesa limpa. Use a cada tarefa nova.</span></div>
-        <div><b>/model</b><span>troca o cérebro. Cota apertando? Sonnet.</span></div>
-        <div><b>claude -c</b><span>volta na última conversa. Pra sair: <code>/exit</code>.</span></div>
+        <div><b>/compact</b><span>resume a conversa quando ela fica longa.</span></div>
+        <div><b>/context</b><span>mostra quanto da memória da conversa já foi usado.</span></div>
+        <div><b>/resume</b> e <b>/rename</b><span>volta numa conversa antiga e dá nome a ela.</span></div>
+        <div><b>/init</b><span>ele lê a pasta e escreve o CLAUDE.md.</span></div>
       </div>
       <p class="nota">Ainda não instalou? <a class="vai" href="#terminal">Passo a passo</a>, ou use a aba Code do app.</p>
       <label class="ok"><input type="checkbox" data-k="b1"><span>Ele respondeu o meu oi</span></label>
     </div>
   </article>
 
+  <article class="card" id="fundamentos">
+    <div class="card-h"><h2>Ensine o jeito de trabalhar</h2></div>
+    <div class="card-b">
+      <p>O FUNDAMENTOS.md ensina o seu Claude a construir com você: uma dor por vez, mostrar antes de fazer, provar que funcionou, cada erro vira regra.</p>
+      <ol class="passos">
+        <li><a href="https://michelchung-stack.github.io/imersao/manual/FUNDAMENTOS.md" download="FUNDAMENTOS.md"><b>Baixe o FUNDAMENTOS.md</b></a> e coloque na pasta <b>Meu Claude</b>.</li>
+        <li>No Claude Code, aberto nessa pasta, cole o prompt 8.</li>
+      </ol>
+      <div class="cx" data-p="fund" data-n="8" data-l="Os fundamentos"></div>
+      <label class="ok"><input type="checkbox" data-k="b0"><span>Ele disse em 3 linhas como vai trabalhar</span></label>
+    </div>
+  </article>
+
   <article class="card" id="dor-frase">
     <div class="card-h"><h2>1 · A dor em uma frase, e a medida</h2></div>
     <div class="card-b">
-      <p>A dor não é "vender mais". É algo como "não sei qual produto dá lucro". E o número de hoje: quanto tempo leva, quantas vezes erra.</p>
-      <div class="cx" data-p="d1" data-n="8" data-l="DOR.md com a medida"></div>
+      <p>A dor pode ser um processo ("cada proposta sai do zero") ou o negócio ("as vendas caíram"). Não vale "vender mais": vale "as vendas caíram 20% desde agosto". E o número de hoje.</p>
+      <div class="cx" data-p="d1" data-n="9" data-l="DOR.md com a medida"></div>
       <label class="ok"><input type="checkbox" data-k="b2"><span>DOR.md criado, com o número de hoje</span></label>
     </div>
   </article>
@@ -681,7 +697,7 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>2 · Contexto: ele aprende a sua dor</h2></div>
     <div class="card-b">
       <p>Antes, jogue na pasta os 2 ou 3 exemplos reais (planilha, relatório, contrato, e-mail).</p>
-      <div class="cx" data-p="d2" data-n="9" data-l="Entrevista sobre a dor"></div>
+      <div class="cx" data-p="d2" data-n="10" data-l="Entrevista sobre a dor"></div>
       <p class="nota">Ele errou algo? Corrija e diga "anota isso no CLAUDE.md". Não volta.</p>
       <label class="ok"><input type="checkbox" data-k="b3"><span>CLAUDE.md atualizado com a dor</span></label>
     </div>
@@ -690,8 +706,8 @@ pre code{background:none;padding:0}
   <article class="card" id="versao1">
     <div class="card-h"><h2>3 · A primeira versão</h2></div>
     <div class="card-b">
-      <p>Pode ser um documento, uma planilha, um resumo, um painel: o que a dor pedir. Vai e volta até o "agora sim".</p>
-      <div class="cx" data-p="d3" data-n="10" data-l="Primeira versão"></div>
+      <p>Pode ser um documento, uma planilha, uma análise, um plano de ação: o que a dor pedir. Vai e volta até o "agora sim".</p>
+      <div class="cx" data-p="d3" data-n="11" data-l="Primeira versão"></div>
       <label class="ok"><input type="checkbox" data-k="b4"><span>Disse "agora sim"</span></label>
     </div>
   </article>
@@ -700,8 +716,7 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>4 · Vale virar habilidade?</h2></div>
     <div class="card-b">
       <p>Se repete, vira habilidade. A prova: rodar de novo com outro exemplo e sair igual. Se não repete, fica salvo na pasta.</p>
-      <div class="cx" data-p="d4" data-n="11" data-l="Vira habilidade"></div>
-      <p class="nota">Antes de criar, procure pronto: <code>/plugin</code> mostra a loja oficial.</p>
+      <div class="cx" data-p="d4" data-n="12" data-l="Vira habilidade"></div>
       <label class="ok"><input type="checkbox" data-k="b5"><span>Habilidade testada com outro exemplo</span></label>
     </div>
   </article>
@@ -710,14 +725,14 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>Bônus · Vira uma página</h2><span class="s">se der tempo</span></div>
     <div class="card-b">
       <p>O resultado vira uma página (artefato) que você abre no navegador e entende em 10 segundos. Tem dia e hora pra rodar? Aí é tarefa agendada, que fica pra depois.</p>
-      <div class="cx" data-p="d5" data-n="12" data-l="Vira uma página"></div>
+      <div class="cx" data-p="d5" data-n="13" data-l="Vira uma página"></div>
     </div>
   </article>
 
   <article class="card" id="medir">
     <div class="card-h"><h2>5 · Mediu? E a próxima dor</h2></div>
     <div class="card-b">
-      <div class="cx" data-p="d6" data-n="13" data-l="Medir e planejar"></div>
+      <div class="cx" data-p="d6" data-n="14" data-l="Medir e planejar"></div>
       <label class="ok"><input type="checkbox" data-k="b6"><span>PLANO.md salvo</span></label>
     </div>
   </article>
@@ -858,9 +873,9 @@ email:`Me lista os e-mails importantes dos últimos 7 dias que eu não li ou nã
 p3a:`No meu Chrome, pesquisa cadeira de escritório e me traz as três opções mais baratas que você achar, numa tabela com nome, preço e link. Deixa a aba aberta pra eu ver o que você fez. Não compra nada.`,
 p3b:`Abre a Calculadora do computador e calcula quanto é 15% de 2.380. Deixa o resultado na tela pra eu ver.`,
 p3c:`No meu Chrome, entra no [site ou sistema que eu uso toda semana] e faz [a tarefa que eu faço lá toda semana]. Antes de clicar em qualquer botão que salva, envia ou paga, me mostra o que vai fazer e espera eu dizer ok.`,
-p4a:`Quero resolver uma dor do meu trabalho com você e depois transformar isso na minha primeira habilidade (skill). Me entrevista, uma pergunta por vez:
-1. Qual é a dor que eu escolhi e de quanto em quanto tempo ela aparece.
-2. O que entra: que planilha, arquivo, e-mail ou informação eu uso hoje pra resolver. Se estiver na minha pasta, lê de lá.
+p4a:`Quero atacar a minha maior dor com você e transformar um pedaço dela na minha primeira habilidade (skill). Me entrevista, uma pergunta por vez:
+1. Qual é a dor. Ela pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, me ajuda a achar a tarefa que se repete por trás dela e que dá pra começar hoje.
+2. O que entra: que planilha, arquivo, e-mail ou informação eu uso hoje. Se estiver na minha pasta, lê de lá.
 3. O que sai: o que eu preciso ter na mão no fim pra decidir ou agir.
 Com as respostas, faz a primeira versão de verdade com o que eu tenho. Se faltar dado, me pede; se eu não tiver, gera dados de exemplo e avisa que são de exemplo. Nunca inventa número sem avisar. No fim, me pergunta o que mudar.`,
 p4b:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill). Escreve: o nome, quando usar, o que ela lê na pasta, o que ela pergunta se faltar, e o formato da entrega. Usa este resultado como exemplo e me mostra pra eu revisar.`,
@@ -886,7 +901,7 @@ fullwin:`& "$env:USERPROFILE\\.local\\bin\\claude.exe"`,
 casa:`cd ~`,
 tlswin:`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://claude.ai/install.ps1 | iex`,
 };
-const P26={"SOZINHO": "Quero que você me conheça de verdade, em uns 30 minutos. Me entrevista em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n\nMe pergunta, nesta ordem:\n\nEtapa 1 · Eu\n1. O meu nome e o meu papel na empresa.\n2. Como é o meu dia normal de trabalho: as 3 coisas que mais ocupam o meu tempo.\n3. Como eu decido as coisas (sozinho, com sócio, olhando número, no feeling) e como eu quero que você fale comigo (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O meu negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham comigo.\n6. Que ferramentas eu uso todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número eu olho pra saber se o mês foi bom.\n\nEtapa 3 · Os meus objetivos e desejos\n8. Onde eu quero que a empresa esteja daqui a 12 meses, com um número.\n9. O que eu desejo pra mim: tempo, dinheiro, família, saúde, o que eu quero viver.\n10. O que hoje mais me impede de chegar lá.\n\nEtapa 4 · A minha dor\n11. Qual tarefa mais me toma tempo ou dá errado toda semana.\n12. Como ela é feita hoje, passo a passo, e quanto tempo leva.\n13. Se ela estivesse resolvida, o que eu faria com esse tempo.\n\nNo fim, escreve a minha ficha em tópicos, até 400 palavras, em 5 blocos: Quem sou, O negócio, Como falar comigo, Objetivos e desejos, Meu foco agora (a dor). Usa só o que eu respondi; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "CASAL": "Somos um casal e tocamos o negócio juntos. Queremos que você conheça nós dois, em uns 30 minutos. Entrevista a gente em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n- Quando a resposta puder ser diferente pra cada um, pergunta pros dois.\n\nPergunta pra gente, nesta ordem:\n\nEtapa 1 · Nós dois\n1. O nosso nome e o papel de cada um na empresa.\n2. Quem cuida de quê no dia a dia.\n3. Como a gente decide (quem dá a palavra final em quê) e como você deve falar com cada um (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O nosso negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham com a gente.\n6. Que ferramentas a gente usa todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número a gente olha pra saber se o mês foi bom.\n\nEtapa 3 · Os nossos objetivos e desejos\n8. Onde a gente quer que a empresa esteja daqui a 12 meses, com um número.\n9. O que cada um deseja pra si e o que a gente deseja como casal: tempo, dinheiro, família, saúde.\n10. O que hoje mais impede a gente de chegar lá.\n\nEtapa 4 · A nossa dor\n11. Qual tarefa mais toma o nosso tempo ou dá errado toda semana.\n12. Como ela é feita hoje, passo a passo, quem faz e quanto tempo leva.\n13. Se ela estivesse resolvida, o que a gente faria com esse tempo.\n\nNo fim, escreve a ficha da dupla em tópicos, até 400 palavras, em 6 blocos: Quem somos, Quem cuida de quê, O negócio, Como falar com cada um, Objetivos e desejos, Nosso foco agora (a dor). Usa só o que a gente respondeu; se a gente discordar, registra as duas visões; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "TIME": "Somos um time da mesma empresa. Queremos que você conheça a empresa e quem faz o quê, em uns 30 minutos. Uma pessoa digita, todo mundo responde. Entrevista a gente em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n\nPergunta pra gente, nesta ordem:\n\nEtapa 1 · O nosso time\n1. Quem está aqui: o nome e a função de cada um.\n2. Quem aprova o quê.\n3. Onde o nosso trabalho mais trava entre uma pessoa e outra, e como você deve falar com o time (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O nosso negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham na empresa.\n6. Que ferramentas o time usa todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número a empresa olha pra saber se o mês foi bom.\n\nEtapa 3 · Os nossos objetivos\n8. Onde a empresa quer estar daqui a 12 meses, com um número.\n9. O que o time deseja: o que cada um quer que melhore no próprio trabalho.\n10. O que hoje mais impede a gente de chegar lá.\n\nEtapa 4 · A nossa dor\n11. Qual tarefa mais toma o nosso tempo ou dá errado toda semana.\n12. Como ela é feita hoje, passo a passo, quem faz e quanto tempo leva.\n13. Se ela estivesse resolvida, o que o time faria com esse tempo.\n\nNo fim, escreve o manual do time em tópicos, até 400 palavras, em 6 blocos: Quem é quem, Quem aprova o quê, O negócio, Como falar com o time, Objetivos, Nosso foco agora (a dor). Usa só o que a gente respondeu; o que faltou, marca como FALTOU. Começa agora pela pergunta 1."};
+const P26={"SOZINHO": "Quero que você me conheça de verdade, em uns 30 minutos. Me entrevista em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n\nMe pergunta, nesta ordem:\n\nEtapa 1 · Eu\n1. O meu nome e o meu papel na empresa.\n2. Como é o meu dia normal de trabalho: as 3 coisas que mais ocupam o meu tempo.\n3. Como eu decido as coisas (sozinho, com sócio, olhando número, no feeling) e como eu quero que você fale comigo (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O meu negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham comigo.\n6. Que ferramentas eu uso todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número eu olho pra saber se o mês foi bom.\n\nEtapa 3 · Os meus objetivos e desejos\n8. Onde eu quero que a empresa esteja daqui a 12 meses, com um número.\n9. O que eu desejo pra mim: tempo, dinheiro, família, saúde, o que eu quero viver.\n10. O que hoje mais me impede de chegar lá.\n\nEtapa 4 · A minha dor\n11. Qual é a minha maior dor hoje. Pode ser uma tarefa (toma tempo, dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado).\n12. Como ela aparece hoje, em número (horas, erros, vendas, margem), e desde quando.\n13. Se ela estivesse resolvida, o que mudaria pra mim.\n\nNo fim, escreve a minha ficha em tópicos, até 400 palavras, em 5 blocos: Quem sou, O negócio, Como falar comigo, Objetivos e desejos, Meu foco agora (a dor). Usa só o que eu respondi; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "CASAL": "Somos um casal e tocamos o negócio juntos. Queremos que você conheça nós dois, em uns 30 minutos. Entrevista a gente em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n- Quando a resposta puder ser diferente pra cada um, pergunta pros dois.\n\nPergunta pra gente, nesta ordem:\n\nEtapa 1 · Nós dois\n1. O nosso nome e o papel de cada um na empresa.\n2. Quem cuida de quê no dia a dia.\n3. Como a gente decide (quem dá a palavra final em quê) e como você deve falar com cada um (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O nosso negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham com a gente.\n6. Que ferramentas a gente usa todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número a gente olha pra saber se o mês foi bom.\n\nEtapa 3 · Os nossos objetivos e desejos\n8. Onde a gente quer que a empresa esteja daqui a 12 meses, com um número.\n9. O que cada um deseja pra si e o que a gente deseja como casal: tempo, dinheiro, família, saúde.\n10. O que hoje mais impede a gente de chegar lá.\n\nEtapa 4 · A nossa dor\n11. Qual é a nossa maior dor hoje. Pode ser uma tarefa (toma tempo, dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado).\n12. Como ela aparece hoje, em número (horas, erros, vendas, margem), e desde quando.\n13. Se ela estivesse resolvida, o que mudaria pra nós.\n\nNo fim, escreve a ficha da dupla em tópicos, até 400 palavras, em 6 blocos: Quem somos, Quem cuida de quê, O negócio, Como falar com cada um, Objetivos e desejos, Nosso foco agora (a dor). Usa só o que a gente respondeu; se a gente discordar, registra as duas visões; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "TIME": "Somos um time da mesma empresa. Queremos que você conheça a empresa e quem faz o quê, em uns 30 minutos. Uma pessoa digita, todo mundo responde. Entrevista a gente em 4 etapas, 13 perguntas no total.\n\nComo perguntar:\n- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".\n- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".\n- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.\n- Se eu não souber, pula e marca como FALTOU.\n\nPergunta pra gente, nesta ordem:\n\nEtapa 1 · O nosso time\n1. Quem está aqui: o nome e a função de cada um.\n2. Quem aprova o quê.\n3. Onde o nosso trabalho mais trava entre uma pessoa e outra, e como você deve falar com o time (direto, em tópicos, com números, com exemplos).\n\nEtapa 2 · O nosso negócio\n4. O que a empresa vende e pra quem.\n5. Onde vende e quantas pessoas trabalham na empresa.\n6. Que ferramentas o time usa todo dia (planilha, sistema, WhatsApp, e-mail…).\n7. Qual número a empresa olha pra saber se o mês foi bom.\n\nEtapa 3 · Os nossos objetivos\n8. Onde a empresa quer estar daqui a 12 meses, com um número.\n9. O que o time deseja: o que cada um quer que melhore no próprio trabalho.\n10. O que hoje mais impede a gente de chegar lá.\n\nEtapa 4 · A nossa dor\n11. Qual é a maior dor da empresa hoje. Pode ser uma tarefa (toma tempo, dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado).\n12. Como ela aparece hoje, em número (horas, erros, vendas, margem), e desde quando.\n13. Se ela estivesse resolvida, o que mudaria pro time.\n\nNo fim, escreve o manual do time em tópicos, até 400 palavras, em 6 blocos: Quem é quem, Quem aprova o quê, O negócio, Como falar com o time, Objetivos, Nosso foco agora (a dor). Usa só o que a gente respondeu; o que faltou, marca como FALTOU. Começa agora pela pergunta 1."};
 const DICA={"SOZINHO": "Você vai usar o Claude sozinho. São 13 perguntas em 4 etapas, uma por vez. Responda do seu jeito, de preferência falando. Uns 30 minutos.", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola a ficha na própria conta. Uns 30 minutos.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil. Uns 30 minutos."};
 
 Object.assign(P,{
@@ -901,9 +916,10 @@ Me responde em três linhas o que você entendeu e espera o prompt 2.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
 projeto:`Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md.`,
-d1:`A minha maior dor é esta: [a sua dor]. Me ajuda a escrever em uma frase e a definir como eu vou saber que resolvi: o número de hoje (quanto tempo leva, quantas vezes erra) e o número que eu quero. Salva em DOR.md.`,
-d2:`Lê o DOR.md e me entrevista sobre essa dor, uma pergunta por vez. Olha os arquivos de exemplo da pasta. No fim, atualiza o CLAUDE.md com o que aprendeu.`,
-d3:`Com o que você sabe, faz a primeira versão que resolve a dor do DOR.md. Antes de fazer, me mostra como vai ficar.`,
+fund:`Lê o FUNDAMENTOS.md e trabalha sempre assim comigo. Me diz em 3 linhas o que entendeu.`,
+d1:`A minha maior dor é esta: [a sua dor]. Pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Me ajuda a escrever em uma frase, a achar a causa principal e a definir como eu vou saber que melhorou: o número de hoje (horas, erros, vendas, margem) e o número que eu quero. Salva em DOR.md.`,
+d2:`Lê o DOR.md e me entrevista sobre essa dor, uma pergunta por vez: onde ela aparece, o que eu já tentei e que dados eu tenho. Olha os arquivos de exemplo da pasta. No fim, atualiza o CLAUDE.md com o que aprendeu.`,
+d3:`Com o que você sabe, faz a primeira versão do que ataca a dor do DOR.md: pode ser uma ferramenta, uma análise ou um plano de ação. Antes de fazer, me mostra como vai ficar.`,
 d4:`Transforma o que a gente fez numa habilidade (skill). Depois testa com este outro arquivo: [nome do arquivo].`,
 d5:`Transforma esse resultado numa página que eu abro no navegador e entendo em 10 segundos (artefato). Me mostra como vai ficar antes de fazer.`,
 d6:`Compara o antes e o depois do DOR.md. Depois monta o meu plano dos próximos 7 dias e as próximas 3 dores pra atacar. Salva em PLANO.md.`,
