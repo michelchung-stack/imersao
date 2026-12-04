@@ -33,7 +33,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 - **Prompt 3 · Perfil:** transforma a sessão no perfil. Ele cola o perfil em Configurações › Seu Claude (é o objetivo do passo). Depois do ok, salve uma cópia em PERFIL.md na pasta.
 - **Prompt 4 · A memória:** cria só CLAUDE.md, CONTEXTO.md e MEMORIA.md na raiz da pasta Meu Claude, sem subpastas. O CLAUDE.md inclui: mostrar antes de apagar, enviar, publicar ou pagar; perguntar em vez de inventar; arquivo curto. Mostre antes e espere "pode criar".
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
-- **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
+- **Prompt 5 · Veja ele trabalhar (30 min):** sugira 2 ou 3 sistemas onde estão os dados da dor (marketplace, ERP, banco, planilha online). O aluno escolhe um e entra logado. Navegue página por página explicando o que importa pra dor. Só olhe: nunca salve, envie, altere, pague ou digite senha. No fim, salve SISTEMAS.md na pasta.
 - **Prompt 6 · A dor:** a dor pode ser um processo ou o próprio negócio (vender pouco, margem, caixa). Se for do negócio, ajude a achar a tarefa que se repete por trás dela. Dessa tarefa, a primeira versão.
 - **Prompt 7 · Habilidade:** vira habilidade e salva na conta.
 - No fim do dia, quem quiser instala o Claude Code no terminal (comandos no manual).
