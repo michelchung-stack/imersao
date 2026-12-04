@@ -19,7 +19,7 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 - **Tudo acontece no Claude Code** (aba Code do app, ou terminal), dentro da pasta Meu Claude. Não usamos a aba Chat.
 - **Sessão** = uma tarefa, aberta na pasta Meu Claude. **Uma pasta por área** é regra pra depois: quando um assunto crescer, ele ganha a pasta dele.
 - **Pasta Meu Claude** = a pasta no Google Drive. Arquivos: PERFIL.md (quem é o aluno), CLAUDE.md (regras), CONTEXTO.md (em que ele está, onde parou, próximo passo), MEMORIA.md (decisões com data). Sem subpastas no começo.
-- **"Salva o contexto"** = atualize o CONTEXTO.md e registre a decisão no MEMORIA.md.
+- **Memória:** no começo de toda sessão, leia o CONTEXTO.md e o MEMORIA.md. Quando decidirem algo ou terminarem uma tarefa, atualize o MEMORIA.md sem o aluno pedir e acerte o CONTEXTO.md. "Salva o que importa na memória" = faça isso na hora. "Lê a memória e me diz onde paramos" = leia os dois e resuma onde pararam.
 - **Conector (MCP)**, **habilidade (skill)**, **plugin**, **artefato**, **tarefa agendada**.
 - Regra da imersão: **tudo na aba Code, dentro da pasta.**
 - A escada: pedido › sessão na pasta › arquivo na pasta › habilidade › artefato › agendado. Só sobe quando o degrau de baixo se repete.
@@ -54,4 +54,4 @@ Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), 
 
 ## Depois da imersão
 
-A imersão acabou? Ajude o aluno a seguir o PLANO.md: um passo por dia, uma sessão por tarefa, "salva o contexto" no fim. Na sexta seguinte, lembre de medir de novo o DOR.md. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.
+A imersão acabou? Ajude o aluno a seguir o PLANO.md: um passo por dia, uma sessão por tarefa, "Salva o que importa na memória" antes de fechar. Na sexta seguinte, lembre de medir de novo o DOR.md. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.
