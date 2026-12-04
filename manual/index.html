@@ -150,6 +150,10 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 @media (max-width:640px){.abas{grid-template-columns:repeat(2,minmax(0,1fr))}.aba small{display:none}h1{font-size:2rem}}
 @media (max-width:640px){.topo{position:static}}
 
+.tg{display:inline-block;font:700 .72rem/1 var(--body);letter-spacing:.05em;color:#fff;border-radius:5px;padding:3px 6px;margin-right:4px;vertical-align:1px}
+.tg-c{background:#2b5d8a}.tg-p{background:#2e7d4f}.tg-f{background:#c2600a}.tg-a{background:#1A1918}
+.leia{margin:0;padding:8px 14px;font-size:.9rem;color:var(--muted);border-bottom:1px solid var(--line)}
+
 /* ===== skin.css · visual R2 do manual T5 (carregar DEPOIS de estilo-t3.css e extra.css) =====
    Só visual. Não depende do número dos prompts nem do texto.
    Ideia: app de celular. Topo escuro com o mascote, trilha de passos que fica verde,
@@ -628,6 +632,19 @@ pre code{background:none;padding:0}
   </article>
 
 
+  <article class="card" id="escreva">
+    <div class="card-h"><h2>Agora escreva o seu</h2><span class="s">10 minutos</span></div>
+    <div class="card-b">
+      <p>Nos prompts 3 e 4, as partes pintadas são a receita: <b>contexto</b>, <b>porquê</b> e <b>formato</b>. Agora escreva um seu, pra uma tarefa desta semana.</p>
+      <ol class="passos">
+        <li>Copie a receita em branco e troque cada <span class="br">[colchete]</span>.</li>
+        <li>Cole numa sessão nova, na pasta da área. Ele te diz o que ficou fraco antes de fazer.</li>
+      </ol>
+      <div class="cx" data-p="seu" data-l="A receita em branco"></div>
+      <label class="ok"><input type="checkbox" data-k="s8"><span>Escrevi e rodei o meu primeiro prompt</span></label>
+    </div>
+  </article>
+
   <article class="card" id="fim-sexta">
     <div class="card-h"><h2>Pra amanhã</h2></div>
     <div class="card-b">
@@ -844,18 +861,17 @@ FORMATO: [estrutura, tamanho, tipo de arquivo]
 EXEMPLO: [um modelo de referência]
 RESTRIÇÕES: [o que não fazer, e o motivo]
 ANTES: Me faça perguntas se faltar algo e mostre o plano. Só depois, executa.`,
-perfil:`POR QUE: Eu acabei de te contar quem eu sou, o meu negócio, os meus objetivos e a minha dor. Agora isso vira o meu perfil, que eu vou colar em Configurações › Seu Claude: assim, em toda conversa e sessão nova, você já começa sabendo quem eu sou, sem eu precisar repetir. Depois disso, a gente organiza a pasta da empresa.
-Agora transforma esta sessão no meu perfil:
-1. Usa só o que eu respondi aqui. Faltou algo importante? Me pergunta antes de escrever.
-2. Escreve como regras curtas, em tópicos, nos mesmos blocos da ficha.
-3. Mantém os meus objetivos e desejos e põe a minha dor num bloco curto "Meu foco agora".
-4. Acrescenta estas regras:
+perfil:`CONTEXTO: Acabei de te contar, nesta sessão, quem eu sou, o meu negócio, os meus objetivos e a minha dor.
+OBJETIVO: Transformar isso no meu perfil, que eu vou colar em Configurações › Seu Claude. Por quê: assim, em toda conversa e sessão nova, você já começa sabendo quem eu sou, sem eu precisar repetir. Depois disso, a gente organiza a pasta da empresa.
+SUCESSO: Eu leio o perfil e penso "sou eu".
+TAREFA: Escreve o meu perfil usando só o que eu respondi.
+FORMATO: Regras curtas, em tópicos, nos mesmos blocos da ficha. Os meus objetivos e desejos ficam; a minha dor vai num bloco curto "Meu foco agora". No fim, estas regras:
 - Não concorda comigo só pra me agradar. Se eu estiver errado, diz e explica por quê.
 - Sem elogio e sem enrolação: vai direto ao ponto.
 - [Uma coisa que te incomoda ou que você quer sempre]
-5. Deixa de fora a primeira tarefa que você sugeriu: ela não é perfil.
-6. Se a conversa foi do casal ou do time, escreve só o meu perfil.
-Me devolve o perfil inteiro, pronto pra colar em Configurações › Seu Claude, com até 500 palavras. Depois de eu dizer "ok", salva uma cópia em PERFIL.md, nesta pasta, e me explica em passos curtos como colar o perfil em Configurações › Seu Claude › Instruções.`,
+Até 500 palavras, pronto pra colar.
+RESTRIÇÕES: Nada que eu não disse. Deixa de fora a primeira tarefa que você sugeriu: ela não é perfil. Se a entrevista foi do casal ou do time, escreve só o meu perfil.
+ANTES: Me faz no máximo 3 perguntas sobre o que ficou como FALTOU na ficha. Só depois escreve. Depois do meu "ok", salva uma cópia em PERFIL.md, nesta pasta, e me explica em passos curtos como colar em Configurações › Seu Claude › Instruções.`,
 pasta:`POR QUE: O perfil diz quem eu sou. A pasta diz onde está cada coisa da minha vida e da empresa. Com ela organizada, você acha sozinho o arquivo certo, lembra do que a gente decidiu e cada área guarda onde parou. Depois disso, eu vou abrir uma sessão por tarefa dentro da pasta de cada área.
 CONTEXTO: Estamos na pasta "Meu Claude". Quero organizar por aqui a minha vida pessoal e todo o trabalho da empresa.
 PÚBLICO: Eu. A pasta fica no Google Drive; se sócio ou equipe forem usar, compartilho com eles só a pasta Empresa, nunca a Pessoal.
@@ -916,6 +932,12 @@ Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Lá está o 
 Me responde em três linhas o que você entendeu e espera o prompt 2.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
+seu:`CONTEXTO: [o meu negócio e a situação, em 2 linhas]
+OBJETIVO: [o que eu quero e por quê]
+SUCESSO: [como eu sei que ficou bom]
+TAREFA: [verbo + entrega]
+FORMATO: [estrutura, tamanho, tipo de arquivo]
+ANTES: Antes de fazer, me diz o que ficou fraco neste prompt e me faz até 3 perguntas. Só depois executa.`,
 area:`Abri esta sessão dentro da pasta de uma área da minha empresa. POR QUE: cada área tem a sua pasta pra você trabalhar só com o que importa nela, e cada tarefa tem a sua sessão pra não misturar assunto. Lê o CLAUDE.md e o CONTEXTO.md desta pasta e me diz em 3 linhas o que você sabe desta área e qual é o próximo passo.`,
 fund:`Lê o FUNDAMENTOS.md e trabalha sempre assim comigo. Me diz em 3 linhas o que entendeu.`,
 d1:`A minha maior dor é esta: [a sua dor]. Pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Me ajuda a escrever em uma frase, a achar a causa principal e a definir como eu vou saber que melhorou: o número de hoje (horas, erros, vendas, margem) e o número que eu quero. Salva em DOR.md.`,
@@ -930,7 +952,10 @@ for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a f
 P.p26=P26.SOZINHO;
 const ICO='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
 const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
-const pinta=t=>esc(t).replace(/\[[^\]\n]*\]/g,m=>'<span class="br">'+m+'</span>');
+const TG={'CONTEXTO':'c','PÚBLICO':'c','INSUMOS':'c','POR QUE':'p','OBJETIVO':'p','SUCESSO':'p','CONFERIR':'p','TAREFA':'f','FORMATO':'f','EXEMPLO':'f','RESTRIÇÕES':'f','ANTES':'a'};
+const pinta=t=>esc(t).replace(/\[[^\]\n]*\]/g,m=>'<span class="br">'+m+'</span>').replace(/^(CONTEXTO|PÚBLICO|INSUMOS|POR QUE|OBJETIVO|SUCESSO|CONFERIR|TAREFA|FORMATO|EXEMPLO|RESTRIÇÕES|ANTES):/gm,(m,k)=>'<span class="tg tg-'+TG[k]+'">'+k+'</span>');
+const LEIA='<p class="leia">Antes de colar, leia. Ache o <span class="tg tg-c">contexto</span>, o <span class="tg tg-p">porquê</span> e o <span class="tg tg-f">formato</span>.</p>';
+const temR=t=>/^(CONTEXTO|OBJETIVO|TAREFA):/m.test(t);
 const LS={get(k){try{return localStorage.getItem("manual-t5-"+k)}catch(e){return null}},set(k,v){try{localStorage.setItem("manual-t5-"+k,v)}catch(e){}}};
 const fb=document.getElementById("fb"),fbt=document.getElementById("fbt");
 document.getElementById("fbx").onclick=()=>{fb.hidden=true};
@@ -940,7 +965,7 @@ document.querySelectorAll(".cx").forEach(el=>{
   if(n&&!el.id&&!document.getElementById("n"+n))el.id="n"+n;
   el.classList.toggle("numerado",!!n);
   const btn='<button class="copiar" type="button">'+ICO+'<span>Copiar'+(n?' '+n:'')+'</span></button>';
-  el.innerHTML='<div class="cx-h">'+(n?'<span class="num" aria-hidden="true">'+n+'</span>':'')+'<span class="lbl"><b>'+(n?tipo+' '+n:(l||tipo))+'</b>'+(n&&l?'<small>'+l+'</small>':'')+'</span>'+btn+'</div><pre>'+(tipo==="Comando"?esc(t):pinta(t))+'</pre>'+(tipo!=="Comando"&&t.length>250?'<div class="cx-rod">'+btn+'</div>':'');
+  el.innerHTML='<div class="cx-h">'+(n?'<span class="num" aria-hidden="true">'+n+'</span>':'')+'<span class="lbl"><b>'+(n?tipo+' '+n:(l||tipo))+'</b>'+(n&&l?'<small>'+l+'</small>':'')+'</span>'+btn+'</div>'+(tipo!=="Comando"&&temR(t)?LEIA:'')+'<pre>'+(tipo==="Comando"?esc(t):pinta(t))+'</pre>'+(tipo!=="Comando"&&t.length>250?'<div class="cx-rod">'+btn+'</div>':'');
   el.querySelectorAll("button.copiar").forEach(b=>b.addEventListener("click",()=>{
     const t=P[key];const s=b.querySelector("span");const lab=s.textContent;
     const ok=()=>{s.textContent="Copiado ✓";b.classList.add("ok");setTimeout(()=>{s.textContent=lab;b.classList.remove("ok")},2200)};
