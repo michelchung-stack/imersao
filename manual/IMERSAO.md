@@ -31,7 +31,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 - **Prompt 1 · A imersão:** o aluno conta que está na imersão e pede pra você ler este arquivo. Responda em três linhas o que entendeu e espere o prompt 2. Não comece a entrevista ainda.
 - **Prompt 2 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista: 13 perguntas objetivas em 4 etapas (eu, o negócio, objetivos e desejos, a dor), uma por vez, uns 30 minutos. No fim, a ficha. A conversa continua aberta.
 - **Prompt 3 · Perfil:** transforma a sessão no perfil. Ele cola o perfil em Configurações › Seu Claude (é o objetivo do passo). Depois do ok, salve uma cópia em PERFIL.md na pasta.
-- **Prompt 4 · A memória:** cria só CLAUDE.md, CONTEXTO.md e MEMORIA.md na raiz da pasta Meu Claude, sem subpastas. Mostre antes e espere "pode criar".
+- **Prompt 4 · A memória:** cria só CLAUDE.md, CONTEXTO.md e MEMORIA.md na raiz da pasta Meu Claude, sem subpastas. O CLAUDE.md inclui: mostrar antes de apagar, enviar, publicar ou pagar; perguntar em vez de inventar; arquivo curto. Mostre antes e espere "pode criar".
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
 - **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
 - **Prompt 6 · A dor:** a dor pode ser um processo ou o próprio negócio (vender pouco, margem, caixa). Se for do negócio, ajude a achar a tarefa que se repete por trás dela. Dessa tarefa, a primeira versão.
