@@ -446,7 +446,6 @@ pre code{background:none;padding:0}
         <li>Na mesma sessão da Prática 1, cole o prompt 3 e troque o <span class="br">[colchete]</span>. Confira o perfil que ele escreveu.</li>
         <li>Gostou? Copie o perfil inteiro.</li>
         <li>Clique nas suas iniciais (canto de baixo) › <b>Configurações › Seu Claude › Instruções</b> › cole › Salvar. Ele também guarda uma cópia no PERFIL.md da pasta.</li>
-        <li>Teste numa sessão <b>nova</b>, na mesma pasta: "O que você sabe sobre mim?"</li>
       </ol>
       <div class="cx" data-p="perfil" data-n="3" data-l="Criar o perfil"></div>
       <label class="ok"><input type="checkbox" data-k="s2"><span>Perfil colado e testado</span></label>
@@ -461,6 +460,7 @@ pre code{background:none;padding:0}
         <li>Confira os três arquivos que ele mostra. Gostou? "pode criar".</li>
       </ol>
       <div class="cx" data-p="pasta" data-n="4" data-l="Montar a pasta"></div>
+      <p class="nota"><b>Teste:</b> abra uma sessão <b>nova</b> na pasta Meu Claude e pergunte: "O que você sabe sobre mim?"</p>
       <p class="nota"><b>Duas frases que salvam o seu trabalho.</b> Antes de fechar: "Salva o que importa na memória." Na sessão nova: "Lê a memória e me diz onde paramos."</p>
       <details class="mais"><summary>Saiba mais: o que é um arquivo .md</summary>
         <p><b>.md</b> é um arquivo de texto simples, como um bloco de notas: <code>#</code> vira título e <code>-</code> vira lista. O Claude lê sem erro e qualquer IA abre.</p>
@@ -510,7 +510,7 @@ pre code{background:none;padding:0}
   <article class="card" id="escreva">
     <div class="card-h"><h2>Agora escreva o seu</h2><span class="s">10 minutos</span></div>
     <div class="card-b">
-      <p>Nos prompts 3 a 7, as partes pintadas são a receita: <b>contexto</b>, <b>porquê</b> e <b>formato</b>. Agora escreva um seu, pra uma tarefa desta semana.</p>
+      <p>Nos prompts 3, 4, 5 e 7, as partes pintadas são a receita: <b>contexto</b>, <b>porquê</b> e <b>formato</b>. Agora escreva um seu, pra uma tarefa desta semana.</p>
       <ol class="passos">
         <li>Copie a receita em branco e troque cada <span class="br">[colchete]</span>.</li>
         <li>Cole numa sessão nova, na pasta Meu Claude. Ele te diz o que ficou fraco antes de fazer.</li>
@@ -546,13 +546,14 @@ pre code{background:none;padding:0}
       </div>
       <div class="os-p" data-os="mac">
         <ol class="passos">
-          <li>Finder › botão direito na pasta <b>Meu Claude</b> › Serviços › <b>Novo Terminal na Pasta</b>. Não aparece? Arraste a pasta pro ícone do Terminal no Dock.</li>
+          <li>Abra o Terminal: <code>Cmd + Espaço</code>, digite <code>Terminal</code> e Enter. Digite <code>cd</code> e um espaço, arraste a pasta <b>Meu Claude</b> pra janela e dê Enter.</li>
           <li><b>Copie o comando</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Espere aparecer <code>successfully installed</code>.</li>
         </ol>
         <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div>
         <ol class="passos" start="3">
-          <li>Feche o Terminal (<code>Cmd + Q</code>), abra de novo pela pasta e digite <code>claude</code>.</li>
+          <li>Feche o Terminal inteiro (<code>Cmd + Q</code>), abra de novo, entre na pasta do mesmo jeito (<code>cd</code> + arrastar) e digite <code>claude</code>.</li>
         </ol>
+        <p class="nota">Atalho opcional: ligue em Ajustes do Sistema › Teclado › Atalhos de Teclado › Serviços › Arquivos e Pastas › <b>Novo Terminal na Pasta</b>. Depois é só botão direito na pasta › Serviços › Novo Terminal na Pasta.</p>
       </div>
       <div class="os-p" data-os="win" hidden>
         <ol class="passos">
@@ -562,16 +563,16 @@ pre code{background:none;padding:0}
         </ol>
         <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div>
         <ol class="passos" start="4">
-          <li>Feche o terminal, abra de novo pela pasta e digite <code>claude</code>.</li>
+          <li>Feche <b>todas</b> as janelas do terminal, abra de novo pela pasta e digite <code>claude</code>.</li>
         </ol>
       </div>
-      <p>Ele abre o navegador: entre com a mesma conta do app. Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
+      <p>Escolha o tema (Enter). No login, escolha a <b>1ª opção</b> (conta Claude com assinatura). Ele abre o navegador: entre com a mesma conta do app. Perguntou se confia na pasta? <b>Sim.</b> Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
       <details class="erros">
         <summary>Deu erro?</summary>
         <div class="os-p" data-os="mac">
           <dl>
             <dt><code>command not found: claude</code></dt>
-            <dd>Feche o Terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo e abra de novo.</dd>
+            <dd>Feche o Terminal inteiro (<code>Cmd + Q</code>) e abra de novo. Continuou? Cole o comando abaixo e abra de novo.</dd>
           </dl>
           <div class="cx" data-p="pathmac" data-l="Se precisar · Mac" data-t="Comando"></div>
           <dl>
@@ -582,12 +583,22 @@ pre code{background:none;padding:0}
         <div class="os-p" data-os="win" hidden>
           <dl>
             <dt><code>O termo 'claude' não é reconhecido</code></dt>
-            <dd>Feche o terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo.</dd>
+            <dd>Feche <b>todas</b> as janelas do terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo, no mesmo terminal.</dd>
           </dl>
           <div class="cx" data-p="pathwin" data-l="Avisar o Windows onde o claude está" data-t="Comando"></div>
           <dl>
+            <dt><code>'irm' não é reconhecido</code></dt>
+            <dd>O terminal abriu no Prompt de Comando (CMD). Cole este:</dd>
+          </dl>
+          <div class="cx" data-p="wincmd" data-l="Instalar pelo CMD" data-t="Comando"></div>
+          <dl>
+            <dt><code>Could not create SSL/TLS secure channel</code></dt>
+            <dd>Windows 10 antigo. Cole este:</dd>
+          </dl>
+          <div class="cx" data-p="tlswin" data-l="Windows 10 antigo" data-t="Comando"></div>
+          <dl>
             <dt>Qualquer outro erro</dt>
-            <dd>Windows antigo ou outra coisa. Na sala a gente resolve.</dd>
+            <dd>Na sala a gente resolve.</dd>
           </dl>
         </div>
         <p class="nota">Pediu pra assinar plano? O Claude Code só roda no Pro ou no Max.</p>
