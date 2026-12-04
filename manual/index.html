@@ -154,6 +154,9 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 .tg-c{background:#2b5d8a}.tg-p{background:#2e7d4f}.tg-f{background:#c2600a}.tg-a{background:#1A1918}
 .leia{margin:0;padding:8px 14px;font-size:.9rem;color:var(--muted);border-bottom:1px solid var(--line)}
 
+/* 4/12: sem a aba Antes, 3 abas */
+.topo .abas{grid-template-columns:repeat(3,minmax(0,1fr))}
+
 /* ===== skin.css · visual R2 do manual T5 (carregar DEPOIS de estilo-t3.css e extra.css) =====
    Só visual. Não depende do número dos prompts nem do texto.
    Ideia: app de celular. Topo escuro com o mascote, trilha de passos que fica verde,
@@ -383,7 +386,6 @@ pre code{background:none;padding:0}
 
 <nav class="pad topo" aria-label="Partes"><div class="in">
   <div class="abas" role="tablist">
-    <button class="aba" role="tab" id="t-antes" aria-controls="antes" type="button"><b>Antes</b><small>tudo pronto pra sexta</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-sexta" aria-controls="sexta" type="button"><b>Sexta</b><small>o Claude Code, no app</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>a sua maior dor</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>continue sozinho</small><span class="bar"><i></i></span></button>
@@ -393,123 +395,20 @@ pre code{background:none;padding:0}
 
 <main class="pad"><div class="in">
 
-<!-- =================== ANTES =================== -->
-<section id="antes" role="tabpanel" aria-labelledby="t-antes" hidden>
-  <div class="sai"><b>Antes de sexta, deixe pronto:</b> a conta, o app, o Drive e a sua maior dor anotada. Leva uns 20 minutos.</div>
-
-  <article class="card" id="evento">
-    <div class="card-h"><h2>O evento</h2></div>
-    <div class="card-b">
-      <div class="ficha">
-        <div><b>Quando</b><span>Sexta 4 e sábado 5 de dezembro. Chegada a partir das 8h30 (café e credenciamento), início às 9h em ponto, até as 18h. Sábado tem happy hour.</span></div>
-        <div><b>Onde</b><span>WeWork Jardim das Perdizes, 3º andar. Av. Nicolas Boer, 399, Água Branca, São Paulo. <a href="https://www.google.com/maps/search/?api=1&query=WeWork+Jardim+das+Perdizes+Av+Nicolas+Boer+399+Sao+Paulo" target="_blank" rel="noopener">Abrir no mapa</a></span></div>
-        <div><b>Entrada</b><span>Pelo QR Code que o WeWork mandou por e-mail (assunto "Você está registrado!"). Olhe no spam. Não achou? Avise no grupo.</span></div>
-        <div><b>Leve</b><span>Notebook (com permissão pra instalar programa) e carregador. Tem tomada em todo lugar.</span></div>
-        <div><b>Wi-fi</b><span>Weworkguest. Pede nome e e-mail antes de liberar.</span></div>
-        <div><b>Almoço</b><span>Por sua conta, na praça de alimentação do prédio. Cafés são por nossa conta.</span></div>
-        <div><b>Dúvida</b><span>Grupo da turma no WhatsApp, ou R2: +55 11 92141-0366.</span></div>
-      </div>
-      <p class="nota">Tudo sobre como chegar e estacionar: <a href="https://r2growthconsultoria.com.br/imersao-claude-code/guia" target="_blank" rel="noopener">guia do participante</a>.</p>
-    </div>
-  </article>
-
-  <article class="card" id="pronto">
-    <div class="card-h"><h2>Tudo pronto?</h2><span class="s">marque cada um</span></div>
-    <div class="card-b">
-      <ul class="feito">
-        <li><label><input type="checkbox" data-k="a1"><span><b>Claude Pro, assinado pelo site</b><small>claude.com/pricing. O grátis não funciona no dia. Confira: clique na sua inicial e veja "Pro".</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a2"><span><b>App do Claude no computador</b><small>claude.com/download. É o programa instalado, não o site. A imersão toda acontece nele, na aba <b>Code</b>. Entre com a mesma conta.</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a3"><span><b>Google Chrome</b><small>A extensão do Claude a gente instala junto, na sala.</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a4"><span><b>Senha do Gmail na mão</b><small>Entre em gmail.com e confira que lembra a senha.</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a5"><span><b>Google Drive para computador</b><small><a href="https://www.google.com/drive/download/" target="_blank" rel="noopener">google.com/drive/download</a>. Depois de instalar, o Google Drive aparece na lateral do Explorador de Arquivos (no Mac, no Finder). Lá, em Meu Drive, crie a pasta <b>Meu Claude</b>.</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a6"><span><b>A sua maior dor, anotada</b><small>Veja o cartão abaixo.</small></span></label></li>
-      </ul>
-      <p class="alerta">Faltou algum? Chegue às 8h30 que a gente resolve junto, no café.</p>
-    </div>
-  </article>
-
-  <article class="card" id="dor">
-    <div class="card-h"><h2>Traga a sua maior dor</h2><span class="s">5 minutos</span></div>
-    <div class="card-b">
-      <p>No sábado, cada um resolve a primeira versão da <b>sua</b> maior dor. Escolha agora:</p>
-      <ol class="passos">
-        <li><b>A dor.</b> Pode ser um <b>processo</b>, uma tarefa que toma tempo ou dá erro ("cada proposta sai do zero", "perco 40 minutos por resumo"), ou o próprio <b>negócio</b> ("as vendas caíram", "não sei qual produto dá lucro", "o caixa aperta todo mês").</li>
-        <li><b>O número de hoje:</b> horas por semana, erros por mês, ou vendas, margem, caixa.</li>
-        <li><b>2 ou 3 exemplos reais</b> dela no notebook: a planilha, o relatório, o contrato, o e-mail. Sem dado de verdade, ele não resolve.</li>
-      </ol>
-      <p class="nota">Dor do negócio é grande? Tudo bem. No sábado o Claude te ajuda a achar a causa e o primeiro pedaço pra atacar, que já te ajuda na segunda-feira.</p>
-    </div>
-  </article>
-
-  <article class="card" id="terminal">
-    <div class="card-h"><h2>Quer adiantar? Instale o Claude Code</h2><span class="s">opcional · 10 minutos</span></div>
-    <div class="card-b">
-      <p>É o Claude que trabalha direto nas pastas do seu computador. A gente usa no sábado. <b>Não precisa instalar antes:</b> a gente instala junto na sala. Mas, se quiser, leva 10 minutos.</p>
-      <div class="os" role="tablist" aria-label="Seu computador">
-        <button class="q" type="button" role="tab" data-os="mac" aria-selected="true">Mac</button>
-        <button class="q" type="button" role="tab" data-os="win" aria-selected="false">Windows</button>
-      </div>
-      <div class="os-p" data-os="mac">
-        <ol class="passos">
-          <li><b>Abra o Terminal:</b> <code>Cmd + Espaço</code>, digite <code>Terminal</code> e Enter.</li>
-          <li><b>Copie o comando</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Terminou quando aparecer <code>successfully installed</code>.</li>
-        </ol>
-        <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div>
-        <ol class="passos" start="3">
-          <li><b>Feche o Terminal inteiro</b> (<code>Cmd + Q</code>) e abra de novo. Cole o comando de conferir. Apareceu um número? Pronto.</li>
-        </ol>
-      </div>
-      <div class="os-p" data-os="win" hidden>
-        <ol class="passos">
-          <li><b>Abra o PowerShell:</b> menu Iniciar, digite <code>PowerShell</code> e Enter. A linha tem que começar com <code>PS C:\</code>.</li>
-          <li><b>Copie o comando</b> inteiro, cole (<code>Ctrl + V</code>) e Enter. Parece parado, mas está baixando. No fim aparece um número, tipo <code>2.1.3xx (Claude Code)</code>. Pronto.</li>
-        </ol>
-        <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div>
-        <p class="nota">Deu <code>não é reconhecido</code>? Feche <b>todas</b> as janelas do PowerShell, abra uma nova e cole o comando de conferir.</p>
-      </div>
-      <div class="cx" data-p="ver" data-l="Conferir" data-t="Comando"></div>
-      <p><b>Último passo:</b> digite <code>claude</code> e Enter. Ele abre o navegador: entre com a mesma conta do app. Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
-      <details class="erros">
-        <summary>Deu erro? Ache a mensagem aqui</summary>
-        <div class="os-p" data-os="mac">
-          <dl>
-            <dt><code>command not found: claude</code></dt>
-            <dd>Feche o Terminal e abra um novo. Continuou? Rode o comando abaixo e abra outro Terminal.</dd>
-          </dl>
-          <div class="cx" data-p="pathmac" data-l="Se precisar · Mac" data-t="Comando"></div>
-          <dl>
-            <dt><code>dyld</code> ou <code>built for Mac OS X 13.0</code></dt>
-            <dd>macOS antigo. Atualize em Ajustes do Sistema › Geral › Atualização de Software. Não dá? Na sala a gente resolve.</dd>
-          </dl>
-        </div>
-        <div class="os-p" data-os="win" hidden>
-          <dl>
-            <dt><code>O termo 'claude' não é reconhecido</code></dt>
-            <dd>Feche todas as janelas do PowerShell e abra uma nova. Continuou? Cole o comando abaixo.</dd>
-          </dl>
-          <div class="cx" data-p="pathwin" data-l="Avisar o Windows onde o claude está" data-t="Comando"></div>
-          <dl>
-            <dt><code>'irm' não é reconhecido</code></dt>
-            <dd>Você está no Prompt de Comando, não no PowerShell (a linha não começa com <code>PS</code>). Feche e abra o PowerShell pelo Iniciar.</dd>
-            <dt><code>Could not create SSL/TLS secure channel</code></dt>
-            <dd>Windows 10 antigo. Use este:</dd>
-          </dl>
-          <div class="cx" data-p="tlswin" data-l="Se precisar · Windows 10 antigo" data-t="Comando"></div>
-          <dl>
-            <dt><code>O sistema não pode encontrar o caminho especificado</code></dt>
-            <dd>Cole <code>cd ~</code>, Enter, e tente de novo.</dd>
-          </dl>
-        </div>
-        <p class="nota">Pediu pra assinar plano? O Claude Code só roda no Pro ou no Max.</p>
-      </details>
-    </div>
-  </article>
-</section>
-
 <!-- =================== SEXTA =================== -->
 <section id="sexta" role="tabpanel" aria-labelledby="t-sexta" hidden>
   <div class="sai"><b>Hoje você sai com:</b> o seu perfil, a pasta Meu Claude com a memória, o e-mail ligado e a sua primeira habilidade (skill).</div>
   <p class="regra">Tudo na aba Code, dentro da pasta Meu Claude.</p>
+
+  <article class="card" id="confira">
+    <div class="card-h"><h2>Antes de começar, confira</h2></div>
+    <div class="card-b">
+      <label class="ok"><input type="checkbox" data-k="c1"><span><b>Claude Pro</b> assinado (clique na sua inicial e veja "Pro"). O grátis não funciona.</span></label>
+      <label class="ok"><input type="checkbox" data-k="c2"><span><b>App do Claude</b> instalado no computador: claude.com/download. É o programa, não o site.</span></label>
+      <label class="ok"><input type="checkbox" data-k="c3"><span><b>Google Drive pra computador</b> instalado: google.com/drive/download. Ele aparece na lateral do Explorador de Arquivos (no Mac, Finder).</span></label>
+      <p class="nota">Faltou algum? Levanta a mão que a gente resolve junto.</p>
+    </div>
+  </article>
 
 
   <article class="card" id="imersao">
@@ -589,10 +488,11 @@ pre code{background:none;padding:0}
     <div class="card-b">
       <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade. A dor é do negócio ("vendo pouco")? Ele te ajuda a achar a tarefa por trás dela.</p>
       <ol class="passos">
-        <li>Aba Code › pasta Meu Claude › sessão nova.</li>
-        <li>Cole o 6 e responda a entrevista. Vai e volta até o "agora sim".</li>
+        <li>Aba Code › pasta Meu Claude › sessão nova. Dê nome à sessão pela tarefa (ex.: "Dor: conciliação de vendas"), pra não se perder na lista da aba Code.</li>
+        <li>Cole o 6 e vá conversando. Vai e volta até o "agora sim".</li>
         <li>Disse "agora sim"? Cole o 7.</li>
       </ol>
+      <p class="leia">Não é pra acertar de primeira. Responde, pergunta, discorda. É assim que se trabalha com ele.</p>
       <div class="cx" data-p="p4a" data-n="6" data-l="A sua dor"></div>
       <div class="cx" data-p="p4bc" data-n="7" data-l="Vira habilidade e salva"></div>
       <p class="nota">Não salvou? Personalizar › Habilidades › + › Criar habilidade › Enviar o arquivo. Precisa estar ligado: Capacidades › Execução de código.</p>
@@ -621,12 +521,73 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>Pra amanhã</h2></div>
     <div class="card-b">
       <ol class="passos">
-        <li>Confira os <b>2 ou 3 exemplos reais da sua dor</b> no notebook (<a class="vai" href="#dor">qual dor?</a>).</li>
-        <li>Se quiser, <a class="vai" href="#terminal">instale o Claude Code</a> hoje. Senão, a gente instala junto amanhã às 8h30.</li>
+        <li>Confira os <b>2 ou 3 exemplos reais da sua dor</b> no notebook: a planilha, o relatório, o contrato, o e-mail.</li>
+        <li>Se der, <a class="vai" href="#terminal">instale o terminal</a> hoje. Senão, a gente instala junto amanhã às 8h30.</li>
       </ol>
       <label class="ok"><input type="checkbox" data-k="s7"><span>Exemplos da dor no notebook</span></label>
     </div>
   </article>
+
+  <article class="card" id="terminal">
+    <div class="card-h"><h2>Pra amanhã · Instale o terminal</h2><span class="s">10 minutos</span></div>
+    <div class="card-b">
+      <p>A aba Code já é o Claude Code. O terminal é o mesmo Claude, numa janela própria. Instale hoje, se der. Não deu? Amanhã às 8h30 a gente instala junto.</p>
+      <div class="os" role="tablist" aria-label="Seu computador">
+        <button class="q" type="button" role="tab" data-os="mac" aria-selected="true">Mac</button>
+        <button class="q" type="button" role="tab" data-os="win" aria-selected="false">Windows</button>
+      </div>
+      <div class="os-p" data-os="mac">
+        <ol class="passos">
+          <li>Finder › botão direito na pasta <b>Meu Claude</b> › Serviços › <b>Novo Terminal na Pasta</b>. Não aparece? Arraste a pasta pro ícone do Terminal no Dock.</li>
+          <li><b>Copie o comando</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Espere aparecer <code>successfully installed</code>.</li>
+        </ol>
+        <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div>
+        <ol class="passos" start="3">
+          <li>Feche o Terminal (<code>Cmd + Q</code>), abra de novo pela pasta e digite <code>claude</code>.</li>
+        </ol>
+      </div>
+      <div class="os-p" data-os="win" hidden>
+        <ol class="passos">
+          <li>Microsoft Store › busque <b>Windows Terminal</b> › Obter. No Windows 11 ele já vem: pule.</li>
+          <li>Explorador de Arquivos › botão direito na pasta <b>Meu Claude</b> › <b>Abrir no Terminal</b>.</li>
+          <li><b>Copie o comando</b>, cole (<code>Ctrl + V</code>) e Enter. Parece parado, mas está baixando. Espere aparecer <code>successfully installed</code>.</li>
+        </ol>
+        <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div>
+        <ol class="passos" start="4">
+          <li>Feche o terminal, abra de novo pela pasta e digite <code>claude</code>.</li>
+        </ol>
+      </div>
+      <p>Ele abre o navegador: entre com a mesma conta do app. Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
+      <details class="erros">
+        <summary>Deu erro?</summary>
+        <div class="os-p" data-os="mac">
+          <dl>
+            <dt><code>command not found: claude</code></dt>
+            <dd>Feche o Terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo e abra de novo.</dd>
+          </dl>
+          <div class="cx" data-p="pathmac" data-l="Se precisar · Mac" data-t="Comando"></div>
+          <dl>
+            <dt><code>dyld</code> ou <code>built for Mac OS X 13.0</code></dt>
+            <dd>macOS antigo. Na sala a gente resolve.</dd>
+          </dl>
+        </div>
+        <div class="os-p" data-os="win" hidden>
+          <dl>
+            <dt><code>O termo 'claude' não é reconhecido</code></dt>
+            <dd>Feche o terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo.</dd>
+          </dl>
+          <div class="cx" data-p="pathwin" data-l="Avisar o Windows onde o claude está" data-t="Comando"></div>
+          <dl>
+            <dt>Qualquer outro erro</dt>
+            <dd>Windows antigo ou outra coisa. Na sala a gente resolve.</dd>
+          </dl>
+        </div>
+        <p class="nota">Pediu pra assinar plano? O Claude Code só roda no Pro ou no Max.</p>
+      </details>
+      <label class="ok"><input type="checkbox" data-k="s9"><span>Digitei claude e ele abriu</span></label>
+    </div>
+  </article>
+
 </section>
 
 <!-- =================== SÁBADO =================== -->
@@ -862,12 +823,7 @@ RESTRIÇÕES: Só olha: não clica em salvar, enviar, alterar ou pagar. Nunca di
 FORMATO: No fim, salva o que aprendeu em SISTEMAS.md na pasta.`,
 p3b:`Abre a Calculadora do computador e calcula quanto é 15% de 2.380. Deixa o resultado na tela pra eu ver.`,
 p3c:`No meu Chrome, entra no [site ou sistema que eu uso toda semana] e faz [a tarefa que eu faço lá toda semana]. Antes de clicar em qualquer botão que salva, envia ou paga, me mostra o que vai fazer e espera eu dizer ok.`,
-p4a:`CONTEXTO: A minha maior dor está no meu perfil. Ela pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado).
-OBJETIVO: Atacar um pedaço dela hoje e depois transformar isso na minha primeira habilidade (skill). Por quê: o que se repete, eu não quero explicar de novo.
-SUCESSO: Eu olho o resultado e digo "agora sim".
-TAREFA: Me entrevista, uma pergunta por vez: 1. Qual é a dor; se for do negócio, me ajuda a achar a tarefa que se repete por trás dela e que dá pra começar hoje. 2. O que entra: que planilha, arquivo, e-mail ou informação eu uso hoje (se estiver na pasta, lê de lá). 3. O que sai: o que eu preciso ter na mão no fim pra decidir ou agir. Depois, faz a primeira versão de verdade com o que eu tenho.
-RESTRIÇÕES: Nunca inventa número sem avisar. Se faltar dado, me pede; se eu não tiver, usa dado de exemplo e avisa que é exemplo.
-ANTES: Me mostra como vai ficar antes de fazer. No fim, me pergunta o que mudar.`,
+p4a:`Quero começar a resolver uma dor do meu negócio hoje. Com base no que você já sabe de mim, me ajuda a escolher por onde começar: me faz uma pergunta por vez até a gente decidir qual dor atacar e qual o primeiro pedaço dela. Depois me diz o primeiro passo e a gente vai fazendo junto.`,
 p4b:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill). Escreve: o nome, quando usar, o que ela lê na pasta, o que ela pergunta se faltar, e o formato da entrega. Usa este resultado como exemplo e me mostra pra eu revisar.`,
 p4c:`Salva essa habilidade na minha conta. Se não der pra salvar daqui, gera o arquivo dela na pasta pra eu subir.`,
 l1:`Me entrevista sobre a minha empresa, uma pergunta por vez: produtos, regras e o que sempre dá errado. No fim, atualiza o CONTEXTO.md da pasta com o que aprendeu.`,
@@ -875,7 +831,7 @@ l2:`Com o que você já sabe de mim, quais três conectores (MCP) mais ajudam o 
 l3:`Agenda um resumo do meu e-mail pra toda segunda às 7h. Antes de salvar, me mostra como ficou.`,
 l4:`Com tudo o que eu te contei, quais três tarefas da minha semana você faria sozinho? Começa pela primeira agora e me chama só no fim.`,
 mac:`curl -fsSL https://claude.ai/install.sh | bash`,
-win:`irm https://claude.ai/install.ps1 | iex; $d = "$env:USERPROFILE\\.local\\bin"; $env:PATH = "$d;$env:PATH"; [Environment]::SetEnvironmentVariable('PATH', "$([Environment]::GetEnvironmentVariable('PATH','User'));$d", 'User'); claude --version`,
+win:`irm https://claude.ai/install.ps1 | iex`,
 ver:`claude --version`,
 git:`git --version`,
 model:`/model`,
@@ -958,7 +914,7 @@ function poeQuem(q){
 }
 document.querySelectorAll(".quem .q").forEach(b=>b.addEventListener("click",()=>poeQuem(b.dataset.q)));
 poeQuem(P26[LS.get("quem")]?LS.get("quem"):"SOZINHO");
-const DIAS=["antes","sexta","sabado","depois"];
+const DIAS=["sexta","sabado","depois"];
 function abre(dia){
   DIAS.forEach(d=>{const on=d===dia;document.getElementById(d).hidden=!on;document.getElementById("t-"+d).setAttribute("aria-selected",on)});
   LS.set("dia",dia);
@@ -996,8 +952,7 @@ document.querySelectorAll("a.vai").forEach(a=>a.addEventListener("click",e=>{
 (function(){
   const h=(location.hash||"").slice(1);const c=h&&document.getElementById(h);
   if(c&&c.closest("section[role=tabpanel]")){if(DIAS.includes(h))abre(h);else vai(c,c.classList.contains("cx")?"center":"start");return}
-  const t=Date.now();let dia="antes";
-  if(t>=Date.parse("2026-12-04T09:00:00Z"))dia="sexta";   // sexta 4/12, 6h em SP
+  const t=Date.now();let dia="sexta";
   if(t>=Date.parse("2026-12-05T09:00:00Z"))dia="sabado";  // sábado 5/12, 6h em SP
   if(t>=Date.parse("2026-12-06T09:00:00Z"))dia="depois";
   abre(dia);
