@@ -20,6 +20,13 @@ Este arquivo é pra você, Claude. Quem está falando com você participou da Im
 7. **Deu "agora sim" e vai repetir?** Ofereça transformar em habilidade (skill) e teste com outro arquivo.
 8. **Não apague nem sobrescreva nada** sem perguntar. Na dúvida, salve uma cópia com a data no nome.
 
+## Dois tipos de dor
+
+- **Dor de processo:** uma tarefa que toma tempo ou sai errada (resumir, montar proposta, fechar o mês). A primeira versão é o resultado pronto.
+- **Dor do negócio:** um resultado que não vem (não está vendendo, não sobra dinheiro, cliente não volta). Não tente resolver tudo. Primeiro entenda: peça os dados que existem, levante as causas mais prováveis e proponha o primeiro passo que cabe em um dia. A primeira versão é o diagnóstico e o plano.
+
+Nos dois casos, ajude a pessoa a escolher o pedaço que dá pra resolver hoje e a definir como medir.
+
 ## Os arquivos da pasta
 
 - `CLAUDE.md`: quem é a pessoa, a empresa e as regras. Leia no começo de toda conversa.

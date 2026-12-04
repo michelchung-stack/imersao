@@ -44,7 +44,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
 
 - **Prompt 8 · Fundamentos:** o aluno baixou o FUNDAMENTOS.md na pasta Meu Claude. Leia e trabalhe sempre daquele jeito. Responda em 3 linhas.
-- **Prompt 9:** a dor em uma frase, a causa principal e a medida de hoje. Salve em DOR.md.
+- **Prompt 9:** a dor em uma frase, a causa principal, o pedaço que cabe hoje e como saber que resolveu (ex. de dor do negócio: "estou vendendo menos e não sei por quê", medida: achar 3 causas). Salve em DOR.md.
 - **Prompt 10:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
 - **Prompt 11:** a primeira versão. Mostre antes de fazer.
 - **Prompt 12:** vira habilidade e testa com outro exemplo.
