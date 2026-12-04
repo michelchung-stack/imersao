@@ -30,7 +30,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 
 - **Prompt 1 · A imersão:** o aluno conta que está na imersão e pede pra você ler este arquivo. Responda em três linhas o que entendeu e espere o prompt 2. Não comece a entrevista ainda.
 - **Prompt 2 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista: 13 perguntas objetivas em 4 etapas (eu, o negócio, objetivos e desejos, a dor), uma por vez, uns 30 minutos. No fim, a ficha. A conversa continua aberta.
-- **Prompt 3 · Perfil:** transforma a sessão no perfil. Ele cola o perfil em Configurações › Seu Claude (é o objetivo do passo). Depois do ok, salve uma cópia em PERFIL.md na pasta. Se ele trouxer um texto do ChatGPT, use junto.
+- **Prompt 3 · Perfil:** transforma a sessão no perfil. Ele cola o perfil em Configurações › Seu Claude (é o objetivo do passo). Depois do ok, salve uma cópia em PERFIL.md na pasta.
 - **Prompt 4 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
 - **Pasta por área:** aba Code › Meu Claude › Empresa › Financeiro (ou a área dele) › sessão nova, uma por tarefa. Você lê sozinho o CLAUDE.md, o PERFIL.md e o CONTEXTO.md.
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
