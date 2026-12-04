@@ -540,9 +540,9 @@ pre code{background:none;padding:0}
         <button type="button" role="tab" class="q" data-q="TIME" aria-selected="false">Time</button>
       </div>
       <p class="nota" id="quem-dica"></p>
-      <ol class="passos"><li>Na mesma conversa do prompt 1, cole o prompt 2 e envie.</li><li>Responda uma pergunta por vez, escrevendo ou falando no microfone.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
+      <ol class="passos"><li>Na mesma conversa do prompt 1, cole o prompt 2 e envie.</li><li>Ele faz 13 perguntas em 4 etapas, uma por vez: você, o negócio, objetivos e desejos, a dor. Responda do seu jeito, de preferência falando no microfone. Uns 30 minutos.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
       <div class="cx" data-p="p26" data-n="2" data-l="Se apresentar" id="cx26"></div>
-      <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou o resumo</span></label>
+      <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou a minha ficha</span></label>
     </div>
   </article>
 
@@ -832,8 +832,8 @@ RESTRIÇÕES: [o que não fazer, e o motivo]
 ANTES: Me faça perguntas se faltar algo e mostre o plano. Só depois, executa.`,
 perfil:`Agora transforma esta conversa no meu perfil: o texto que você vai ler no começo de toda conversa nova.
 1. Usa só o que eu respondi aqui. Faltou algo importante? Me pergunta antes de escrever.
-2. Escreve como regras curtas, em tópicos, nos mesmos blocos do resumo.
-3. Põe as minhas dores e o meu objetivo num bloco curto "Meu foco agora".
+2. Escreve como regras curtas, em tópicos, nos mesmos blocos da ficha.
+3. Mantém os meus objetivos e desejos e põe a minha dor num bloco curto "Meu foco agora".
 4. Acrescenta estas regras:
 - Não concorda comigo só pra me agradar. Se eu estiver errado, diz e explica por quê.
 - Sem elogio e sem enrolação: vai direto ao ponto.
@@ -886,8 +886,102 @@ fullwin:`& "$env:USERPROFILE\\.local\\bin\\claude.exe"`,
 casa:`cd ~`,
 tlswin:`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://claude.ai/install.ps1 | iex`,
 };
-const P26={"SOZINHO": "CONTEXTO: Vou usar você todo dia no meu trabalho, mas ainda não te contei nada sobre mim nem sobre o meu negócio.\nPÚBLICO: Eu. No próximo passo, esse resumo vira o meu perfil, que você lê no começo de toda conversa.\nINSUMOS: Só as minhas respostas. Vou responder escrevendo ou falando no microfone.\nOBJETIVO: Que você me conheça de verdade, pra eu não precisar me explicar de novo a cada conversa. O foco é o trabalho, mas também quero ajuda na vida pessoal.\nSUCESSO: Eu leio o resumo e penso: \"sou eu\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta minha. O que eu não respondi, marca como FALTOU.\nTAREFA: Me entrevista. Começa pelo básico: o que eu faço, o que eu vendo, pra quem, e qual é o meu papel. Depois, as minhas dores: o que hoje mais me toma tempo, dá errado ou me tira o sono no trabalho. Em seguida, qual dessas é a dor principal e qual é o meu objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no meu negócio, como eu decido, como você deve falar comigo, quando você age sem eu pedir, o que você nunca deve fazer e como eu gosto de receber as respostas. No fim, duas perguntas sobre a vida pessoal: como é a minha rotina fora do trabalho (família, casa, saúde) e o que mais pesa nela hoje.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo quatorze. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\" e um bloco curto \"Vida pessoal\". Até 500 palavras. Depois do resumo, me sugere uma primeira tarefa simples pra gente fazer juntos essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de alguém novo na equipe: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que eu não disse. Nada de adjetivo vago (\"seja direto\"): cada regra vira uma frase que dá pra seguir. A vida pessoal só entra se eu quiser responder: se eu disser \"pula\", pula.\nANTES: Só escreve o resumo depois de terminar as perguntas. Começa agora pela primeira.", "CASAL": "CONTEXTO: Somos um casal e tocamos o negócio juntos. Vamos usar você todo dia no trabalho, mas ainda não te contamos nada sobre nós nem sobre o negócio.\nPÚBLICO: Nós dois. No próximo passo, esse resumo vira o perfil de cada um (cada um cola na sua conta) e mostra que somos dois decidindo.\nINSUMOS: Só as nossas respostas. Vamos responder juntos, escrevendo ou falando no microfone.\nOBJETIVO: Que você conheça os dois e como a gente divide o negócio, pra ajudar sem a gente precisar se explicar de novo, e pra sugerir planos que funcionem pros dois.\nSUCESSO: Os dois leem o resumo e pensam: \"somos nós\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se ficou claro quem cuida de quê. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista nós dois. Começa pelo básico: o que fazemos, o que vendemos, pra quem, e o papel de cada um. Depois, as nossas dores: o que hoje mais toma tempo, dá errado ou tira o sono de cada um no negócio. Em seguida, qual é a dor principal e qual é o nosso objetivo pros próximos meses. Depois cobre seis assuntos: o que é fixo no negócio, como decidimos (sozinhos ou juntos, e quem dá a palavra final em quê), como você deve falar com cada um, quando você age sem pedir, o que você nunca deve fazer e como gostamos de receber as respostas. No fim, uma pergunta sobre a vida a dois: o que pesa hoje em conciliar casa e negócio.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta; quando a resposta puder ser diferente pra cada um, pergunta pros dois. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem cuida de quê\" e \"Vida a dois\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pra fazermos juntos com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a ficha de uma dupla de sócios nova: curta, em tópicos, com o nome de cada um quando for diferente.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Se a gente discordar numa resposta, registra as duas visões em vez de escolher uma.\nANTES: Primeiro pergunta o nome dos dois. Só escreve o resumo depois de terminar as perguntas. Começa agora.", "TIME": "CONTEXTO: Estamos em um time da mesma empresa, fazendo isso juntos. Vamos usar você todo dia, mas ainda não te contamos nada sobre a empresa nem sobre quem faz o quê.\nPÚBLICO: O time inteiro. O resumo vai virar o \"manual do time\": a base que cada um cola no próprio perfil e que, mais tarde, vira o CLAUDE.md da pasta da empresa.\nINSUMOS: Só as nossas respostas. Uma pessoa digita; todo mundo responde, falando ou escrevendo.\nOBJETIVO: Que você conheça a empresa e o papel de cada um, pra qualquer pessoa do time conseguir pedir ajuda sem se explicar do zero.\nSUCESSO: Qualquer um do time lê o resumo e pensa: \"é assim que a gente trabalha\".\nCONFERIR: Antes de entregar, confere se cada linha veio de uma resposta nossa e se cada pessoa aparece com o seu papel. O que a gente não respondeu, marca como FALTOU.\nTAREFA: Entrevista o time. Começa pelo básico: o que a empresa faz, o que vende, pra quem, e quem está aqui (nome e função de cada um). Depois, as dores do time: o que hoje mais toma tempo ou dá errado no trabalho de cada um. Em seguida, qual é a dor principal da empresa e qual é o objetivo do time pros próximos meses. Depois cobre seis assuntos: o que é fixo na empresa, como o time decide (quem aprova o quê), como você deve falar com o time, quando você age sem pedir, o que você nunca deve fazer e como o time gosta de receber as respostas. No fim, uma pergunta: onde o trabalho mais trava entre uma pessoa e outra.\nFORMATO: Uma pergunta por vez, curta, com um exemplo de resposta. No máximo dezesseis. No fim, o resumo em seis blocos com esses nomes, mais \"Dores e objetivo\", \"Quem é quem\" e \"Onde trava\". Até 500 palavras. Depois do resumo, sugere uma primeira tarefa simples pro time fazer com você essa semana, que ataque a dor principal.\nEXEMPLO: Como a página de boas-vindas de um funcionário novo na empresa: curta, em tópicos.\nRESTRIÇÕES: Nada de inventar o que a gente não disse. Nada de adjetivo vago: cada regra vira uma frase que dá pra seguir. Nada de vida pessoal aqui: é o manual do time.\nANTES: Primeiro pergunta quem está no time. Só escreve o resumo depois de terminar as perguntas. Começa agora."};
-const DICA={"SOZINHO": "Você vai usar o Claude sozinho. O foco é a empresa; no fim ele faz duas perguntas leves sobre a vida pessoal (pode dizer \"pula\").", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola o resumo na própria conta.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil."};
+const P26={"SOZINHO": "Quero que você me conheça de verdade, em uns 30 minutos. Me entrevista em 4 etapas, 13 perguntas no total.
+
+Como perguntar:
+- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".
+- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".
+- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.
+- Se eu não souber, pula e marca como FALTOU.
+
+Me pergunta, nesta ordem:
+
+Etapa 1 · Eu
+1. O meu nome e o meu papel na empresa.
+2. Como é o meu dia normal de trabalho: as 3 coisas que mais ocupam o meu tempo.
+3. Como eu decido as coisas (sozinho, com sócio, olhando número, no feeling) e como eu quero que você fale comigo (direto, em tópicos, com números, com exemplos).
+
+Etapa 2 · O meu negócio
+4. O que a empresa vende e pra quem.
+5. Onde vende e quantas pessoas trabalham comigo.
+6. Que ferramentas eu uso todo dia (planilha, sistema, WhatsApp, e-mail…).
+7. Qual número eu olho pra saber se o mês foi bom.
+
+Etapa 3 · Os meus objetivos e desejos
+8. Onde eu quero que a empresa esteja daqui a 12 meses, com um número.
+9. O que eu desejo pra mim: tempo, dinheiro, família, saúde, o que eu quero viver.
+10. O que hoje mais me impede de chegar lá.
+
+Etapa 4 · A minha dor
+11. Qual tarefa mais me toma tempo ou dá errado toda semana.
+12. Como ela é feita hoje, passo a passo, e quanto tempo leva.
+13. Se ela estivesse resolvida, o que eu faria com esse tempo.
+
+No fim, escreve a minha ficha em tópicos, até 400 palavras, em 5 blocos: Quem sou, O negócio, Como falar comigo, Objetivos e desejos, Meu foco agora (a dor). Usa só o que eu respondi; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "CASAL": "Somos um casal e tocamos o negócio juntos. Queremos que você conheça nós dois, em uns 30 minutos. Entrevista a gente em 4 etapas, 13 perguntas no total.
+
+Como perguntar:
+- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".
+- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".
+- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.
+- Se eu não souber, pula e marca como FALTOU.
+- Quando a resposta puder ser diferente pra cada um, pergunta pros dois.
+
+Pergunta pra gente, nesta ordem:
+
+Etapa 1 · Nós dois
+1. O nosso nome e o papel de cada um na empresa.
+2. Quem cuida de quê no dia a dia.
+3. Como a gente decide (quem dá a palavra final em quê) e como você deve falar com cada um (direto, em tópicos, com números, com exemplos).
+
+Etapa 2 · O nosso negócio
+4. O que a empresa vende e pra quem.
+5. Onde vende e quantas pessoas trabalham com a gente.
+6. Que ferramentas a gente usa todo dia (planilha, sistema, WhatsApp, e-mail…).
+7. Qual número a gente olha pra saber se o mês foi bom.
+
+Etapa 3 · Os nossos objetivos e desejos
+8. Onde a gente quer que a empresa esteja daqui a 12 meses, com um número.
+9. O que cada um deseja pra si e o que a gente deseja como casal: tempo, dinheiro, família, saúde.
+10. O que hoje mais impede a gente de chegar lá.
+
+Etapa 4 · A nossa dor
+11. Qual tarefa mais toma o nosso tempo ou dá errado toda semana.
+12. Como ela é feita hoje, passo a passo, quem faz e quanto tempo leva.
+13. Se ela estivesse resolvida, o que a gente faria com esse tempo.
+
+No fim, escreve a ficha da dupla em tópicos, até 400 palavras, em 6 blocos: Quem somos, Quem cuida de quê, O negócio, Como falar com cada um, Objetivos e desejos, Nosso foco agora (a dor). Usa só o que a gente respondeu; se a gente discordar, registra as duas visões; o que faltou, marca como FALTOU. Começa agora pela pergunta 1.", "TIME": "Somos um time da mesma empresa. Queremos que você conheça a empresa e quem faz o quê, em uns 30 minutos. Uma pessoa digita, todo mundo responde. Entrevista a gente em 4 etapas, 13 perguntas no total.
+
+Como perguntar:
+- Uma pergunta por vez, objetiva, com um exemplo de resposta. Nada de pergunta ampla tipo \"me conta tudo\".
+- Antes de cada pergunta, mostra onde estamos: \"Etapa 1 de 4 · pergunta 2 de 3\".
+- Posso responder do jeito que eu quiser, longo ou curto. Se a resposta abrir um ponto importante, faz no máximo uma pergunta a mais sobre ele e segue.
+- Se eu não souber, pula e marca como FALTOU.
+
+Pergunta pra gente, nesta ordem:
+
+Etapa 1 · O nosso time
+1. Quem está aqui: o nome e a função de cada um.
+2. Quem aprova o quê.
+3. Onde o nosso trabalho mais trava entre uma pessoa e outra, e como você deve falar com o time (direto, em tópicos, com números, com exemplos).
+
+Etapa 2 · O nosso negócio
+4. O que a empresa vende e pra quem.
+5. Onde vende e quantas pessoas trabalham na empresa.
+6. Que ferramentas o time usa todo dia (planilha, sistema, WhatsApp, e-mail…).
+7. Qual número a empresa olha pra saber se o mês foi bom.
+
+Etapa 3 · Os nossos objetivos
+8. Onde a empresa quer estar daqui a 12 meses, com um número.
+9. O que o time deseja: o que cada um quer que melhore no próprio trabalho.
+10. O que hoje mais impede a gente de chegar lá.
+
+Etapa 4 · A nossa dor
+11. Qual tarefa mais toma o nosso tempo ou dá errado toda semana.
+12. Como ela é feita hoje, passo a passo, quem faz e quanto tempo leva.
+13. Se ela estivesse resolvida, o que o time faria com esse tempo.
+
+No fim, escreve o manual do time em tópicos, até 400 palavras, em 6 blocos: Quem é quem, Quem aprova o quê, O negócio, Como falar com o time, Objetivos, Nosso foco agora (a dor). Usa só o que a gente respondeu; o que faltou, marca como FALTOU. Começa agora pela pergunta 1."};
+const DICA={"SOZINHO": "Você vai usar o Claude sozinho. São 13 perguntas em 4 etapas, uma por vez. Responda do seu jeito, de preferência falando. Uns 30 minutos.", "CASAL": "Vocês tocam o negócio juntos. Respondam os dois, num notebook só; no fim, cada um cola a ficha na própria conta. Uns 30 minutos.", "TIME": "Vocês são da mesma empresa. Uma pessoa digita e todo mundo responde; sai o manual do time, que cada um cola no próprio perfil. Uns 30 minutos."};
 
 Object.assign(P,{
 imersao:`Oi, Claude. Estou na Imersão de IA da R2 Growth, hoje e amanhã, em São Paulo. A R2 é a consultoria do Michel e do Thiago: empresários que vendem em marketplace e montaram com IA as ferramentas que rodam nas próprias empresas. A imersão não é curso, é implementação: eu saio daqui com você trabalhando no meu negócio.
