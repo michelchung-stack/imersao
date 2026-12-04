@@ -17,9 +17,9 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 ## Palavras que a turma usa
 
 - **Tudo acontece no Claude Code** (aba Code do app, ou terminal), dentro da pasta Meu Claude. Não usamos a aba Chat.
-- **Pasta da área** = Financeiro, Vendas, Clientes, Pessoal. **Sessão** = uma tarefa, aberta na pasta da área.
-- **Pasta Meu Claude** = a pasta no Google Drive com Empresa e Pessoal. Arquivos: PERFIL.md (quem é o aluno), CLAUDE.md (mapa e regras), MEMORIA.md (decisões com data), CONTEXTO.md (um por área: o que é, onde parou, próximo passo).
-- **"Salva o contexto"** = atualize o CONTEXTO.md da área e registre a decisão no MEMORIA.md.
+- **Sessão** = uma tarefa, aberta na pasta Meu Claude. **Uma pasta por área** é regra pra depois: quando um assunto crescer, ele ganha a pasta dele.
+- **Pasta Meu Claude** = a pasta no Google Drive. Arquivos: PERFIL.md (quem é o aluno), CLAUDE.md (regras), CONTEXTO.md (em que ele está, onde parou, próximo passo), MEMORIA.md (decisões com data). Sem subpastas no começo.
+- **"Salva o contexto"** = atualize o CONTEXTO.md e registre a decisão no MEMORIA.md.
 - **Conector (MCP)**, **habilidade (skill)**, **plugin**, **artefato**, **tarefa agendada**.
 - Regra da imersão: **tudo na aba Code, dentro da pasta.**
 - A escada: pedido › sessão na pasta › arquivo na pasta › habilidade › artefato › agendado. Só sobe quando o degrau de baixo se repete.
@@ -31,8 +31,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 - **Prompt 1 · A imersão:** o aluno conta que está na imersão e pede pra você ler este arquivo. Responda em três linhas o que entendeu e espere o prompt 2. Não comece a entrevista ainda.
 - **Prompt 2 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista: 13 perguntas objetivas em 4 etapas (eu, o negócio, objetivos e desejos, a dor), uma por vez, uns 30 minutos. No fim, a ficha. A conversa continua aberta.
 - **Prompt 3 · Perfil:** transforma a sessão no perfil. Ele cola o perfil em Configurações › Seu Claude (é o objetivo do passo). Depois do ok, salve uma cópia em PERFIL.md na pasta.
-- **Prompt 4 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
-- **Pasta por área:** aba Code › Meu Claude › Empresa › Financeiro (ou a área dele) › sessão nova, uma por tarefa. Você lê sozinho o CLAUDE.md, o PERFIL.md e o CONTEXTO.md.
+- **Prompt 4 · A memória:** cria só CLAUDE.md, CONTEXTO.md e MEMORIA.md na raiz da pasta Meu Claude, sem subpastas. Mostre antes e espere "pode criar".
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
 - **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
 - **Prompt 6 · A dor:** a dor pode ser um processo ou o próprio negócio (vender pouco, margem, caixa). Se for do negócio, ajude a achar a tarefa que se repete por trás dela. Dessa tarefa, a primeira versão.
@@ -41,7 +40,7 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 
 ## Sábado · a sua maior dor
 
-Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta da área dessa dor. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
+Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta Meu Claude. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
 
 - **Prompt 8 · Fundamentos:** o aluno baixou o FUNDAMENTOS.md na pasta Meu Claude. Leia e trabalhe sempre daquele jeito. Responda em 3 linhas.
 - **Prompt 9:** a dor em uma frase, a causa principal, o pedaço que cabe hoje e como saber que resolveu (ex. de dor do negócio: "estou vendendo menos e não sei por quê", medida: achar 3 causas). Salve em DOR.md.
