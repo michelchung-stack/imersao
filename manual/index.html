@@ -553,7 +553,8 @@ pre code{background:none;padding:0}
       <ol class="passos">
         <li><b>Veio do ChatGPT?</b> Cole antes, na mesma sessão, o texto que ele te deu (<a class="vai" href="#chatgpt">como pegar</a>).</li>
         <li>Na mesma sessão da Prática 1, cole o prompt 3 e troque o <span class="br">[colchete]</span>. Confira o perfil que ele escreveu.</li>
-        <li>Gostou? Copie o perfil e cole em <b>Configurações › Seu Claude › Instruções</b>. Ele também guarda uma cópia no PERFIL.md da pasta.</li>
+        <li>Gostou? Copie o perfil inteiro.</li>
+        <li>Clique nas suas iniciais (canto de baixo) › <b>Configurações › Seu Claude › Instruções</b> › cole › Salvar. Ele também guarda uma cópia no PERFIL.md da pasta.</li>
         <li>Teste numa sessão <b>nova</b>, na mesma pasta: "O que você sabe sobre mim?"</li>
       </ol>
       <div class="cx" data-p="perfil" data-n="3" data-l="Criar o perfil"></div>
@@ -585,8 +586,9 @@ pre code{background:none;padding:0}
       <ol class="passos">
         <li>Aba <b>Code</b> › escolha a pasta da área: Meu Claude › Empresa › <b>Financeiro</b> (ou a sua área).</li>
         <li>Sessão nova, uma por tarefa. Ex.: "Fechar o mês".</li>
-        <li>Pergunte: "O que você sabe desta área?"</li>
+        <li>Cole o texto abaixo.</li>
       </ol>
+      <div class="cx" data-p="area" data-l="Pasta da área"></div>
       <p class="nota">Terminou a tarefa? Diga <b>"salva o contexto"</b>. Amanhã, sessão nova na mesma pasta: ele já sabe onde parou.</p>
       <label class="ok"><input type="checkbox" data-k="s4"><span>Abri uma sessão na pasta da área</span></label>
     </div>
@@ -842,7 +844,8 @@ FORMATO: [estrutura, tamanho, tipo de arquivo]
 EXEMPLO: [um modelo de referência]
 RESTRIÇÕES: [o que não fazer, e o motivo]
 ANTES: Me faça perguntas se faltar algo e mostre o plano. Só depois, executa.`,
-perfil:`Agora transforma esta conversa no meu perfil: o texto que você vai ler no começo de toda conversa nova.
+perfil:`POR QUE: Eu acabei de te contar quem eu sou, o meu negócio, os meus objetivos e a minha dor. Agora isso vira o meu perfil, que eu vou colar em Configurações › Seu Claude: assim, em toda conversa e sessão nova, você já começa sabendo quem eu sou, sem eu precisar repetir. Depois disso, a gente organiza a pasta da empresa.
+Agora transforma esta sessão no meu perfil:
 1. Usa só o que eu respondi aqui. Faltou algo importante? Me pergunta antes de escrever.
 2. Escreve como regras curtas, em tópicos, nos mesmos blocos da ficha.
 3. Mantém os meus objetivos e desejos e põe a minha dor num bloco curto "Meu foco agora".
@@ -852,8 +855,9 @@ perfil:`Agora transforma esta conversa no meu perfil: o texto que você vai ler 
 - [Uma coisa que te incomoda ou que você quer sempre]
 5. Deixa de fora a primeira tarefa que você sugeriu: ela não é perfil.
 6. Se a conversa foi do casal ou do time, escreve só o meu perfil.
-Me devolve o perfil inteiro, pronto pra colar em Configurações › Seu Claude, com até 500 palavras. Depois de eu dizer "ok", salva uma cópia em PERFIL.md, nesta pasta.`,
-pasta:`CONTEXTO: Estamos na pasta "Meu Claude". Quero organizar por aqui a minha vida pessoal e todo o trabalho da empresa.
+Me devolve o perfil inteiro, pronto pra colar em Configurações › Seu Claude, com até 500 palavras. Depois de eu dizer "ok", salva uma cópia em PERFIL.md, nesta pasta, e me explica em passos curtos como colar o perfil em Configurações › Seu Claude › Instruções.`,
+pasta:`POR QUE: O perfil diz quem eu sou. A pasta diz onde está cada coisa da minha vida e da empresa. Com ela organizada, você acha sozinho o arquivo certo, lembra do que a gente decidiu e cada área guarda onde parou. Depois disso, eu vou abrir uma sessão por tarefa dentro da pasta de cada área.
+CONTEXTO: Estamos na pasta "Meu Claude". Quero organizar por aqui a minha vida pessoal e todo o trabalho da empresa.
 PÚBLICO: Eu. A pasta fica no Google Drive; se sócio ou equipe forem usar, compartilho com eles só a pasta Empresa, nunca a Pessoal.
 INSUMOS: O meu PERFIL.md, nesta pasta. Se faltar alguma coisa, me pergunta.
 OBJETIVO: Uma pasta organizada do jeito do meu negócio, pra você achar sozinho o arquivo certo de cada assunto e nunca perder o que a gente decidiu.
@@ -912,6 +916,7 @@ Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Lá está o 
 Me responde em três linhas o que você entendeu e espera o prompt 2.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
+area:`Abri esta sessão dentro da pasta de uma área da minha empresa. POR QUE: cada área tem a sua pasta pra você trabalhar só com o que importa nela, e cada tarefa tem a sua sessão pra não misturar assunto. Lê o CLAUDE.md e o CONTEXTO.md desta pasta e me diz em 3 linhas o que você sabe desta área e qual é o próximo passo.`,
 fund:`Lê o FUNDAMENTOS.md e trabalha sempre assim comigo. Me diz em 3 linhas o que entendeu.`,
 d1:`A minha maior dor é esta: [a sua dor]. Pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Me ajuda a escrever em uma frase, a achar a causa principal e a definir como eu vou saber que melhorou: o número de hoje (horas, erros, vendas, margem) e o número que eu quero. Salva em DOR.md.`,
 d2:`Lê o DOR.md e me entrevista sobre essa dor, uma pergunta por vez: onde ela aparece, o que eu já tentei e que dados eu tenho. Olha os arquivos de exemplo da pasta. No fim, atualiza o CLAUDE.md com o que aprendeu.`,
