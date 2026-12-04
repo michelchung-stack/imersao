@@ -388,8 +388,8 @@ pre code{background:none;padding:0}
   <div class="abas" role="tablist">
     <button class="aba" role="tab" id="t-sexta" aria-controls="sexta" type="button"><b>Sexta</b><small>o Claude Code, no app</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-instalar" aria-controls="instalar" type="button"><b>Instalação</b><small>do terminal</small><span class="bar"><i></i></span></button>
-    <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>a sua maior dor</small><span class="bar"><i></i></span></button>
-    <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>continue sozinho</small><span class="bar"><i></i></span></button>
+    <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>&#128274; libera no sábado</small><span class="bar"><i></i></span></button>
+    <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>&#128274; libera no fim do sábado</small><span class="bar"><i></i></span></button>
   </div>
   <div class="nums" id="nums" aria-label="Ir para o prompt número"><span>Prompt nº</span></div>
 </div></nav>
@@ -599,154 +599,12 @@ pre code{background:none;padding:0}
 
 <!-- =================== SÁBADO =================== -->
 <section id="sabado" role="tabpanel" aria-labelledby="t-sabado" hidden>
-  <div class="sai"><b>Hoje você sai com:</b> a primeira versão da sua maior dor resolvida, medida antes e depois, e o plano dos próximos 7 dias.</div>
-  <p class="regra">Tudo na aba Code, dentro da pasta Meu Claude.</p>
-
-  <article class="card" id="porta">
-    <div class="card-h"><h2>A porta: Claude Code, na pasta de ontem</h2></div>
-    <div class="card-b">
-      <p><b>Aba Code do app e terminal são o mesmo Claude Code.</b> Mesma pasta, mesmo CLAUDE.md, mesmas habilidades. Use o que achar mais fácil.</p>
-      <p><b>No app:</b> aba <b>Code</b> › escolha a pasta <b>Meu Claude</b>.</p>
-      <p><b>No terminal:</b> abra o terminal dentro da pasta, digite <code>claude</code> e Enter. Perguntou se confia na pasta? Sim.</p>
-      <ul class="passos-mini">
-        <li><b>Windows:</b> botão direito na pasta › <b>Open in Terminal</b>.</li>
-        <li><b>Mac:</b> arraste a pasta pro ícone do Terminal no Dock.</li>
-      </ul>
-      <p><b>Diga oi</b>, com as suas palavras: "Oi! Que pasta é essa? O que você consegue fazer aqui?"</p>
-      <div class="ficha">
-        <div><b>Shift + Tab</b><span>troca o modo: automático, manual, edições, plano.</span></div>
-        <div><b>/exit</b> e <b>claude -c</b><span>sai e volta na mesma sessão.</span></div>
-        <div><b>/clear</b><span>mesa limpa. Use a cada tarefa nova.</span></div>
-        <div><b>/compact</b><span>resume a sessão quando ela fica longa.</span></div>
-        <div><b>/context</b><span>mostra quanto da memória da sessão já foi usado.</span></div>
-        <div><b>/resume</b> e <b>/rename</b><span>volta numa sessão antiga e dá nome a ela.</span></div>
-        <div><b>/init</b><span>ele lê a pasta e escreve o CLAUDE.md.</span></div>
-      </div>
-      <p class="nota">Ainda não instalou? <a class="vai" href="#terminal">Passo a passo</a>, ou use a aba Code do app.</p>
-      <label class="ok"><input type="checkbox" data-k="b1"><span>Ele respondeu o meu oi</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="fundamentos">
-    <div class="card-h"><h2>Ensine o jeito de trabalhar</h2></div>
-    <div class="card-b">
-      <p>O FUNDAMENTOS.md ensina o seu Claude a construir com você: uma dor por vez, mostrar antes de fazer, provar que funcionou, cada erro vira regra.</p>
-      <ol class="passos">
-        <li><a href="https://michelchung-stack.github.io/imersao/manual/FUNDAMENTOS.md" download="FUNDAMENTOS.md"><b>Baixe o FUNDAMENTOS.md</b></a> e coloque na pasta <b>Meu Claude</b>.</li>
-        <li>No Claude Code, aberto nessa pasta, cole o prompt 8.</li>
-      </ol>
-      <div class="cx" data-p="fund" data-n="8" data-l="Os fundamentos"></div>
-      <label class="ok"><input type="checkbox" data-k="b0"><span>Ele disse em 3 linhas como vai trabalhar</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="dor-frase">
-    <div class="card-h"><h2>1 · A dor em uma frase, e a medida</h2></div>
-    <div class="card-b">
-      <p>A dor pode ser um processo ("cada proposta sai do zero") ou o negócio ("as vendas caíram"). Não vale "vender mais": vale "as vendas caíram 20% desde agosto". E o número de hoje.</p>
-      <div class="cx" data-p="d1" data-n="9" data-l="DOR.md com a medida"></div>
-      <label class="ok"><input type="checkbox" data-k="b2"><span>DOR.md criado, com o número de hoje</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="contexto">
-    <div class="card-h"><h2>2 · Contexto: ele aprende a sua dor</h2></div>
-    <div class="card-b">
-      <p>Antes, jogue na pasta os 2 ou 3 exemplos reais (planilha, relatório, contrato, e-mail).</p>
-      <div class="cx" data-p="d2" data-n="10" data-l="Entrevista sobre a dor"></div>
-      <p class="nota">Ele errou algo? Corrija e diga "anota isso no CLAUDE.md". Não volta.</p>
-      <label class="ok"><input type="checkbox" data-k="b3"><span>CLAUDE.md atualizado com a dor</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="versao1">
-    <div class="card-h"><h2>3 · A primeira versão</h2></div>
-    <div class="card-b">
-      <p>Pode ser um documento, uma planilha, uma análise, um plano de ação: o que a dor pedir. Vai e volta até o "agora sim".</p>
-      <div class="cx" data-p="d3" data-n="11" data-l="Primeira versão"></div>
-      <label class="ok"><input type="checkbox" data-k="b4"><span>Disse "agora sim"</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="habilidade">
-    <div class="card-h"><h2>4 · Vale virar habilidade?</h2></div>
-    <div class="card-b">
-      <p>Se repete, vira habilidade. A prova: rodar de novo com outro exemplo e sair igual. Se não repete, fica salvo na pasta.</p>
-      <div class="cx" data-p="d4" data-n="12" data-l="Vira habilidade"></div>
-      <label class="ok"><input type="checkbox" data-k="b5"><span>Habilidade testada com outro exemplo</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="bonus">
-    <div class="card-h"><h2>Bônus · Vira uma página</h2><span class="s">se der tempo</span></div>
-    <div class="card-b">
-      <p>O resultado vira uma página (artefato) que você abre no navegador e entende em 10 segundos. Tem dia e hora pra rodar? Aí é tarefa agendada, que fica pra depois.</p>
-      <div class="cx" data-p="d5" data-n="13" data-l="Vira uma página"></div>
-    </div>
-  </article>
-
-  <article class="card" id="medir">
-    <div class="card-h"><h2>5 · Mediu? E a próxima dor</h2></div>
-    <div class="card-b">
-      <div class="cx" data-p="d6" data-n="14" data-l="Medir e planejar"></div>
-      <label class="ok"><input type="checkbox" data-k="b6"><span>PLANO.md salvo</span></label>
-    </div>
-  </article>
-
-  <article class="card" id="erro">
-    <div class="card-h"><h2>Deu erro? Acabou a cota?</h2></div>
-    <div class="card-b">
-      <p><b>Erro:</b> não feche nada. Tire um print, cole e peça:</p>
-      <div class="cx" data-p="erro" data-l="Achar a causa"></div>
-      <p><b>Errou duas vezes no mesmo ponto?</b> <code>/clear</code> e peça de novo, melhor: o que quer, o que ele errou e como vai conferir.</p>
-      <p><b>Acabou a cota?</b> O aviso diz a hora que volta. Enquanto isso: <code>/model</code> › Sonnet, e <code>/usage</code> mostra quanto já usou. Vai usar todo dia? O Max tem 5 ou 20 vezes a cota do Pro.</p>
-    </div>
-  </article>
+  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no sábado</h2></div><div class="card-b"><p>O conteúdo do sábado aparece aqui no sábado de manhã. Hoje, faça a Sexta e instale o terminal.</p></div></article>
 </section>
 
 <!-- =================== DEPOIS =================== -->
 <section id="depois" role="tabpanel" aria-labelledby="t-depois" hidden>
-  <div class="sai"><b>A imersão acabou. O Claude continua.</b> Dez minutos por dia, na mesma pasta.</div>
-
-  <article class="card" id="semana">
-    <div class="card-h"><h2>A sua primeira semana</h2></div>
-    <div class="card-b">
-      <ul class="feito">
-        <li><label><input type="checkbox" data-k="d1"><span><b>Segunda:</b> aba Code, pasta Meu Claude, e peça "lê o PLANO.md e me diz o passo de hoje".</span></label></li>
-        <li><label><input type="checkbox" data-k="d2"><span><b>Todo dia:</b> uma tarefa, uma sessão. Antes de fechar: "Salva o que importa na memória." Na sessão nova: "Lê a memória e me diz onde paramos." Toda sessão fica na lista da aba Code e dá pra voltar nela.</span></label></li>
-        <li><label><input type="checkbox" data-k="d3"><span><b>Use a habilidade de sexta</b> de verdade, com o dado da semana.</span></label></li>
-        <li><label><input type="checkbox" data-k="d4"><span><b>Sexta que vem:</b> volte no DOR.md e anote o número de agora.</span></label></li>
-        <li><label><input type="checkbox" data-k="d5"><span><b>Próxima dor:</b> a segunda da lista do PLANO.md, com o mesmo caminho.</span></label></li>
-      </ul>
-      <div class="cx" data-p="dep1" data-l="Pra colar toda segunda"></div>
-    </div>
-  </article>
-
-  <article class="card" id="longe">
-    <div class="card-h"><h2>Pra ir mais longe</h2></div>
-    <div class="card-b">
-      <ul>
-        <li><b>Trilha grátis da Anthropic</b> (com certificado, em inglês): <a href="https://anthropic.skilljar.com" target="_blank" rel="noopener">anthropic.skilljar.com</a>. Comece pelo Claude Code 101.</li>
-        <li><b>Planos:</b> <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>. Assine pelo site, não pela App Store.</li>
-        <li><b>Não sabe fazer algo?</b> Pergunte pra ele primeiro: "como eu faço isso?". Ele ensina, e depois faz.</li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="card" id="r2">
-    <div class="card-h"><h2>Continue com a R2</h2></div>
-    <div class="card-b">
-      <ul>
-        <li><b>Comunidade da turma:</b> acompanhamento dos trabalhos, correção do que você fizer e lives quinzenais.</li>
-        <li><b>Slides e certificado:</b> chegam pelo grupo.</li>
-        <li><b>A sua segunda dor, a gente faz junto:</b> consultoria e implementação de IA na sua empresa.</li>
-      </ul>
-      <div class="ficha">
-        <div><b>WhatsApp</b><span>+55 11 92141-0366</span></div>
-        <div><b>Site</b><span><a href="https://www.r2growthconsultoria.com.br" target="_blank" rel="noopener">r2growthconsultoria.com.br</a></span></div>
-      </div>
-    </div>
-  </article>
+  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no fim do sábado</h2></div><div class="card-b"><p>O seu plano pra depois da imersão aparece aqui no fim do sábado.</p></div></article>
 </section>
 
 </div></main>
