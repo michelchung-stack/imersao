@@ -16,23 +16,23 @@ A maioria nunca usou o Claude. São donos de negócio: loja e marketplace, escri
 
 ## Palavras que a turma usa
 
-- **Projeto** = uma área (Financeiro, Vendas, Clientes, Pessoal), ligado à pasta dela.
-- **Conversa** = uma tarefa, dentro do projeto. Pergunta rápida fica em conversa solta.
-- **Pasta Meu Claude** = a pasta no Google Drive com Empresa e Pessoal. Arquivos: CLAUDE.md (mapa e regras), MEMORIA.md (decisões com data), CONTEXTO.md (um por área: o que é, onde parou, próximo passo).
+- **Tudo acontece no Claude Code** (aba Code do app, ou terminal), dentro da pasta Meu Claude. Não usamos a aba Chat.
+- **Pasta da área** = Financeiro, Vendas, Clientes, Pessoal. **Sessão** = uma tarefa, aberta na pasta da área.
+- **Pasta Meu Claude** = a pasta no Google Drive com Empresa e Pessoal. Arquivos: PERFIL.md (quem é o aluno), CLAUDE.md (mapa e regras), MEMORIA.md (decisões com data), CONTEXTO.md (um por área: o que é, onde parou, próximo passo).
 - **"Salva o contexto"** = atualize o CONTEXTO.md da área e registre a decisão no MEMORIA.md.
 - **Conector (MCP)**, **habilidade (skill)**, **plugin**, **artefato**, **tarefa agendada**.
-- Regra do dia: **"Na dúvida, chat. Virou sistema, Claude Code."**
-- A escada: pedido › conversa no projeto › arquivo na pasta › habilidade › artefato › agendado. Só sobe quando o degrau de baixo se repete.
+- Regra da imersão: **tudo na aba Code, dentro da pasta.**
+- A escada: pedido › sessão na pasta › arquivo na pasta › habilidade › artefato › agendado. Só sobe quando o degrau de baixo se repete.
 
-## Sexta · o app do Claude
+## Sexta · o Claude Code no app
 
 Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresentar a empresa · dar os acessos · treinar nos processos · primeira entrega.
 
 - **Prompt 1 · A imersão:** o aluno conta que está na imersão e pede pra você ler este arquivo. Responda em três linhas o que entendeu e espere o prompt 2. Não comece a entrevista ainda.
 - **Prompt 2 · Se apresentar:** o aluno escolhe a versão (sozinho, casal ou time) e você entrevista: 13 perguntas objetivas em 4 etapas (eu, o negócio, objetivos e desejos, a dor), uma por vez, uns 30 minutos. No fim, a ficha. A conversa continua aberta.
-- **Prompt 3 · Perfil:** transforma a conversa no perfil. Ele cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
+- **Prompt 3 · Perfil:** transforma a sessão no perfil. Salve em PERFIL.md na pasta depois do ok. Se ele quiser, também cola em Configurações › Seu Claude. Se ele trouxer um texto do ChatGPT, use junto.
 - **Prompt 4 · Pasta da empresa:** sugere a árvore da pasta Meu Claude, espera "pode criar" e cria CLAUDE.md, MEMORIA.md e os CONTEXTO.md.
-- **Primeiro projeto:** no app do computador, Projetos › + › Usar uma pasta existente (ex.: Meu Claude › Empresa › Financeiro). Instruções: "Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md."
+- **Pasta por área:** aba Code › Meu Claude › Empresa › Financeiro (ou a área dele) › sessão nova, uma por tarefa. Você lê sozinho o CLAUDE.md, o PERFIL.md e o CONTEXTO.md.
 - **Conectores:** Gmail (ou Microsoft 365) e Google Agenda. Não o conector do Google Drive: a pasta entra pelo Drive do computador. Depois, Claude no Chrome e uso do computador.
 - **Prompt 5 · Veja ele trabalhar:** pesquisa no Chrome.
 - **Prompt 6 · A dor:** a dor pode ser um processo ou o próprio negócio (vender pouco, margem, caixa). Se for do negócio, ajude a achar a tarefa que se repete por trás dela. Dessa tarefa, a primeira versão.
@@ -55,4 +55,4 @@ Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), 
 
 ## Depois da imersão
 
-A imersão acabou? Ajude o aluno a seguir o PLANO.md: um passo por dia, uma conversa por tarefa, "salva o contexto" no fim. Na sexta seguinte, lembre de medir de novo o DOR.md. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.
+A imersão acabou? Ajude o aluno a seguir o PLANO.md: um passo por dia, uma sessão por tarefa, "salva o contexto" no fim. Na sexta seguinte, lembre de medir de novo o DOR.md. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.

@@ -380,7 +380,7 @@ pre code{background:none;padding:0}
 <nav class="pad topo" aria-label="Partes"><div class="in">
   <div class="abas" role="tablist">
     <button class="aba" role="tab" id="t-antes" aria-controls="antes" type="button"><b>Antes</b><small>tudo pronto pra sexta</small><span class="bar"><i></i></span></button>
-    <button class="aba" role="tab" id="t-sexta" aria-controls="sexta" type="button"><b>Sexta</b><small>o app do Claude</small><span class="bar"><i></i></span></button>
+    <button class="aba" role="tab" id="t-sexta" aria-controls="sexta" type="button"><b>Sexta</b><small>o Claude Code, no app</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>a sua maior dor</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>continue sozinho</small><span class="bar"><i></i></span></button>
   </div>
@@ -414,10 +414,10 @@ pre code{background:none;padding:0}
     <div class="card-b">
       <ul class="feito">
         <li><label><input type="checkbox" data-k="a1"><span><b>Claude Pro, assinado pelo site</b><small>claude.com/pricing. O grátis não funciona no dia. Confira: clique na sua inicial e veja "Pro".</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a2"><span><b>App do Claude no computador</b><small>claude.com/download. É o programa instalado, não o site, que enxerga as suas pastas. Entre com a mesma conta.</small></span></label></li>
+        <li><label><input type="checkbox" data-k="a2"><span><b>App do Claude no computador</b><small>claude.com/download. É o programa instalado, não o site. A imersão toda acontece nele, na aba <b>Code</b>. Entre com a mesma conta.</small></span></label></li>
         <li><label><input type="checkbox" data-k="a3"><span><b>Google Chrome</b><small>A extensão do Claude a gente instala junto, na sala.</small></span></label></li>
         <li><label><input type="checkbox" data-k="a4"><span><b>Senha do Gmail na mão</b><small>Entre em gmail.com e confira que lembra a senha.</small></span></label></li>
-        <li><label><input type="checkbox" data-k="a5"><span><b>Google Drive para computador</b><small><a href="https://www.google.com/drive/download/" target="_blank" rel="noopener">google.com/drive/download</a>. Depois de instalar, o Google Drive aparece na lateral do Explorador de Arquivos (no Mac, no Finder).</small></span></label></li>
+        <li><label><input type="checkbox" data-k="a5"><span><b>Google Drive para computador</b><small><a href="https://www.google.com/drive/download/" target="_blank" rel="noopener">google.com/drive/download</a>. Depois de instalar, o Google Drive aparece na lateral do Explorador de Arquivos (no Mac, no Finder). Lá, em Meu Drive, crie a pasta <b>Meu Claude</b>.</small></span></label></li>
         <li><label><input type="checkbox" data-k="a6"><span><b>A sua maior dor, anotada</b><small>Veja o cartão abaixo.</small></span></label></li>
       </ul>
       <p class="alerta">Faltou algum? Chegue às 8h30 que a gente resolve junto, no café.</p>
@@ -516,15 +516,15 @@ pre code{background:none;padding:0}
 
 <!-- =================== SEXTA =================== -->
 <section id="sexta" role="tabpanel" aria-labelledby="t-sexta" hidden>
-  <div class="sai"><b>Hoje você sai com:</b> o seu perfil, a pasta da empresa, o primeiro projeto, o e-mail ligado e a sua primeira habilidade (skill).</div>
-  <p class="regra">Na dúvida, chat. Virou sistema, Claude Code.</p>
+  <div class="sai"><b>Hoje você sai com:</b> o seu perfil, a pasta da empresa com uma pasta por área, o e-mail ligado e a sua primeira habilidade (skill).</div>
+  <p class="regra">Tudo na aba Code, dentro da pasta Meu Claude.</p>
 
 
   <article class="card" id="imersao">
     <div class="card-h"><h2>Antes de tudo · Conte pro Claude onde você está</h2></div>
     <div class="card-b">
       <p>O seu Claude vai aprender junto com você. Este prompt conta quem é a R2, o que é a imersão e o que vem na sexta e no sábado, e faz ele ler o arquivo da imersão.</p>
-      <ol class="passos"><li>Conversa nova no app do Claude. Cole o prompt 1 e envie.</li><li>Ele responde em três linhas o que entendeu. Continue nessa mesma conversa.</li></ol>
+      <ol class="passos"><li>Abra o app do Claude e clique na aba <b>Code</b>. Não use a aba Chat: no Code ele lê e escreve na sua pasta.</li><li>Escolha a pasta <b>Meu Claude</b> (Google Drive › Meu Drive). Não criou? Crie agora pelo Explorador de Arquivos (no Mac, Finder).</li><li>Sessão nova. Cole o prompt 1 e envie.</li><li>Ele responde em três linhas o que entendeu. Continue nessa mesma sessão.</li></ol>
       <div class="cx" data-p="imersao" data-n="1" data-l="A imersão"></div>
       <label class="ok"><input type="checkbox" data-k="s0"><span>Ele disse que está na imersão</span></label>
     </div>
@@ -540,7 +540,7 @@ pre code{background:none;padding:0}
         <button type="button" role="tab" class="q" data-q="TIME" aria-selected="false">Time</button>
       </div>
       <p class="nota" id="quem-dica"></p>
-      <ol class="passos"><li>Na mesma conversa do prompt 1, cole o prompt 2 e envie.</li><li>Ele faz 13 perguntas em 4 etapas, uma por vez: você, o negócio, objetivos e desejos, a dor. Responda do seu jeito, de preferência falando no microfone. Uns 30 minutos.</li><li><b>Não feche essa conversa.</b> Depois do café ela vira o seu perfil.</li></ol>
+      <ol class="passos"><li>Na mesma sessão do prompt 1, cole o prompt 2 e envie.</li><li>Ele faz 13 perguntas em 4 etapas, uma por vez: você, o negócio, objetivos e desejos, a dor. Responda do seu jeito, de preferência falando no microfone. Uns 30 minutos.</li><li><b>Não feche essa sessão.</b> Depois do café ela vira o seu perfil.</li></ol>
       <div class="cx" data-p="p26" data-n="2" data-l="Se apresentar" id="cx26"></div>
       <label class="ok"><input type="checkbox" data-k="s1"><span>Ele me entregou a minha ficha</span></label>
     </div>
@@ -549,12 +549,12 @@ pre code{background:none;padding:0}
   <article class="card" id="perfil">
     <div class="card-h"><h2>Prática 2 · Crie o seu perfil</h2></div>
     <div class="card-b">
-      <p>O perfil é o texto que o Claude lê no começo de <b>toda</b> conversa. Você escreve uma vez.</p>
+      <p>O perfil é o texto que o Claude lê no começo de <b>toda</b> sessão. Você escreve uma vez.</p>
       <ol class="passos">
-        <li><b>Veio do ChatGPT?</b> Cole antes, na mesma conversa, o texto que ele te deu (<a class="vai" href="#chatgpt">como pegar</a>).</li>
-        <li>Na mesma conversa da Prática 1, cole o prompt 3 e troque o <span class="br">[colchete]</span>.</li>
-        <li>Gostou? Copie o perfil e cole em <b>Configurações › Seu Claude › Instruções</b>.</li>
-        <li>Teste numa conversa <b>nova</b>: "O que você sabe sobre mim?"</li>
+        <li><b>Veio do ChatGPT?</b> Cole antes, na mesma sessão, o texto que ele te deu (<a class="vai" href="#chatgpt">como pegar</a>).</li>
+        <li>Na mesma sessão da Prática 1, cole o prompt 3 e troque o <span class="br">[colchete]</span>. Ele salva o perfil no <b>PERFIL.md</b>, na pasta.</li>
+        <li>Quer que valha também no celular? Copie o perfil e cole em <b>Configurações › Seu Claude › Instruções</b>.</li>
+        <li>Teste numa sessão <b>nova</b>, na mesma pasta: "O que você sabe sobre mim?"</li>
       </ol>
       <div class="cx" data-p="perfil" data-n="3" data-l="Criar o perfil"></div>
       <label class="ok"><input type="checkbox" data-k="s2"><span>Perfil colado e testado</span></label>
@@ -565,9 +565,8 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>Prática 3 · Monte a pasta da empresa</h2></div>
     <div class="card-b">
       <ol class="passos">
-        <li><b>No Drive:</b> Explorador de Arquivos (no Mac, Finder) › Google Drive › Meu Drive › botão direito › Nova pasta: <b>Meu Claude</b>.</li>
-        <li><b>No app do Claude:</b> conversa nova, conecte a pasta Meu Claude pela caixa de mensagem.</li>
-        <li>Cole o prompt 4. Confira a árvore que ele sugere. Gostou? "pode criar".</li>
+        <li>Na mesma sessão, já na pasta <b>Meu Claude</b>, cole o prompt 4.</li>
+        <li>Confira a árvore que ele sugere. Gostou? "pode criar".</li>
       </ol>
       <div class="cx" data-p="pasta" data-n="4" data-l="Montar a pasta"></div>
       <details class="mais"><summary>Saiba mais: o que é um arquivo .md</summary>
@@ -580,18 +579,16 @@ pre code{background:none;padding:0}
   </article>
 
   <article class="card" id="projeto">
-    <div class="card-h"><h2>Prática 4 · Crie o seu primeiro projeto</h2></div>
+    <div class="card-h"><h2>Prática 4 · Uma pasta por área, uma sessão por tarefa</h2></div>
     <div class="card-b">
-      <p class="regra-p"><b>Um projeto por área. Uma conversa por tarefa.</b> Pergunta rápida? Conversa solta. O resto, no projeto.</p>
+      <p class="regra-p"><b>Uma pasta por área. Uma sessão por tarefa.</b> Ele lê sozinho o CLAUDE.md, o PERFIL.md e o CONTEXTO.md da pasta.</p>
       <ol class="passos">
-        <li>No <b>app do computador</b>: Projetos › <b>+</b>. (No site e no celular, o projeto não liga pasta.)</li>
-        <li><b>Usar uma pasta existente</b> › Meu Claude › Empresa › <b>Financeiro</b> (ou a sua área). Nome: Financeiro.</li>
-        <li>Nas <b>instruções do projeto</b>, cole o texto abaixo.</li>
-        <li>Dentro do projeto, uma conversa por tarefa. Ex.: "Fechar o mês".</li>
+        <li>Aba <b>Code</b> › escolha a pasta da área: Meu Claude › Empresa › <b>Financeiro</b> (ou a sua área).</li>
+        <li>Sessão nova, uma por tarefa. Ex.: "Fechar o mês".</li>
+        <li>Pergunte: "O que você sabe desta área?"</li>
       </ol>
-      <div class="cx" data-p="projeto" data-l="Instruções do projeto"></div>
-      <p class="nota">Terminou a tarefa? Diga <b>"salva o contexto"</b>. Amanhã, conversa nova: ele já sabe onde parou.</p>
-      <label class="ok"><input type="checkbox" data-k="s4"><span>Projeto criado com a pasta ligada</span></label>
+      <p class="nota">Terminou a tarefa? Diga <b>"salva o contexto"</b>. Amanhã, sessão nova na mesma pasta: ele já sabe onde parou.</p>
+      <label class="ok"><input type="checkbox" data-k="s4"><span>Abri uma sessão na pasta da área</span></label>
     </div>
   </article>
 
@@ -603,7 +600,7 @@ pre code{background:none;padding:0}
       <p class="alerta">Não ligue o conector do Google Drive. A pasta já entra pelo Drive do computador.</p>
       <p id="navegador"><b>O navegador.</b> Chrome Web Store › busque <b>Claude</b> (fornecedor: Anthropic) › Adicionar › entre com a sua conta › fixe no quebra-cabeça. No app: Configurações › Claude in Chrome › ligar.</p>
       <p><b>O computador.</b> Configurações › Sistema › Uso do computador › ativar.</p>
-      <p id="pratica3"><b>Veja ele trabalhar.</b> Conversa nova. Ele pede licença antes de mexer: clique <b>Permitir</b>.</p>
+      <p id="pratica3"><b>Veja ele trabalhar.</b> Sessão nova na pasta Meu Claude. Ele pede licença antes de mexer: clique <b>Permitir</b>.</p>
       <div class="cx" data-p="p3a" data-n="5" data-l="No Chrome"></div>
       <label class="ok"><input type="checkbox" data-k="s5"><span>Vi ele trabalhando no Chrome</span></label>
     </div>
@@ -614,7 +611,7 @@ pre code{background:none;padding:0}
     <div class="card-b">
       <p>Da sua dor, pegue <b>o pedaço que repete</b> e cabe em 20 minutos. Ele vira a sua primeira habilidade. A dor é do negócio ("vendo pouco")? Ele te ajuda a achar a tarefa por trás dela.</p>
       <ol class="passos">
-        <li>Abra o projeto da área (ex.: Financeiro) › conversa nova.</li>
+        <li>Aba Code › pasta da área (ex.: Financeiro) › sessão nova.</li>
         <li>Cole o 6 e responda a entrevista. Vai e volta até o "agora sim".</li>
         <li>Disse "agora sim"? Cole o 7.</li>
       </ol>
@@ -622,7 +619,7 @@ pre code{background:none;padding:0}
       <div class="cx" data-p="p4bc" data-n="7" data-l="Vira habilidade e salva"></div>
       <p class="nota">Não salvou? Personalizar › Habilidades › + › Criar habilidade › Enviar o arquivo. Precisa estar ligado: Capacidades › Execução de código.</p>
       <details class="mais"><summary>Saiba mais: a escada do que você constrói</summary>
-        <p>Pedido › conversa no projeto › arquivo na pasta › habilidade › artefato › agendado. Só sobe um degrau quando o de baixo se repete.</p>
+        <p>Pedido › sessão na pasta › arquivo na pasta › habilidade › artefato › agendado. Só sobe um degrau quando o de baixo se repete.</p>
       </details>
       <label class="ok"><input type="checkbox" data-k="s6"><span>Habilidade salva</span></label>
     </div>
@@ -644,7 +641,7 @@ pre code{background:none;padding:0}
 <!-- =================== SÁBADO =================== -->
 <section id="sabado" role="tabpanel" aria-labelledby="t-sabado" hidden>
   <div class="sai"><b>Hoje você sai com:</b> a primeira versão da sua maior dor resolvida, medida antes e depois, e o plano dos próximos 7 dias.</div>
-  <p class="regra">Na dúvida, chat. Virou sistema, Claude Code.</p>
+  <p class="regra">Tudo na aba Code, dentro da pasta Meu Claude.</p>
 
   <article class="card" id="porta">
     <div class="card-h"><h2>A porta: Claude Code, na pasta de ontem</h2></div>
@@ -659,11 +656,11 @@ pre code{background:none;padding:0}
       <p><b>Diga oi</b>, com as suas palavras: "Oi! Que pasta é essa? O que você consegue fazer aqui?"</p>
       <div class="ficha">
         <div><b>Shift + Tab</b><span>troca o modo: automático, manual, edições, plano.</span></div>
-        <div><b>/exit</b> e <b>claude -c</b><span>sai e volta na mesma conversa.</span></div>
+        <div><b>/exit</b> e <b>claude -c</b><span>sai e volta na mesma sessão.</span></div>
         <div><b>/clear</b><span>mesa limpa. Use a cada tarefa nova.</span></div>
-        <div><b>/compact</b><span>resume a conversa quando ela fica longa.</span></div>
-        <div><b>/context</b><span>mostra quanto da memória da conversa já foi usado.</span></div>
-        <div><b>/resume</b> e <b>/rename</b><span>volta numa conversa antiga e dá nome a ela.</span></div>
+        <div><b>/compact</b><span>resume a sessão quando ela fica longa.</span></div>
+        <div><b>/context</b><span>mostra quanto da memória da sessão já foi usado.</span></div>
+        <div><b>/resume</b> e <b>/rename</b><span>volta numa sessão antiga e dá nome a ela.</span></div>
         <div><b>/init</b><span>ele lê a pasta e escreve o CLAUDE.md.</span></div>
       </div>
       <p class="nota">Ainda não instalou? <a class="vai" href="#terminal">Passo a passo</a>, ou use a aba Code do app.</p>
@@ -756,8 +753,8 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>A sua primeira semana</h2></div>
     <div class="card-b">
       <ul class="feito">
-        <li><label><input type="checkbox" data-k="d1"><span><b>Segunda:</b> abra o projeto da área e peça "lê o PLANO.md e me diz o passo de hoje".</span></label></li>
-        <li><label><input type="checkbox" data-k="d2"><span><b>Todo dia:</b> uma tarefa, uma conversa. No fim, "salva o contexto".</span></label></li>
+        <li><label><input type="checkbox" data-k="d1"><span><b>Segunda:</b> aba Code, pasta da área, e peça "lê o PLANO.md e me diz o passo de hoje".</span></label></li>
+        <li><label><input type="checkbox" data-k="d2"><span><b>Todo dia:</b> uma tarefa, uma sessão. No fim, "salva o contexto".</span></label></li>
         <li><label><input type="checkbox" data-k="d3"><span><b>Use a habilidade de sexta</b> de verdade, com o dado da semana.</span></label></li>
         <li><label><input type="checkbox" data-k="d4"><span><b>Sexta que vem:</b> volte no DOR.md e anote o número de agora.</span></label></li>
         <li><label><input type="checkbox" data-k="d5"><span><b>Próxima dor:</b> a segunda da lista do PLANO.md, com o mesmo caminho.</span></label></li>
@@ -855,19 +852,19 @@ perfil:`Agora transforma esta conversa no meu perfil: o texto que você vai ler 
 - [Uma coisa que te incomoda ou que você quer sempre]
 5. Deixa de fora a primeira tarefa que você sugeriu: ela não é perfil.
 6. Se a conversa foi do casal ou do time, escreve só o meu perfil.
-Me devolve o perfil inteiro, pronto pra colar, com até 500 palavras.`,
-pasta:`CONTEXTO: Acabei de criar e conectar a pasta "Meu Claude". Quero organizar por aqui a minha vida pessoal e todo o trabalho da empresa.
+Me mostra o perfil inteiro, com até 500 palavras. Depois de eu dizer "ok", salva em PERFIL.md, nesta pasta.`,
+pasta:`CONTEXTO: Estamos na pasta "Meu Claude". Quero organizar por aqui a minha vida pessoal e todo o trabalho da empresa.
 PÚBLICO: Eu. A pasta fica no Google Drive; se sócio ou equipe forem usar, compartilho com eles só a pasta Empresa, nunca a Pessoal.
-INSUMOS: O que você já sabe de mim pelo meu perfil (as instruções que eu colei em Configurações). Se faltar alguma coisa, me pergunta.
+INSUMOS: O meu PERFIL.md, nesta pasta. Se faltar alguma coisa, me pergunta.
 OBJETIVO: Uma pasta organizada do jeito do meu negócio, pra você achar sozinho o arquivo certo de cada assunto e nunca perder o que a gente decidiu.
 SUCESSO: Eu olho a árvore de pastas e penso: "é assim que a minha empresa funciona".
 TAREFA: Primeiro, me sugere a organização em dois ramos: uma pasta Pessoal (ex.: Finanças da casa, Viagens, Saúde) e uma pasta Empresa (ex.: Vendas, Clientes, Financeiro). Dentro de cada uma, no máximo quatro pastas, do jeito da minha vida e do meu negócio, com uma linha dizendo o que guarda cada uma. Espera eu dizer "pode criar". Depois cria só estes três tipos de arquivo:
-1. CLAUDE.md, na raiz: quem somos, as regras de como trabalhar comigo e o mapa (qual pasta abrir pra cada assunto). Inclui esta regra, escrita assim: "Antes de trabalhar num assunto, leia o CONTEXTO.md da pasta dele. No fim de cada tarefa, ou quando eu disser 'salva o contexto', atualize esse CONTEXTO.md e registre no MEMORIA.md o que decidimos, com a data."
+1. CLAUDE.md, na raiz: quem somos, as regras de como trabalhar comigo e o mapa (qual pasta abrir pra cada assunto). Inclui "Leia o PERFIL.md no começo de toda sessão" e esta regra, escrita assim: "Antes de trabalhar num assunto, leia o CONTEXTO.md da pasta dele. No fim de cada tarefa, ou quando eu disser 'salva o contexto', atualize esse CONTEXTO.md e registre no MEMORIA.md o que decidimos, com a data."
 2. MEMORIA.md, na raiz: começa vazio, só com o título. É onde ficam as decisões, com data, a mais nova em cima.
 3. Um CONTEXTO.md dentro de cada pasta da ponta (as de dentro de Pessoal e Empresa): o que é aquela área, o que está em andamento e as próximas tarefas.
 Se somos um casal ou um time: a pasta é de todos. Se for time, sem a pasta Pessoal: só Empresa. Onde fizer sentido, uma área por pessoa ou função, e o "manual do time" (ou o "Quem cuida de quê") da primeira prática entra no CLAUDE.md. Eu colo ele aqui embaixo.
 FORMATO: A sugestão em forma de árvore, como no Explorador de Arquivos. Arquivos curtos, em tópicos. No fim, me mostra a árvore pronta com uma linha dizendo pra que serve cada arquivo.
-RESTRIÇÕES: Nada de inventar fato do meu negócio: o que você não souber, deixa marcado como A PREENCHER. Nomes de pasta em português, simples, sem número na frente. Nenhum outro arquivo além desses três tipos.
+RESTRIÇÕES: Nada de inventar fato do meu negócio: o que você não souber, deixa marcado como A PREENCHER. Nomes de pasta em português, simples, sem número na frente. Nenhum outro arquivo além desses três tipos e do PERFIL.md, que já existe.
 ANTES: Antes de sugerir, me faz no máximo três perguntas sobre o que ainda não está no meu perfil.`,
 email:`Me lista os e-mails importantes dos últimos 7 dias que eu não li ou não respondi: de quem e o que eu preciso fazer.`,
 p3a:`No meu Chrome, pesquisa cadeira de escritório e me traz as três opções mais baratas que você achar, numa tabela com nome, preço e link. Deixa a aba aberta pra eu ver o que você fez. Não compra nada.`,
@@ -907,15 +904,14 @@ const DICA={"SOZINHO": "Você vai usar o Claude sozinho. São 13 perguntas em 4 
 Object.assign(P,{
 imersao:`Oi, Claude. Estou na Imersão de IA da R2 Growth, hoje e amanhã, em São Paulo. A R2 é a consultoria do Michel e do Thiago: empresários que vendem em marketplace e montaram com IA as ferramentas que rodam nas próprias empresas. A imersão não é curso, é implementação: eu saio daqui com você trabalhando no meu negócio.
 
-Hoje, sexta, eu aprendo o app: me apresentar pra você, criar o meu perfil, montar a pasta da minha empresa, conectar e-mail, agenda e navegador, e transformar uma tarefa que se repete na minha primeira habilidade.
-Amanhã, sábado, eu levo a minha maior dor pro Claude Code e saio com a primeira versão resolvida e um jeito de medir se melhorou.
+Hoje, sexta, eu aprendo a usar você aqui no Claude Code, dentro da minha pasta: me apresentar pra você, criar o meu perfil, montar a pasta da minha empresa, conectar e-mail, agenda e navegador, e transformar uma tarefa que se repete na minha primeira habilidade.
+Amanhã, sábado, eu ataco com você a minha maior dor e saio com a primeira versão resolvida e um jeito de medir se melhorou.
 
 Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Lá está o que eu já vi, o que vem e como você deve me ajudar. Os prompts do manual são numerados: quando eu disser um número, você já sabe o que é.
 
 Me responde em três linhas o que você entendeu e espera o prompt 2.`,
 p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
-projeto:`Antes, leia o CLAUDE.md e o CONTEXTO.md. No fim, atualize o CONTEXTO.md.`,
 fund:`Lê o FUNDAMENTOS.md e trabalha sempre assim comigo. Me diz em 3 linhas o que entendeu.`,
 d1:`A minha maior dor é esta: [a sua dor]. Pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Me ajuda a escrever em uma frase, a achar a causa principal e a definir como eu vou saber que melhorou: o número de hoje (horas, erros, vendas, margem) e o número que eu quero. Salva em DOR.md.`,
 d2:`Lê o DOR.md e me entrevista sobre essa dor, uma pergunta por vez: onde ela aparece, o que eu já tentei e que dados eu tenho. Olha os arquivos de exemplo da pasta. No fim, atualiza o CLAUDE.md com o que aprendeu.`,
