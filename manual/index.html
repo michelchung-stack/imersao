@@ -610,12 +610,12 @@ pre code{background:none;padding:0}
 
 <!-- =================== SÁBADO =================== -->
 <section id="sabado" role="tabpanel" aria-labelledby="t-sabado" hidden>
-  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no sábado</h2></div><div class="card-b"><p>O conteúdo do sábado aparece aqui no sábado de manhã. Hoje, faça a Sexta e instale o terminal.</p></div></article>
+  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no sábado</h2></div><div class="card-b"><p>O conteúdo do sábado aparece aqui quando a gente liberar, no sábado. Hoje, faça a Sexta e instale o terminal.</p></div></article>
 </section>
 
 <!-- =================== DEPOIS =================== -->
 <section id="depois" role="tabpanel" aria-labelledby="t-depois" hidden>
-  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no fim do sábado</h2></div><div class="card-b"><p>O seu plano pra depois da imersão aparece aqui no fim do sábado.</p></div></article>
+  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no fim do sábado</h2></div><div class="card-b"><p>O seu plano pra depois da imersão aparece aqui quando a gente liberar, no fim do sábado.</p></div></article>
 </section>
 
 </div></main>
@@ -830,8 +830,6 @@ document.querySelectorAll("a.vai").forEach(a=>a.addEventListener("click",e=>{
   if(c&&c.closest("section[role=tabpanel]")){if(DIAS.includes(h))abre(h);else vai(c,c.classList.contains("cx")?"center":"start");return}
   const t=Date.now();let dia="sexta";
   if(t>=Date.parse("2026-12-04T21:00:00Z"))dia="instalar"; // sexta 4/12, 18h em SP
-  if(t>=Date.parse("2026-12-05T09:00:00Z"))dia="sabado";  // sábado 5/12, 6h em SP
-  if(t>=Date.parse("2026-12-06T09:00:00Z"))dia="depois";
   abre(dia);
 })();
 
