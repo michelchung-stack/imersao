@@ -635,7 +635,7 @@ pre code{background:none;padding:0}
   <article class="card" id="escreva">
     <div class="card-h"><h2>Agora escreva o seu</h2><span class="s">10 minutos</span></div>
     <div class="card-b">
-      <p>Nos prompts 3 e 4, as partes pintadas são a receita: <b>contexto</b>, <b>porquê</b> e <b>formato</b>. Agora escreva um seu, pra uma tarefa desta semana.</p>
+      <p>Nos prompts 3 a 7, as partes pintadas são a receita: <b>contexto</b>, <b>porquê</b> e <b>formato</b>. Agora escreva um seu, pra uma tarefa desta semana.</p>
       <ol class="passos">
         <li>Copie a receita em branco e troque cada <span class="br">[colchete]</span>.</li>
         <li>Cole numa sessão nova, na pasta da área. Ele te diz o que ficou fraco antes de fazer.</li>
@@ -887,14 +887,19 @@ FORMATO: A sugestão em forma de árvore, como no Explorador de Arquivos. Arquiv
 RESTRIÇÕES: Nada de inventar fato do meu negócio: o que você não souber, deixa marcado como A PREENCHER. Nomes de pasta em português, simples, sem número na frente. Nenhum outro arquivo além desses três tipos e do PERFIL.md, que já existe.
 ANTES: Antes de sugerir, me faz no máximo três perguntas sobre o que ainda não está no meu perfil.`,
 email:`Me lista os e-mails importantes dos últimos 7 dias que eu não li ou não respondi: de quem e o que eu preciso fazer.`,
-p3a:`No meu Chrome, pesquisa cadeira de escritório e me traz as três opções mais baratas que você achar, numa tabela com nome, preço e link. Deixa a aba aberta pra eu ver o que você fez. Não compra nada.`,
+p3a:`CONTEXTO: Acabei de ligar você no meu Chrome.
+OBJETIVO: Ver você trabalhando sozinho no navegador. Por quê: depois eu uso isso nas tarefas de verdade da empresa.
+TAREFA: Pesquisa cadeira de escritório e me traz as três opções mais baratas que você achar.
+FORMATO: Uma tabela com nome, preço e link.
+RESTRIÇÕES: Não compra nada. Deixa a aba aberta pra eu ver o que você fez.`,
 p3b:`Abre a Calculadora do computador e calcula quanto é 15% de 2.380. Deixa o resultado na tela pra eu ver.`,
 p3c:`No meu Chrome, entra no [site ou sistema que eu uso toda semana] e faz [a tarefa que eu faço lá toda semana]. Antes de clicar em qualquer botão que salva, envia ou paga, me mostra o que vai fazer e espera eu dizer ok.`,
-p4a:`Quero atacar a minha maior dor com você e transformar um pedaço dela na minha primeira habilidade (skill). Me entrevista, uma pergunta por vez:
-1. Qual é a dor. Ela pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, me ajuda a achar a tarefa que se repete por trás dela e que dá pra começar hoje.
-2. O que entra: que planilha, arquivo, e-mail ou informação eu uso hoje. Se estiver na minha pasta, lê de lá.
-3. O que sai: o que eu preciso ter na mão no fim pra decidir ou agir.
-Com as respostas, faz a primeira versão de verdade com o que eu tenho. Se faltar dado, me pede; se eu não tiver, gera dados de exemplo e avisa que são de exemplo. Nunca inventa número sem avisar. No fim, me pergunta o que mudar.`,
+p4a:`CONTEXTO: A minha maior dor está no meu perfil. Ela pode ser um processo (uma tarefa que toma tempo ou dá errado) ou o próprio negócio (vender pouco, margem baixa, caixa apertado).
+OBJETIVO: Atacar um pedaço dela hoje e depois transformar isso na minha primeira habilidade (skill). Por quê: o que se repete, eu não quero explicar de novo.
+SUCESSO: Eu olho o resultado e digo "agora sim".
+TAREFA: Me entrevista, uma pergunta por vez: 1. Qual é a dor; se for do negócio, me ajuda a achar a tarefa que se repete por trás dela e que dá pra começar hoje. 2. O que entra: que planilha, arquivo, e-mail ou informação eu uso hoje (se estiver na pasta, lê de lá). 3. O que sai: o que eu preciso ter na mão no fim pra decidir ou agir. Depois, faz a primeira versão de verdade com o que eu tenho.
+RESTRIÇÕES: Nunca inventa número sem avisar. Se faltar dado, me pede; se eu não tiver, usa dado de exemplo e avisa que é exemplo.
+ANTES: Me mostra como vai ficar antes de fazer. No fim, me pergunta o que mudar.`,
 p4b:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill). Escreve: o nome, quando usar, o que ela lê na pasta, o que ela pergunta se faltar, e o formato da entrega. Usa este resultado como exemplo e me mostra pra eu revisar.`,
 p4c:`Salva essa habilidade na minha conta. Se não der pra salvar daqui, gera o arquivo dela na pasta pra eu subir.`,
 l1:`Me entrevista sobre a minha empresa, uma pergunta por vez: produtos, regras e o que sempre dá errado. No fim, atualiza o CONTEXTO.md da pasta com o que aprendeu.`,
@@ -930,7 +935,11 @@ Amanhã, sábado, eu ataco com você a minha maior dor e saio com a primeira ver
 Leia https://michelchung-stack.github.io/imersao/manual/IMERSAO.md. Lá está o que eu já vi, o que vem e como você deve me ajudar. Os prompts do manual são numerados: quando eu disser um número, você já sabe o que é.
 
 Me responde em três linhas o que você entendeu e espera o prompt 2.`,
-p4bc:`Agora sim. Transforma o que a gente acabou de fazer numa habilidade (skill): o nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
+p4bc:`CONTEXTO: A gente acabou de resolver um pedaço da minha dor e eu disse "agora sim".
+OBJETIVO: Não explicar isso de novo na próxima vez. Por quê: o que se repete vira habilidade (skill).
+TAREFA: Transforma o que a gente fez numa habilidade.
+FORMATO: O nome, quando usar, o que ela lê na pasta, o que pergunta se faltar e o formato da entrega. Usa este resultado como exemplo.
+ANTES: Me mostra pra eu revisar. Depois salva na minha conta; se não der daqui, gera o arquivo na pasta pra eu subir.`,
 chatgpt:`Escreve tudo que você sabe de mim, num bloco só pra eu copiar. Inclui: quem eu sou, o que eu faço e vendo, pra quem, como eu decido, como eu gosto de receber respostas, os assuntos que eu mais trago pra você e o que ainda está em aberto. Só o que você sabe de verdade; o que não souber, deixa de fora.`,
 seu:`CONTEXTO: [o meu negócio e a situação, em 2 linhas]
 OBJETIVO: [o que eu quero e por quê]
