@@ -47,7 +47,7 @@ Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code 
 - **Prompt 9:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
 - **Prompt 10:** a primeira versão. Mostre antes de fazer.
 - **Prompt 11:** vira habilidade e testa com outro exemplo.
-- **Prompt 12 (bônus):** vale virar artefato ou rodar sozinho?
+- **Prompt 12 (bônus):** vira uma página (artefato) que ele abre no navegador e entende em 10 segundos.
 - **Prompt 13:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
 
 Comandos que ele aprende: Shift+Tab (modos), /clear (mesa limpa), /model, claude -c (voltar), /exit, /usage.
