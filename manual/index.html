@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Manual do aluno T5</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>body{margin:0}
 
 /* Layout: uma coluna de leitura; abas Sexta/Sábado fixas no topo; cada prática é um cartão com passos e prompt pra copiar */
@@ -149,6 +149,224 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 .alvo{border-color:var(--accent)!important;box-shadow:0 0 0 3px var(--accent-soft)}
 @media (max-width:640px){.abas{grid-template-columns:repeat(2,minmax(0,1fr))}.aba small{display:none}h1{font-size:2rem}}
 @media (max-width:640px){.topo{position:static}}
+
+/* ===== skin.css · visual R2 do manual T5 (carregar DEPOIS de estilo-t3.css e extra.css) =====
+   Só visual. Não depende do número dos prompts nem do texto.
+   Ideia: app de celular. Topo escuro com o mascote, trilha de passos que fica verde,
+   barra de dias embaixo (no celular), prompt recolhido com "ver tudo". */
+:root{
+  --bg:#f3f2ef; --surface:#ffffff; --ink:#1a1918; --muted:#66625d; --line:#e2dfda;
+  --accent:#e8742c; --accent-dk:#c25a17; --accent-soft:#fdeadc; --ok:#249a5a; --ok-soft:#dcf3e5; --code:#f6f5f2;
+  --night:#1a1918; --night-2:#2a2826; --night-ink:#f3efe8;
+  --display:"Sora",system-ui,sans-serif; --body:"Outfit",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-lg:20px; --r-md:14px; --r-sm:10px;
+  --bar-h:0px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141312; --surface:#1f1e1c; --ink:#f3efe8; --muted:#a8a29a; --line:#34312e;
+  --accent:#f08a45; --accent-dk:#c25a17; --accent-soft:#3a2519; --ok:#4cc985; --ok-soft:#173326; --code:#191817;
+  --night:#0f0e0d; --night-2:#242321; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141312; --surface:#1f1e1c; --ink:#f3efe8; --muted:#a8a29a; --line:#34312e;
+  --accent:#f08a45; --accent-dk:#c25a17; --accent-soft:#3a2519; --ok:#4cc985; --ok-soft:#173326; --code:#191817;
+  --night:#0f0e0d; --night-2:#242321; color-scheme:dark}
+
+body{font-family:var(--body);font-size:18px;line-height:1.55;background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.3rem;line-height:1.25}
+b,strong{font-weight:600}
+
+/* ---------- topo escuro ---------- */
+header{background:var(--night);color:var(--night-ink);padding-block:22px 26px;position:relative;overflow:hidden}
+header .in{gap:10px;position:relative;z-index:1}
+header h1{font-size:2.3rem;font-weight:800;line-height:1.05;color:#fff}
+header .muted{color:#cfc8bf;font-size:1.02rem;max-width:56ch}
+header .muted b{color:#fff}
+header .br{color:var(--accent)}
+header .info{color:#cfc8bf;gap:8px}
+header .info span{background:var(--night-2);border-radius:99px;padding:6px 12px;font-size:.88rem}
+header .info b{color:#fff}
+.turma{background:var(--accent);color:#1a1918;letter-spacing:0;font-size:.85rem;padding:6px 12px}
+.mascote{width:84px;height:auto;display:block;margin-bottom:2px;transform-origin:50% 100%}
+@media (prefers-reduced-motion:no-preference){
+  .mascote{animation:pula 1.1s cubic-bezier(.3,1.6,.5,1) .2s both}
+  @keyframes pula{0%{transform:translateY(16px) scaleY(.7);opacity:0}60%{transform:translateY(-6px) scaleY(1.05);opacity:1}100%{transform:none}}
+}
+/* blocos de pixel no fundo do topo, eco do mascote */
+header::after{content:"";position:absolute;right:-10px;bottom:-10px;width:180px;height:140px;opacity:.12;
+  background:
+   linear-gradient(var(--accent),var(--accent)) 0 100%/40px 40px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) 40px 100%/40px 80px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) 80px 100%/40px 120px no-repeat,
+   linear-gradient(var(--accent),var(--accent)) 120px 100%/60px 60px no-repeat}
+
+/* ---------- abas: topo no computador, barra embaixo no celular ---------- */
+.topo{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-block:10px}
+.abas{gap:8px}
+.aba{border:0;background:transparent;border-radius:var(--r-md);padding:8px 10px;display:flex;align-items:center;gap:10px;color:var(--muted);transition:background .2s,color .2s}
+.aba .ico{flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:9px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.aba .ico svg{width:17px;height:17px}
+.aba .txt{min-width:0;flex:1}
+.aba b{font:700 1rem var(--display);color:inherit;letter-spacing:-.01em}
+.aba small{font-size:.78rem}
+.aba .bar{height:5px;background:var(--line);margin-top:5px}
+.aba .bar i{background:var(--ok)}
+.aba[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.aba[aria-selected="true"] small{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.aba[aria-selected="true"] .ico{background:var(--accent);border-color:var(--accent);color:#1a1918}
+.aba[aria-selected="true"] .bar{background:color-mix(in srgb,var(--bg) 25%,transparent)}
+.aba.cheio .ico{background:var(--ok);border-color:var(--ok);color:#fff}
+
+/* números dos prompts: viram uma folha que abre pelo botão "Nº" */
+.nums{gap:8px}
+.nb{min-width:44px;height:44px;border-radius:12px;font:700 1.05rem var(--display);background:var(--surface);border:1.5px solid var(--line)}
+.nb:hover{border-color:var(--accent);color:var(--accent-dk)}
+.irnum{display:none}
+
+@media (max-width:640px){
+  :root{--bar-h:74px}
+  body{padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px) + 8px)}
+  .topo{position:fixed!important;left:0;right:0;bottom:0;top:auto;z-index:30;border-bottom:0;border-top:1px solid var(--line);
+    padding:6px max(8px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--surface) 92%,transparent)}
+  .abas{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .aba{flex-direction:column;gap:3px;padding:6px 2px 7px;text-align:center}
+  .aba b{font-size:.82rem}
+  .aba .ico{width:32px;height:32px;border-radius:10px}
+  .aba .bar{width:60%;margin:2px auto 0;height:4px}
+  .aba[aria-selected="true"]{background:var(--accent-soft);color:var(--ink)}
+  .aba[aria-selected="true"] .bar{background:var(--line)}
+  .topo .nums{display:none}
+  .irnum{display:flex;position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px) + 14px);z-index:31;
+    align-items:center;gap:6px;height:52px;padding:0 18px;border-radius:99px;border:0;background:var(--ink);color:var(--bg);
+    font:700 1rem var(--display);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+  .irnum span{color:var(--accent)}
+  header h1{font-size:2rem}
+  .mascote{width:68px}
+}
+/* folha de números (celular) */
+.folha{position:fixed;inset:0;z-index:40;display:flex;align-items:flex-end;background:rgba(10,9,8,.45)}
+.folha[hidden]{display:none!important}
+.folha .caixa{width:100%;background:var(--surface);border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.folha h3{font:700 1.15rem var(--display);margin:0 0 4px}
+.folha p{color:var(--muted);font-size:.95rem;margin:0 0 14px}
+.folha .grade{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.folha .grade .nb{width:100%;height:54px;font-size:1.25rem}
+@media (prefers-reduced-motion:no-preference){.folha .caixa{animation:sobe .25s ease-out}@keyframes sobe{from{transform:translateY(40px);opacity:.4}}}
+
+/* ---------- cabeçalho do dia ---------- */
+main{padding-block:22px 80px}
+section[role=tabpanel]{gap:18px}
+.sai{background:var(--night);color:var(--night-ink);border:0;border-radius:var(--r-lg);padding:18px 20px;font-size:1.08rem;line-height:1.45;position:relative;overflow:hidden}
+.sai b{display:block;font:800 1.45rem/1.15 var(--display);color:#fff;margin-bottom:6px;letter-spacing:-.02em}
+.sai .meta{display:flex;align-items:center;gap:10px;margin-top:14px;font:600 .9rem var(--body);color:#cfc8bf}
+.sai .meta .trilho{flex:1;height:8px;border-radius:99px;background:var(--night-2);overflow:hidden}
+.sai .meta .trilho i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width .5s cubic-bezier(.3,1.3,.5,1)}
+.regra{font:700 1.05rem var(--display);color:var(--ink);background:var(--accent-soft);border-radius:var(--r-md);padding:12px 16px;text-align:center}
+.regra-p{background:var(--accent-soft);border-radius:var(--r-sm)}
+
+/* ---------- cartões + trilha ---------- */
+.card{border:0;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line);scroll-margin-top:24px}
+.card-h{padding:18px 20px 6px}
+.card-h .s{font:500 .78rem var(--body);color:var(--muted);background:var(--code);border-radius:99px;padding:3px 10px}
+.card-b{padding:0 20px 20px;gap:14px}
+.passos{gap:10px;padding-left:0;list-style:none;counter-reset:p}
+.passos>li{counter-increment:p;position:relative;padding-left:40px;min-height:28px}
+.passos>li::before{content:counter(p);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;
+  font:700 .9rem var(--display);background:var(--code);color:var(--ink);border:1px solid var(--line)}
+.passos[start="3"]{counter-reset:p 2}
+.passos[start="2"]{counter-reset:p 1}
+
+/* trilha: cartões que têm quadradinho viram passos de uma trilha */
+.trilha{position:relative;margin-left:30px;overflow:visible}
+.trilha>.card-h,.trilha>.card-b{border-radius:inherit}
+.trilha::before{content:"";position:absolute;left:-19px;top:-18px;bottom:-18px;width:3px;border-radius:3px;background:var(--line)}
+.trilha.feita::before{background:var(--ok)}
+.trilha .no{position:absolute;left:-32px;top:18px;width:29px;height:29px;border-radius:9px;background:var(--surface);border:3px solid var(--line);
+  display:grid;place-items:center;color:transparent;z-index:1;transition:background .25s,border-color .25s}
+.trilha .no svg{width:16px;height:16px}
+.trilha.feita .no{background:var(--ok);border-color:var(--ok);color:#fff}
+.trilha.feita{box-shadow:0 0 0 1.5px var(--ok)}
+.trilha.feita .card-h h2{color:var(--ok)}
+@media (prefers-reduced-motion:no-preference){.trilha.acabou .no{animation:carimbo .5s cubic-bezier(.3,1.8,.5,1)}
+  @keyframes carimbo{0%{transform:scale(.4)}100%{transform:none}}}
+
+/* quadradinho grande, tipo botão */
+label.ok{border:0;padding:12px 14px;border-radius:var(--r-md);background:var(--code);font-weight:600;align-items:center;transition:background .2s}
+label.ok:has(input:checked){background:var(--ok-soft);color:var(--ok)}
+input[type=checkbox]{appearance:none;-webkit-appearance:none;width:28px;height:28px;margin:0;border-radius:9px;border:2.5px solid var(--muted);background:var(--surface);display:grid;place-items:center;transition:background .15s,border-color .15s}
+input[type=checkbox]::after{content:"";width:12px;height:7px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translate(1px,-1px) scale(0);transition:transform .15s}
+input[type=checkbox]:checked{background:var(--ok);border-color:var(--ok)}
+input[type=checkbox]:checked::after{transform:rotate(-45deg) translate(1px,-1px) scale(1)}
+input[type=checkbox]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.feito{gap:8px}
+.feito label{padding:12px 14px;border-radius:var(--r-md);background:var(--code)}
+.feito label:has(input:checked){background:var(--ok-soft)}
+
+/* ---------- prompt: caixa com botão grande e texto recolhido ---------- */
+.cx{border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--code)}
+.cx.numerado{border:2px solid var(--accent)}
+.cx-h{background:transparent;border-bottom:0;padding:10px 10px 6px 14px}
+.cx.numerado .cx-h{background:transparent;padding:10px}
+.cx-h .num{width:48px;height:48px;border-radius:13px;font:800 1.6rem/1 var(--display);background:var(--accent);color:#1a1918}
+.cx-h .lbl b{font:700 1rem var(--display)}
+.copiar{background:var(--accent);color:#1a1918;border:0;border-radius:12px;box-shadow:0 4px 0 var(--accent-dk);font:700 1rem var(--display);min-height:48px;padding:10px 18px}
+.copiar:hover{background:#f08a45}
+.copiar:active{transform:translateY(4px);box-shadow:0 0 0 var(--accent-dk)}
+.copiar.ok{background:var(--ok);color:#fff;box-shadow:0 4px 0 #1a6e40}
+pre{background:transparent;font-size:.84rem;line-height:1.6;padding:6px 14px 14px;color:var(--ink)}
+.cx-rod{background:transparent}
+.cx .dobra{position:relative}
+.cx .dobra.fechado pre{max-height:8.2em;overflow:hidden}
+.cx .dobra.fechado::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.2em;background:linear-gradient(to bottom,transparent,var(--code));pointer-events:none}
+.vertudo{display:block;width:calc(100% - 28px);margin:0 14px 12px;padding:10px;border-radius:10px;border:1.5px dashed var(--line);background:transparent;color:var(--ink);font:600 .95rem var(--body);cursor:pointer}
+.vertudo:hover{border-color:var(--accent)}
+.vertudo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.br{color:var(--accent-dk);background:var(--accent-soft);border-radius:4px;padding:0 3px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .br{color:var(--accent)}}
+:root[data-theme="dark"] .br{color:var(--accent)}
+
+/* escolhas Sozinho/Casal/Time e Mac/Windows */
+.quem,.os{background:var(--code);border-radius:var(--r-md);padding:4px;display:flex;gap:4px}
+.q,.os .q{flex:1;border:0;border-radius:10px;background:transparent;color:var(--muted);font:600 1rem var(--body);padding:10px 8px;min-height:44px}
+.q[aria-selected="true"],.os .q[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12);border:0}
+
+/* resto */
+.alerta{background:var(--accent-soft);border-radius:var(--r-sm);padding:12px 14px}
+details.mais,.erros{border:1.5px dashed var(--line);border-radius:var(--r-md)}
+details.mais summary{color:var(--ink)}
+.ficha div{border-top:1px solid var(--line)}
+.ficha b{text-transform:none;letter-spacing:0;font:700 .9rem var(--display);color:var(--accent-dk)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ficha b{color:var(--accent)}}
+code{font-size:.88em;background:var(--code);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+.alvo{box-shadow:0 0 0 3px var(--accent)!important}
+
+/* aviso de "boa!" */
+.viva{position:fixed;left:50%;bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px) + 80px);transform:translateX(-50%);z-index:35;
+  display:flex;align-items:center;gap:10px;background:var(--night);color:#fff;border-radius:16px;padding:10px 16px 10px 10px;
+  font:700 1rem var(--display);box-shadow:0 10px 30px rgba(0,0,0,.3);pointer-events:none;max-width:calc(100% - 32px)}
+.viva svg{width:40px;height:auto;flex:none}
+.viva[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){.viva{animation:viva 2.4s ease both}
+  @keyframes viva{0%{opacity:0;transform:translate(-50%,20px) scale(.9)}12%{opacity:1;transform:translate(-50%,0) scale(1)}85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,10px)}}}
+.cx:has(.dobra.fechado) .cx-rod{display:none}
+
+/* abas com cara de botão (Michel 3/12 21h: "não tá claro que é botão") */
+.escolha{font:700 .95rem var(--display);color:var(--ink);margin:0 0 8px}
+.aba{background:var(--surface);border:2px solid var(--line);box-shadow:0 4px 0 var(--line);padding:10px 12px;cursor:pointer;transition:transform .08s,box-shadow .08s,border-color .15s}
+.aba:hover{border-color:var(--accent);box-shadow:0 4px 0 var(--accent-dk)}
+.aba:active{transform:translateY(4px);box-shadow:0 0 0 var(--line)}
+.aba .seta{flex:none;width:18px;height:18px;color:var(--muted)}
+.aba[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:0 4px 0 var(--accent);transform:none}
+.aba[aria-selected="true"] .seta{color:var(--accent)}
+@media (max-width:640px){
+  .escolha{display:none}
+  .aba{box-shadow:0 3px 0 var(--line);border-width:1.5px;padding:6px 2px 7px}
+  .aba .seta{display:none}
+  .aba[aria-selected="true"]{background:var(--accent-soft);color:var(--ink);border-color:var(--accent);box-shadow:0 3px 0 var(--accent-dk)}
+}
+.aba{color:var(--ink)}.aba small{color:var(--muted)}
+.irnum[hidden],.nums[hidden],.nb[hidden]{display:none!important}
 
 </style>
 </head><body>
@@ -765,6 +983,89 @@ document.querySelectorAll("a.vai").forEach(a=>a.addEventListener("click",e=>{
   if(t>=Date.parse("2026-12-05T09:00:00Z"))dia="sabado";  // sábado 5/12, 6h em SP
   if(t>=Date.parse("2026-12-06T09:00:00Z"))dia="depois";
   abre(dia);
+})();
+
+// ===== skin.js · efeitos do visual R2 (carregar DEPOIS de extra.js). Não muda texto nem prompts. =====
+(function(){
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const MASCOTE=c=>'<svg class="mascote" viewBox="0 0 11 9" aria-hidden="true" shape-rendering="crispEdges"><g fill="'+(c||'#e8742c')+'"><rect x="1" y="0" width="9" height="6.5"/><rect x="0" y="2.2" width="1.2" height="2.2"/><rect x="9.8" y="2.2" width="1.2" height="2.2"/><rect x="3" y="6.4" width="1" height="2.3"/><rect x="7" y="6.4" width="1" height="2.3"/></g><g fill="none" stroke="#1a1918" stroke-width=".55" stroke-linecap="square"><path d="M2.1 2.1 3.1 2.8 2.1 3.5"/><path d="M8.9 2.1 7.9 2.8 8.9 3.5"/></g></svg>';
+const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const I=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
+const ICONES={antes:I('<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>'),
+  sexta:I('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>'),
+  sabado:I('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6" fill="currentColor"/>'),
+  depois:I('<path d="M5 12h14"/><path d="M13 6l6 6-6 6"/>')};
+
+// 1. mascote no topo
+const hin=$('header .in'); if(hin&&!$('.mascote',hin)) hin.insertAdjacentHTML('afterbegin',MASCOTE());
+
+// 2. ícones nas abas
+$$('.aba').forEach(a=>{ if($('.ico',a))return; const id=(a.getAttribute('aria-controls')||'');
+  const txt=document.createElement('span'); txt.className='txt'; [...a.childNodes].forEach(n=>txt.appendChild(n));
+  a.innerHTML='<span class="ico">'+(ICONES[id]||'')+'</span>'; a.appendChild(txt); });
+
+// 2b. rótulo "Escolha o dia" + seta em cada aba
+const abas=$('.abas'); if(abas&&!$('.escolha')) abas.insertAdjacentHTML('beforebegin','<p class="escolha">Escolha o dia:</p>');
+$$('.aba').forEach(a=>{ if(!$('.seta',a)) a.insertAdjacentHTML('beforeend','<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'); });
+
+// 3. trilha: cartão com quadradinho vira passo
+const cards=$$('section[role=tabpanel] article.card').filter(c=>$('input[type=checkbox][data-k]',c));
+cards.forEach(c=>{c.classList.add('trilha'); c.insertAdjacentHTML('afterbegin','<span class="no">'+CHECK+'</span>');});
+
+// 4. barra do dia dentro do "Hoje você sai com"
+$$('section[role=tabpanel]').forEach(s=>{const sai=$('.sai',s); if(sai&&!$('.meta',sai)) sai.insertAdjacentHTML('beforeend','<div class="meta"><span class="trilho"><i></i></span><span class="conta"></span></div>');});
+
+// 5. prompt longo recolhido
+$$('.cx').forEach(cx=>{const pre=$('pre',cx); if(!pre||pre.textContent.length<320||pre.parentElement.classList.contains('dobra'))return;
+  const w=document.createElement('div'); w.className='dobra fechado'; pre.before(w); w.appendChild(pre);
+  const b=document.createElement('button'); b.type='button'; b.className='vertudo'; b.textContent='Ver o prompt inteiro'; b.setAttribute('aria-expanded','false');
+  w.after(b); b.onclick=()=>{const f=w.classList.toggle('fechado'); b.textContent=f?'Ver o prompt inteiro':'Recolher'; b.setAttribute('aria-expanded',String(!f));};});
+// quem salta pra um prompt pelo número vê ele aberto
+document.addEventListener('click',e=>{const nb=e.target.closest('.nb'); if(!nb)return; setTimeout(()=>{const a=$('.cx.alvo'); const d=a&&$('.dobra.fechado',a); if(d){d.classList.remove('fechado'); const b=d.nextElementSibling; if(b&&b.classList.contains('vertudo')){b.textContent='Recolher';b.setAttribute('aria-expanded','true');}}},60);},true);
+
+// 6. botão "Nº" + folha (celular)
+const nums=$('#nums');
+if(nums&&!$('.irnum')){
+  const ir=document.createElement('button'); ir.type='button'; ir.className='irnum'; ir.innerHTML='Prompt <span>nº</span>'; ir.setAttribute('aria-haspopup','dialog');
+  const folha=document.createElement('div'); folha.className='folha'; folha.hidden=true; folha.setAttribute('role','dialog'); folha.setAttribute('aria-modal','true'); folha.setAttribute('aria-label','Ir para o prompt');
+  folha.innerHTML='<div class="caixa"><h3>Qual número está no telão?</h3><p>Toque nele e o manual leva você até o prompt.</p><div class="grade"></div></div>';
+  const grade=$('.grade',folha);
+  $$('.nb',nums).forEach(o=>{const b=o.cloneNode(true); b.onclick=()=>{folha.hidden=true; o.click();}; grade.appendChild(b);});
+  ir.onclick=()=>{folha.hidden=false; const f=$('.nb',grade); f&&f.focus();};
+  folha.addEventListener('click',e=>{if(e.target===folha)folha.hidden=true;});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')folha.hidden=true;});
+  document.body.append(ir,folha);
+}
+
+// 6b. números só do dia aberto (Michel 3/12 21h): sexta mostra os da sexta, sábado os do sábado; Antes e Depois sem números
+function diaDoNum(n){const c=document.querySelector('.cx[data-n="'+n+'"]');const s=c&&c.closest('section[role=tabpanel]');return s?s.id:'';}
+function filtraNums(){
+  const aberto=($('section[role=tabpanel]:not([hidden])')||{}).id||'';
+  let tem=0;
+  $$('.nb').forEach(b=>{const ok=diaDoNum(b.textContent.trim())===aberto;b.hidden=!ok;if(ok&&b.closest('#nums'))tem++;});
+  if(nums)nums.hidden=!tem; const ir=$('.irnum'); if(ir)ir.hidden=!tem;
+}
+new MutationObserver(filtraNums).observe(document.querySelector('main'),{subtree:true,attributes:true,attributeFilter:['hidden']});
+filtraNums();
+
+// 7. progresso, trilha verde e "boa!"
+const viva=document.createElement('div'); viva.className='viva'; viva.hidden=true; viva.setAttribute('role','status'); document.body.appendChild(viva);
+let tv; function comemora(txt){viva.hidden=true; void viva.offsetWidth; viva.innerHTML=MASCOTE()+'<span>'+txt+'</span>'; viva.hidden=false; clearTimeout(tv); tv=setTimeout(()=>viva.hidden=true,2400);}
+function atualiza(){
+  cards.forEach(c=>{const cs=$$('input[type=checkbox][data-k]',c); c.classList.toggle('feita',cs.length&&cs.every(x=>x.checked));});
+  $$('section[role=tabpanel]').forEach(s=>{const cs=$$('input[type=checkbox][data-k]',s), f=cs.filter(x=>x.checked).length;
+    const m=$('.sai .meta',s); if(m){$('i',m).style.width=(cs.length?100*f/cs.length:0)+'%'; $('.conta',m).textContent=f+' de '+cs.length+' feitos';}
+    const t=document.getElementById('t-'+s.id); if(t) t.classList.toggle('cheio',cs.length>0&&f===cs.length);});
+}
+document.addEventListener('change',e=>{const c=e.target; if(!c.matches||!c.matches('input[type=checkbox][data-k]'))return;
+  const antes=$$('.trilha.feita').length; atualiza();
+  if(!c.checked)return;
+  const s=c.closest('section[role=tabpanel]'), cs=$$('input[type=checkbox][data-k]',s);
+  const card=c.closest('.trilha'); if(card&&card.classList.contains('feita')){card.classList.remove('acabou'); void card.offsetWidth; card.classList.add('acabou');}
+  if(cs.every(x=>x.checked)){const nome=($('#t-'+s.id+' b')||{}).textContent||''; comemora(nome?nome+' completo!':'Tudo feito!');}
+  else if($$('.trilha.feita').length>antes) comemora('Boa! Mais um passo.');
+});
+atualiza();
 })();
 
 }
