@@ -157,6 +157,14 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 /* 4/12: abas Sexta · Instalação · Sábado · Depois */
 .topo .abas{grid-template-columns:repeat(4,minmax(0,1fr))}
 
+/* 4/12: botões dos slides */
+.slides-linha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 6px}
+.sl-t{font:700 .85rem var(--display,inherit);letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.sl-b{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#E8790C;color:#1A1918;font-weight:700;text-decoration:none;font-size:.95rem}
+.sl-b:hover{filter:brightness(1.06)}
+.sl-off{background:transparent;color:inherit;border:1.5px dashed currentColor;opacity:.6;cursor:not-allowed}
+.sl-grande{font-size:1.05rem;padding:12px 18px}
+
 /* ===== skin.css · visual R2 do manual T5 (carregar DEPOIS de estilo-t3.css e extra.css) =====
    Só visual. Não depende do número dos prompts nem do texto.
    Ideia: app de celular. Topo escuro com o mascote, trilha de passos que fica verde,
@@ -381,6 +389,7 @@ pre code{background:none;padding:0}
   <span class="turma">Turma 5 · sexta 4 e sábado 5 de dezembro</span>
   <h1>Manual do aluno</h1>
   <p class="muted">Abra no notebook. Quando o telão mostrar <b>Prompt nº</b>, ele está aqui: clique em <b>Copiar</b>, cole no Claude e troque o que está <span class="br">[entre colchetes]</span>. Fez um passo? Marque o quadradinho.</p>
+  <div class="slides-linha"><span class="sl-t">Slides</span><a class="sl-b" href="https://michelchung-stack.github.io/imersao/slides/sexta/" target="_blank" rel="noopener">&#9654; Sexta</a><span class="sl-b sl-off" aria-disabled="true">&#128274; Sábado · libera depois</span></div>
   <div class="info"><span>Wi-fi: <b>Weworkguest</b></span><span>Travou? <b>Levanta a mão.</b> A equipe R2 vai até você.</span></div>
 </div></header>
 
@@ -528,6 +537,7 @@ pre code{background:none;padding:0}
         <li>Se der, <a class="vai" href="#terminal">instale o terminal</a> hoje (aba Instalação do terminal). Senão, a gente instala junto amanhã às 8h30.</li>
       </ol>
       <label class="ok"><input type="checkbox" data-k="s7"><span>Exemplos da dor no notebook</span></label>
+      <p><a class="sl-b sl-grande" href="https://michelchung-stack.github.io/imersao/slides/sexta/" target="_blank" rel="noopener">&#9654; Ver os slides de sexta</a></p>
     </div>
   </article>
 
