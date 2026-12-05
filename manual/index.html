@@ -398,9 +398,9 @@ pre code{background:none;padding:0}
   <div class="abas" role="tablist">
     <button class="aba" role="tab" id="t-sexta" aria-controls="sexta" type="button"><b>Sexta</b><small>o Claude Code, no app</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-instalar" aria-controls="instalar" type="button"><b>Instalação</b><small>do terminal</small><span class="bar"><i></i></span></button>
-    <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>&#128274; libera no sábado</small><span class="bar"><i></i></span></button>
+    <button class="aba" role="tab" id="t-sabado" aria-controls="sabado" type="button"><b>Sábado</b><small>a sua maior dor</small><span class="bar"><i></i></span></button>
     <button class="aba" role="tab" id="t-slides" aria-controls="slides" type="button"><b>Slides</b><small>sexta e sábado</small><span class="bar"><i></i></span></button>
-    <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>&#128274; libera no fim do sábado</small><span class="bar"><i></i></span></button>
+    <button class="aba" role="tab" id="t-depois" aria-controls="depois" type="button"><b>Depois</b><small>continue sozinho</small><span class="bar"><i></i></span></button>
   </div>
   <div class="nums" id="nums" aria-label="Ir para o prompt número"><span>Prompt nº</span></div>
 </div></nav>
@@ -622,7 +622,262 @@ pre code{background:none;padding:0}
 
 <!-- =================== SÁBADO =================== -->
 <section id="sabado" role="tabpanel" aria-labelledby="t-sabado" hidden>
-  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no sábado</h2></div><div class="card-b"><p>O conteúdo do sábado aparece aqui quando a gente liberar, no sábado. Hoje, faça a Sexta e instale o terminal.</p></div></article>
+  <nav class="indice" aria-label="Blocos do sábado"><a href="#terreno">O terreno</a><a href="#modos">Modos</a><a href="#planta">A planta</a><a href="#ferramentas">As ferramentas</a><a href="#projeto">O projeto</a><a href="#construcao">A construção</a><a href="#tarde">O seu sistema</a><a href="#bonus">Bônus</a><a href="#vistoria">A vistoria</a><a href="#depois-imersao">Depois da imersão</a></nav>
+
+  <div class="bloco">Manhã · Bloco 1</div>
+  <article class="card" id="terreno">
+    <div class="card-h"><h2>O terreno</h2><span class="s">terminal</span></div>
+    <div class="card-b">
+      <p>Você sai sabendo onde a obra mora e com a cola de comandos na mão.</p>
+      <p class="nota">Ainda falta instalar algo? <a class="vai" href="#terminal">Passo a passo da preparação</a>.</p>
+      <p class="alerta">A obra mora na pasta <b>Meu Claude</b>, a mesma de ontem. Hoje você entra nela pelo terminal.</p>
+      <p><b>Abrir o terminal na pasta certa</b></p>
+      <ol class="passos"><li><b>Windows:</b> botão direito na pasta <b>Meu Claude</b> › <b>Abrir no Terminal</b>.</li><li><b>Mac:</b> botão direito na pasta <b>Meu Claude</b> › Serviços › <b>Novo Terminal na Pasta</b>. Não aparece? Abra o Terminal, digite <code>cd</code> e um espaço, arraste a pasta pra janela e Enter.</li><li><b>Confira:</b> a janela abre com o nome da pasta. Digite <code>claude</code> e Enter. Perguntou se confia na pasta? Sim.</li></ol>
+      <p><b>Faz junto: diga oi</b>. Com o Claude Code aberto, escreva com as suas palavras, sem copiar: <i>"Oi! Que pasta é essa? O que você consegue fazer aqui?"</i> e depois <i>"O que você acha importante eu saber pra começar?"</i>. Fale normal, como ontem no app.</p>
+    </div>
+  </article>
+  <div class="bloco">Manhã · Bloco 2</div>
+  <article class="card" id="modos">
+    <div class="card-h"><h2>Modos, cérebro e esforço</h2><span class="s">Shift+Tab, /model, /effort</span></div>
+    <div class="card-b">
+      <p><b>Shift+Tab</b> troca o modo; o nome aparece na barra embaixo da caixa: <b>auto mode on</b> (faz sozinho, um segundo modelo confere) → <b>manual mode on</b> (pede licença a cada passo) → <b>accept edits on</b> (mexe nos arquivos; comando ainda pergunta) → <b>plan mode on</b> (só pensa e propõe) → volta pro auto.</p>
+      <p><b>/model</b> escolhe o cérebro e <b>/effort</b> quanto ele pensa (abre um seletor). Pro: cota apertando? <code>/model</code> Sonnet e <code>/effort</code> médio.</p>
+      <div class="cx" data-p="model" data-l="Trocar o cérebro" data-t="Comando"></div>
+      <div class="cx" data-p="effort" data-l="Trocar o esforço" data-t="Comando"></div>
+      <p><b>Faz junto: o número na tela</b>. Cole o 8. Passou de 45%? Diga "Salva o que importa na memória" e depois <code>/clear</code>.</p>
+      <div class="cx" data-p="s19" data-n="8" data-l="O número na tela"></div>
+    </div>
+  </article>
+  <article class="card" id="cota">
+    <div class="card-h"><h2>Acabou a cota, e agora?</h2><span class="s">bloco 5</span></div>
+    <div class="card-b">
+      <p>Dois terminais trabalhando ao mesmo tempo gastam a cota em dobro. Se aparecer o aviso de limite:</p>
+      <ol class="passos">
+        <li><b>Espere a janela de 5 horas.</b> O aviso mostra a hora em que a cota volta. Use o tempo pra conferir o que já foi feito.</li>
+        <li><b>Feche um terminal.</b> O fiscal pode esperar; deixe só o pedreiro trabalhando.</li>
+        <li><b>Troque pro Sonnet</b>: digite <code>/model</code> e escolha o Sonnet. Gasta menos e dá conta das tarefas simples (conferir, renomear, ajustar texto).</li>
+        <li><b>Veja quanto já gastou</b> com <code>/usage</code>.</li>
+        <li><b>Faça o upgrade.</b> Vai usar todo dia? O Max dá cinco ou vinte vezes a cota do Pro.</li>
+      </ol>
+    </div>
+  </article>
+  <article class="card" id="planta">
+    <div class="card-h"><h2>A planta</h2><span class="s">a obra e o seu jeito</span></div>
+    <div class="card-b">
+      <p>Duas plantas: a <b>global</b> (vale em toda pasta, pra sempre) e a da <b>pasta Meu Claude</b> (a de ontem, que já está pronta). Cada regra mora num lugar só. Curto: cada uma cabe numa tela.</p>
+      <p><b>Faz junto: a planta global, primeiro</b>. Cole o 9 no terminal, inteiro, sem preencher nada. Ele aproveita o seu perfil (o PERFIL.md de ontem) e só pergunta o que faltar. Depois ele mostra o arquivo e explica pra que serve.</p>
+      <div class="cx" data-p="s17" data-n="9" data-l="A planta global (~/.claude/CLAUDE.md)"></div>
+      <p class="nota">Tudo mora na pasta Meu Claude. Chaves e senhas, só no arquivo .env.</p>
+    </div>
+  </article>
+  <div class="bloco">Manhã · Bloco 3</div>
+  <article class="card" id="ferramentas">
+    <div class="card-h"><h2>As ferramentas</h2><span class="s">repo, plugin e o primeiro: superpowers</span></div>
+    <div class="card-b">
+      <p><b>O que é uma repo.</b> Repositório (repo) é um manual de instruções aberto, na prateleira do GitHub. Estrela é curtida. Cada manual instalado ocupa a mesa dele (o contexto): instale só o que usa. Mesma regra pro CLAUDE.md: curto.</p>
+      <p><b>Repo de estranho é código de estranho.</b> Instalar é deixar entrar no seu computador. Na sala, só se instala da loja oficial.</p>
+      <p><b>Três pra conhecer:</b> <b>superpowers</b> (um método de trabalho pronto: entende o pedido, faz o plano, executa e revisa), <b>anthropics/skills</b> e <b>frontend-design</b>. Hoje a gente instala só o superpowers. Os outros dois ficam pra pesquisar depois.</p>
+      <p><b>Faz junto: instale o superpowers</b>, pelo app, em 3 cliques.</p>
+      <ol class="passos">
+        <li>Na aba Code, clique no <b>+</b> ao lado da caixa de mensagem.</li>
+        <li>Clique em <b>Add plugins</b> (em algumas versões: Plugins › Browse plugins).</li>
+        <li>Escolha <b>superpowers</b>, depois <b>a sua conta</b> (user), e instale.</li>
+      </ol>
+      <p class="nota">Instalou no app? Vale também no terminal, no mesmo computador.</p>
+      <details class="mais"><summary>Plano B: pelo terminal</summary>
+        <p>Não apareceu no app? No terminal da pasta Meu Claude, cole o prompt abaixo e deixe o Claude instalar. Pediu permissão? Aceite. Depois recarregue com o comando.</p>
+        <div class="cx" data-p="plugin" data-l="Instalar o superpowers"></div>
+        <div class="cx" data-p="reload" data-l="Recarregar os plugins" data-t="Comando"></div>
+      </details>
+      <label class="ok"><input type="checkbox" data-k="p1"><span>Superpowers instalado</span></label>
+    </div>
+</article>
+  <div class="bloco">Manhã · Bloco 4</div>
+  <article class="card" id="projeto">
+    <div class="card-h"><h2>O projeto</h2><span class="s">da ideia à proposta</span></div>
+    <div class="card-b">
+      <p>Você sai com o método que vai usar à tarde, quatro passos até a obra: brainstorm, mockup, spec, revisão.</p>
+      <p class="nota">A prática deste bloco é à tarde: <a class="vai" href="#tarde">O seu sistema</a>.</p>
+    </div>
+  </article>
+  <article class="card" id="clear">
+    <div class="card-h"><h2>Errou duas vezes? /clear</h2><span class="s">bloco 4</span></div>
+    <div class="card-b">
+      <p>Corrigiu duas vezes e ele não acertou? Não insista na mesma conversa: ela já está cheia de tentativa errada.</p>
+      <ol class="passos">
+        <li>Digite <code>/clear</code> e Enter. A conversa começa limpa (a pasta e o CLAUDE.md continuam lá).</li>
+        <li>Peça de novo, melhor: o que você quer, o que ele errou antes e como você vai conferir.</li>
+      </ol>
+    </div>
+  </article>
+  <div class="bloco">Manhã · Bloco 6</div>
+  <article class="card" id="construcao">
+    <div class="card-h"><h2>A construção</h2><span class="s">back-end, front-end, banco, SQL</span></div>
+    <div class="card-b">
+      <p>Você sai entendendo como um sistema é feito por dentro: a frente (front-end, a tela que você vê), o que fica atrás (back-end: planilha, conta, banco de dados) e o SQL. Ninguém cria conta hoje: GitHub, Supabase e Vercel são o próximo andar.</p>
+    </div>
+  </article>
+  <article class="card" id="engenharias">
+    <div class="card-h"><h2>As engenharias da obra</h2><span class="s">em uma linha</span></div>
+    <div class="card-b">
+      <div class="ficha">
+        <div><b>Prompt</b><span>o recado.</span></div>
+        <div><b>Contexto</b><span>a mesa arrumada.</span></div>
+        <div><b>Harness</b><span>o canteiro, com as ferramentas e as regras.</span></div>
+        <div><b>Spec-driven</b><span>o projeto no papel antes da parede.</span></div>
+        <div><b>Loop</b><span>faz, confere, refaz.</span></div>
+        <div><b>Goal (<code>/goal</code>)</b><span>só para quando cumprir a meta. Quem confere é um segundo Claude, lendo a conversa: a meta tem que dar pra provar na tela ("os 3 números batem", "a página abre sem erro"), não "deixa bonito". Sempre com "ou para em N turnos". <code>/goal</code> sozinho mostra onde está; <code>/goal clear</code> para.</span></div>
+        <div><b>Graph</b><span>o cronograma de várias equipes (workflow).</span></div>
+        <div><b>Vários terminais</b><span>cada agente na sua frente, nunca dois no mesmo arquivo. Worktree precisa do Git.</span></div>
+        <div><b>Computador ligado</b><span><code>/loop</code> e segundo plano precisam dele; rotina e Projetos rodam na nuvem.</span></div>
+        <div><b>Eval</b><span>o fiscal com a régua.</span></div>
+        <div><b>Compound</b><span>cada erro vira regra.</span></div>
+        <div><b>Agêntica</b><span>você vira mestre de obras.</span></div>
+      </div>
+    </div>
+  </article>
+
+  <div class="bloco">Tarde · Bloco 7 · O seu sistema</div>
+  <article class="card" id="tarde">
+    <div class="card-h"><h2>Agora, no seu sistema</h2><span class="s">mão na massa: Brainstorm → Mockup → Spec → Revisão</span></div>
+    <div class="card-b">
+      <p>Cada um no seu computador, com o mesmo método da manhã: <b>Brainstorm</b> (clareza e dados) → <b>Mockup</b> (a tela pra olhar) → <b>Spec</b> (o projeto no papel) → <b>Revisão</b> (um segundo olhar).</p>
+      <ol class="passos">
+        <li><b>Prompts 20 a 24, aqui no manual:</b> copie, cole, responda.</li>
+        <li><b>Travou?</b> Print, cola e pede a prova. Depois levante a mão.</li>
+        <li><b>Mínimo do dia:</b> a spec revisada. Terminou? <a class="vai" href="#bonus">Bônus</a>.</li>
+      </ol>
+    </div>
+  </article>
+  <article class="card" id="passo1">
+    <div class="card-h"><h2>Brainstorm · Clareza</h2><span class="s">que pergunta eu quero responder?</span></div>
+    <div class="card-b">
+      <p>Sai com: 3 perguntas no CONTEXTO.md.</p>
+      <div class="cx" data-p="s20" data-n="10" data-l="Clareza"></div>
+    </div>
+  </article>
+  <article class="card" id="passo2">
+    <div class="card-h"><h2>Brainstorm · Os dados</h2><span class="s">que dado responde cada pergunta?</span></div>
+    <div class="card-b">
+      <p>Sai com: o mapa dos dados (tabelas e colunas).</p>
+      <p class="nota">Não trouxe planilha? Baixe uma de exemplo e solte na pasta <code>dados</code>.</p>
+      <div class="baixar"><button type="button" class="copiar bx" data-x="vendas">Vendas (.xlsx)</button><button type="button" class="copiar bx" data-x="estoque">Estoque (.xlsx)</button><button type="button" class="copiar bx" data-x="contas-a-pagar">Contas a pagar (.xlsx)</button></div>
+      <div class="cx" data-p="s21" data-n="11" data-l="Os dados"></div>
+    </div>
+  </article>
+  <article class="card" id="passo3">
+    <div class="card-h"><h2>Mockup, Spec e Revisão</h2><span class="s">primeiro o mockup, depois a spec, depois o segundo olhar</span></div>
+    <div class="card-b">
+      <p>Fique em <b>auto mode on</b> (o mockup precisa gravar arquivo). Cole o 12, abra a página no navegador e diga o que entra e o que sai. Aprovou? Cole o 13.</p>
+      <div class="cx" data-p="s22" data-n="12" data-l="A proposta: mockup"></div>
+      <div class="cx" data-p="s23" data-n="13" data-l="A proposta: spec e LEIAME"></div>
+      <p><b>O segundo olhar</b>: abra uma sessão nova e cole o 14. Quem escreveu não revisa.</p>
+      <div class="cx" data-p="s24" data-n="14" data-l="O segundo olhar (sessão nova)"></div>
+      <p>Depois volte na primeira sessão e peça:</p>
+      <div class="cx" data-p="s24b" data-l="Corrigir a spec"></div>
+      <p class="nota">Sai com: mockup aprovado, spec.html revisada e o LEIAME.md.</p>
+    </div>
+  </article>
+  <article class="card" id="passo4">
+    <div class="card-h"><h2>Spec revisada? Comece a construir</h2><span class="s">a primeira tela, com o seu dado</span></div>
+    <div class="card-b">
+      <p>Sessão nova, <code>Shift+Tab</code> até <b>auto mode on</b>. Cole o 15.</p>
+      <div class="cx" data-p="s25" data-n="15" data-l="Comece a construir"></div>
+      <p>Em seguida, cole o comando abaixo: ele só para quando a conta bater (precisa do auto mode on pra rodar sozinho). Quer ver onde está? <code>/goal</code> sem nada. Quer parar? <code>/goal clear</code>.</p>
+      <div class="cx" data-p="goal" data-l="/goal" data-t="Comando"></div>
+    </div>
+  </article>
+  <article class="card" id="erro">
+    <div class="card-h"><h2>Deu erro? O que fazer</h2><span class="s">a tarde</span></div>
+    <div class="card-b">
+      <p>Página em branco ou mensagem vermelha acontece com todo mundo. Não feche nada.</p>
+      <ol class="passos">
+        <li>Tire um print da tela ou copie a mensagem de erro inteira.</li>
+        <li>Cole no Claude, junto com o pedido abaixo.</li>
+      </ol>
+      <div class="cx" data-p="erro" data-l="Quando der erro"></div>
+      <p class="nota">Errou duas vezes no mesmo ponto? Veja "Errou duas vezes? /clear".</p>
+    </div>
+  </article>
+  <article class="card" id="bonus">
+    <div class="card-h"><h2>Já terminou? Escolha um bônus</h2><span class="s">bônus</span></div>
+    <div class="card-b">
+      <p><b>Dois terminais</b>. Terminal 1: <code>/rename pedreiro</code> e cole o 16. Terminal 2, na mesma pasta: <code>/rename fiscal</code> e cole o 17.</p>
+      <div class="cx" data-p="s26" data-n="16" data-l="Dois terminais · pedreiro"></div>
+      <div class="cx" data-p="s27" data-n="17" data-l="Dois terminais · fiscal (só lê)"></div>
+      <p><b>A vistoria do seu sistema</b>: <a class="vai" href="#vistoria">cartão abaixo</a>, prompts 19 e 20.</p>
+      <p><b>Vire uma habilidade (skill)</b>: o método de hoje (Brainstorm → Mockup → Spec → Revisão) vira a sua receita pro próximo sistema.</p>
+      <div class="cx" data-p="s30" data-n="18" data-l="Vire uma habilidade (skill)"></div>
+    </div>
+  </article>
+  <article class="card" id="vistoria">
+    <div class="card-h"><h2>A vistoria do seu sistema</h2><span class="s">bônus · revisão e segurança</span></div>
+    <div class="card-b">
+      <p>Confiança no número e segurança pra quando você subir pro GitHub e pro Supabase. Sessão nova pra cada um.</p>
+      <div class="cx" data-p="s28" data-n="19" data-l="Vistoria · o número bate"></div>
+      <div class="cx" data-p="s29" data-n="20" data-l="Vistoria · nenhuma chave"></div>
+    </div>
+  </article>
+  <div class="bloco">Fechamento</div>
+  <article class="card" id="oportunidade">
+    <div class="card-h"><h2>O que você não está vendo</h2><span class="s">última pergunta do dia</span></div>
+    <div class="card-b">
+      <div class="cx" data-p="s31" data-n="21" data-l="O que você não está vendo"></div>
+    </div>
+  </article>
+
+  <article class="card" id="depois-imersao">
+    <div class="card-h"><h2>Depois da imersão</h2><span class="s">continue na sua casa</span></div>
+    <div class="card-b">
+      <p><b>Continue na sua casa:</b> abra o terminal todo dia (dez minutos). Um tijolo por dia: v1, depois v2, depois v3. Travou? Print, cola e pede a prova.</p>
+      <ul>
+        <li><b>Projetos do Claude Code</b> (em teste, por lista de espera): <a href="https://claude.com/form/projects" target="_blank" rel="noopener">claude.com/form/projects</a></li>
+        <li><b>A cota acabou?</b> Espere a janela de 5 horas, ligue o uso extra ou suba pro Max. Usou de verdade, o Pro fica pequeno rápido.</li>
+        <li><b>Planos e preços:</b> <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> (assine pelo site, não pela App Store).</li>
+        <li><b>Memória de outra IA:</b> <a href="https://claude.com/import-memory" target="_blank" rel="noopener">claude.com/import-memory</a></li>
+      </ul>
+      <p><b>Trilha grátis da Anthropic</b> (com certificado, em inglês) · <a href="https://anthropic.skilljar.com" target="_blank" rel="noopener">anthropic.skilljar.com</a></p>
+      <ol class="passos"><li><b>Claude Code 101</b> · revisa o sábado inteiro.</li><li><b>Introduction to Agent Skills</b> · a habilidade (skill) da sexta, a fundo.</li><li><b>Introduction to Subagents</b> · vários Claudes dentro de uma conversa só.</li></ol>
+      <p><b>Pra conhecer depois</b></p>
+      <ul>
+        <li><b>Codex, o revisor da OpenAI.</b> Instale depois, no seu tempo. Precisa da conta do ChatGPT (a grátis serve) e do Node.js (versão LTS, em <a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a>). Depois, dentro do Claude Code, rode os três comandos abaixo, um de cada vez.</li>
+      </ul>
+      <div class="cx" data-p="codex" data-l="Instalar o Codex · no seu tempo" data-t="Comando"></div>
+      <ul>
+        <li><b>Mod</b> · muda a cara do Claude Code (um painel, uma faixa com a sua tarefa). Só instale de quem você confia: roda com o seu acesso.</li>
+        <li><b>Subagentes</b> · o Claude chama ajudantes que trabalham em separado e devolvem só o resultado. Economiza contexto e cota.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="card" id="github-casa">
+    <div class="card-h"><h2>Lição de casa · Crie a sua conta no GitHub</h2><span class="s">10 minutos</span></div>
+    <div class="card-b">
+      <p>Hoje a obra fica na pasta Meu Claude, no Drive. O GitHub é o próximo andar: guarda cada versão e deixa você trabalhar de qualquer computador.</p>
+      <ol class="passos">
+        <li>Entre em <b>github.com</b> › <b>Sign up</b>. Use o mesmo e-mail do Claude.</li>
+        <li>Escolha um nome de usuário simples (ele aparece nos seus links).</li>
+        <li>Confirme o e-mail. Pronto: só a conta, sem instalar nada.</li>
+      </ol>
+      <p class="nota">As três palavras de hoje: <b>branch</b> é o rascunho, <b>PR</b> é o pedido pra juntar e <b>merge</b> é quando juntou.</p>
+      <label class="ok"><input type="checkbox" data-k="g1"><span>Conta no GitHub criada</span></label>
+    </div>
+  </article>
+  <article class="card" id="depois-cola">
+    <div class="card-h"><h2>Existe. Fica pra depois.</h2><span class="s">cola</span></div>
+    <div class="card-b">
+      <p>Não precisa hoje. Quando precisar, está aqui.</p>
+      <ul>
+        <li><code>claude -c</code> volta na última conversa (fechou sem querer? é isso).</li>
+        <li><code>/</code> mostra todos os comandos.</li>
+        <li><code>Esc</code> para o que ele está fazendo.</li>
+        <li><code>@arquivo</code> aponta um arquivo da pasta na conversa.</li>
+        <li><code>Alt + V</code> cola um print (no Mac, <code>Ctrl + V</code>).</li>
+        <li><code>claude -p "pedido"</code> faz um pedido rápido e sai.</li>
+        <li><code>/btw</code> pergunta de lado, sem atrapalhar a tarefa.</li>
+        <li><code>/insights</code> mostra como você usa o Claude Code: onde trava, o que repete. Rode na sexta que vem.</li>
+      </ul>
+    </div>
+  </article>
 </section>
 
 <!-- =================== SLIDES =================== -->
@@ -631,14 +886,54 @@ pre code{background:none;padding:0}
     <div class="card-h"><h2>Slides</h2></div>
     <div class="card-b">
       <p>Os slides da imersão, pra rever quando quiser. Abre numa aba nova: passe com as setas ou deslizando.</p>
-      <p class="slides-botoes"><a class="sl-b sl-grande" href="https://michelchung-stack.github.io/imersao/slides/sexta/" target="_blank" rel="noopener">&#9654; Sexta</a> <span class="sl-b sl-grande sl-off" aria-disabled="true">&#128274; Sábado · libera depois</span></p>
+      <p class="slides-botoes"><a class="sl-b sl-grande" href="https://michelchung-stack.github.io/imersao/slides/sexta/" target="_blank" rel="noopener">&#9654; Sexta</a> <a class="sl-b sl-grande" href="https://michelchung-stack.github.io/imersao/slides/sabado/" target="_blank" rel="noopener">&#9654; Sábado</a></p>
     </div>
   </article>
 </section>
 
 <!-- =================== DEPOIS =================== -->
 <section id="depois" role="tabpanel" aria-labelledby="t-depois" hidden>
-  <article class="card trava"><div class="card-h"><h2>&#128274; Libera no fim do sábado</h2></div><div class="card-b"><p>O seu plano pra depois da imersão aparece aqui quando a gente liberar, no fim do sábado.</p></div></article>
+  <div class="sai"><b>A imersão acabou. O Claude continua.</b> Dez minutos por dia, na mesma pasta.</div>
+
+  <article class="card" id="semana">
+    <div class="card-h"><h2>A sua primeira semana</h2></div>
+    <div class="card-b">
+      <ul class="feito">
+        <li><label><input type="checkbox" data-k="d1"><span><b>Segunda:</b> aba Code, pasta Meu Claude, e peça "Lê a memória e me diz o passo de hoje".</span></label></li>
+        <li><label><input type="checkbox" data-k="d2"><span><b>Todo dia:</b> uma tarefa, uma sessão. Antes de fechar: "Salva o que importa na memória." Na sessão nova: "Lê a memória e me diz onde paramos." Toda sessão fica na lista da aba Code e dá pra voltar nela.</span></label></li>
+        <li><label><input type="checkbox" data-k="d3"><span><b>Use a habilidade de sexta</b> de verdade, com o dado da semana.</span></label></li>
+        <li><label><input type="checkbox" data-k="d4"><span><b>Sexta que vem:</b> meça a sua dor de novo e compare com o número que você anotou na sexta.</span></label></li>
+        <li><label><input type="checkbox" data-k="d5"><span><b>Próxima dor:</b> a segunda da sua lista, com o mesmo caminho.</span></label></li>
+      </ul>
+      <div class="cx" data-p="dep1" data-l="Pra colar toda segunda"></div>
+    </div>
+  </article>
+
+  <article class="card" id="longe">
+    <div class="card-h"><h2>Pra ir mais longe</h2></div>
+    <div class="card-b">
+      <ul>
+        <li><b>Trilha grátis da Anthropic</b> (com certificado, em inglês): <a href="https://anthropic.skilljar.com" target="_blank" rel="noopener">anthropic.skilljar.com</a>. Comece pelo Claude Code 101.</li>
+        <li><b>Planos:</b> <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>. Assine pelo site, não pela App Store.</li>
+        <li><b>Não sabe fazer algo?</b> Pergunte pra ele primeiro: "como eu faço isso?". Ele ensina, e depois faz.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="card" id="r2">
+    <div class="card-h"><h2>Continue com a R2</h2></div>
+    <div class="card-b">
+      <ul>
+        <li><b>Comunidade da turma:</b> acompanhamento dos trabalhos, correção do que você fizer e lives quinzenais.</li>
+        <li><b>Slides:</b> na aba Slides deste manual. <b>Certificado:</b> chega pelo grupo.</li>
+        <li><b>A sua segunda dor, a gente faz junto:</b> consultoria e implementação de IA na sua empresa.</li>
+      </ul>
+      <div class="ficha">
+        <div><b>WhatsApp</b><span>+55 11 92141-0366</span></div>
+        <div><b>Site</b><span><a href="https://www.r2growthconsultoria.com.br" target="_blank" rel="noopener">r2growthconsultoria.com.br</a></span></div>
+      </div>
+    </div>
+  </article>
 </section>
 
 </div></main>
@@ -647,15 +942,15 @@ pre code{background:none;padding:0}
 <script>
 {
 const P={
-s17:"Crie o meu CLAUDE.md global (~/.claude/CLAUDE.md). Antes de escrever, me faça 2 perguntas, uma por vez: (1) meu nome e cargo; (2) o que a minha empresa vende e pra quem. Com as respostas, preencha o bloco \"Quem eu sou\" e copie o resto como está. Curto: tem que caber numa tela. No fim, me mostre o arquivo e explique em 3 linhas pra que ele serve.\n\n# Quem eu sou\n- (nome, cargo, empresa, o que vende e pra quem: preencha com as minhas respostas). Não sou programador.\n- Fale em português do Brasil, direto, sem jargão. Termo técnico? Explica entre parênteses.\n\n# Como eu quero que você trabalhe\n- Plano antes de executar. Uma etapa por vez. Me pergunte se faltar informação.\n- Proposta, plano ou comparação: além do texto, me mostre numa página HTML simples (sem instalar nada) e me diga como abrir no navegador. Eu decido olhando.\n- Terminou? Me mostra a prova: o número conferido ou o print.\n- Tudo que você entregar (página, código, arquivo): me explique em até 3 linhas o que faz e por quê, como se eu tivesse 10 anos.\n- Quando eu disser \"salva o contexto\": atualize o CONTEXTO.md da pasta (o que é, onde parou, próximo passo). Faça isso também ao fim de cada etapa ou quando o contexto passar de 45%.\n- Salve uma versão (commit) ao fim de cada etapa. Nunca apague arquivo sem me perguntar.\n\n# Onde cada coisa mora\n- Código e sistema: numa pasta local em Documentos, que é um clone de um repositório no GitHub. Nunca dentro do Google Drive (a sincronização estraga o Git).\n- Textos .md (planta, contexto, memória): podem ficar no Google Drive, na pasta \"Meu Claude\".\n- Chaves e senhas: só no arquivo .env, que nunca sobe pro GitHub.\n\n# O que não fazer\n- Não instale nada sem me avisar o que é e pra quê.\n- Não construa o que eu não pedi. Pronto = versão 1. Melhorar vem depois.",
-s18:"Crie o CLAUDE.md desta pasta. Antes, me faça 3 perguntas, uma por vez: (1) que pergunta este sistema tem que responder (a dor que me trouxe aqui); (2) quem vai usar; (3) que planilha eu tenho com esses dados e de onde ela sai. Com as respostas, preencha o modelo abaixo. Crie a pasta dados/ e me diga onde colocar a planilha. Depois crie o CONTEXTO.md (o que é esta obra, onde parou, próximo passo) e marque \"versão 1\". Curto: cada arquivo cabe numa tela. No fim, me mostre os dois arquivos e explique em 3 linhas.\n\n# Esta obra\n- Sistema e a pergunta que ele responde: (preencha com a minha resposta).\n- Dono: eu. Quem usa: (preencha com a minha resposta).\n- As regras do meu CLAUDE.md global valem aqui.\n\n# Os dados\n- Fonte: a planilha em dados/ (nome, de onde sai, aba e colunas que importam: preencha com a minha resposta; confira quando ela estiver na pasta).\n- Número de verdade = o da planilha. Toda tela tem que bater com ela.\n\n# Como construir aqui\n- Versão 1: uma página HTML só, lendo a planilha da pasta dados. Sem instalar nada.\n- Antes de cada etapa: plano. Depois: prova (número ou print) e \"salva o contexto\".\n- Chave de serviço (quando tiver): só no .env.\n\n# Onde parou\n- Ver CONTEXTO.md.",
-s19:"/statusline mostre o modelo, quanto do contexto já encheu (com uma barrinha) e quanto da cota de 5 horas eu já usei; fique amarelo acima de 45%",
+s17:"Crie o meu CLAUDE.md global (~/.claude/CLAUDE.md). Se existir PERFIL.md nesta pasta, use ele pra preencher o bloco \"Quem eu sou\" e só me pergunte o que faltar, uma pergunta por vez: (1) meu nome e cargo; (2) o que a minha empresa vende e pra quem. Preencha o bloco \"Quem eu sou\" e copie o resto como está. Curto: tem que caber numa tela. No fim, me mostre o arquivo e explique em 3 linhas pra que ele serve.\n\n# Quem eu sou\n- (nome, cargo, empresa, o que vende e pra quem: preencha com as minhas respostas). Não sou programador.\n- Fale em português do Brasil, direto, sem jargão. Termo técnico? Explica entre parênteses.\n\n# Como eu quero que você trabalhe\n- Plano antes de executar. Uma etapa por vez. Me pergunte se faltar informação.\n- Proposta, plano ou comparação: além do texto, me mostre numa página HTML simples (sem instalar nada) e me diga como abrir no navegador. Eu decido olhando.\n- Terminou? Me mostra a prova: o número conferido ou o print.\n- Tudo que você entregar (página, código, arquivo): me explique em até 3 linhas o que faz e por quê, como se eu tivesse 10 anos.\n- Quando eu disser \"Salva o que importa na memória\": atualize o CONTEXTO.md (o que é, onde parou, próximo passo) e registre no MEMORIA.md o que decidimos. Faça isso também ao fim de cada etapa ou quando o contexto passar de 45%.\n- Nunca apague arquivo sem me perguntar.\n\n# Onde cada coisa mora\n- Tudo na pasta \"Meu Claude\", no Google Drive: as regras, a memória e o que a gente construir.\n- Chaves e senhas: só no arquivo .env. Nunca num .md nem na conversa.\n\n# O que não fazer\n- Não instale nada sem me avisar o que é e pra quê.\n- Não construa o que eu não pedi. Pronto = versão 1. Melhorar vem depois.",
+s18:"Atualize o CLAUDE.md desta pasta: ele já existe, de ontem. Não apague nada, só acrescente as seções do modelo abaixo. Antes, me faça 3 perguntas, uma por vez: (1) que pergunta este sistema tem que responder (a dor que me trouxe aqui); (2) quem vai usar; (3) que planilha eu tenho com esses dados e de onde ela sai. Com as respostas, preencha o modelo abaixo. Crie a pasta dados/ e me diga onde colocar a planilha. Depois atualize o CONTEXTO.md (o que é esta obra, onde parou, próximo passo) e marque \"versão 1\". Curto: cada arquivo cabe numa tela. No fim, me mostre os dois arquivos e explique em 3 linhas.\n\n# Esta obra\n- Sistema e a pergunta que ele responde: (preencha com a minha resposta).\n- Dono: eu. Quem usa: (preencha com a minha resposta).\n- As regras do meu CLAUDE.md global valem aqui.\n\n# Os dados\n- Fonte: a planilha em dados/ (nome, de onde sai, aba e colunas que importam: preencha com a minha resposta; confira quando ela estiver na pasta).\n- Número de verdade = o da planilha. Toda tela tem que bater com ela.\n\n# Como construir aqui\n- Versão 1: uma página HTML só, lendo a planilha da pasta dados. Sem instalar nada.\n- Antes de cada etapa: plano. Depois: prova (número ou print) e \"Salva o que importa na memória\".\n- Chave de serviço (quando tiver): só no .env.\n\n# Onde parou\n- Ver CONTEXTO.md.",
+s19:"/statusline mostre o modelo, quanto do contexto já encheu (com uma barrinha) e quanto da cota de 5 horas eu já usei; fique vermelho acima de 45%",
 plugin:"Instale o plugin superpowers da loja oficial da Anthropic (claude-plugins-official) usando o comando `claude plugin install` no terminal. Se a loja não estiver cadastrada, cadastre primeiro. Quando terminar, me avise e me lembre do que eu preciso fazer pra ativar.",
 reload:"/reload-plugins",
 btw:"/btw [a sua pergunta de lado]",
 aviso:"Crie no meu ~/.claude/settings.json um hook Notification que me avise quando você precisar de mim. No Mac: toque /System/Library/Sounds/Glass.aiff e diga “preciso de você” com o comando say. No Windows: mostre um aviso na tela com PowerShell. Me mostre o arquivo antes de salvar e me diga como testar.",
 insights:"/insights",
-s20:"Leia o CONTEXTO.md e a planilha da pasta dados. Me entreviste, uma pergunta de cada vez, até a gente achar as 3 perguntas sobre a minha empresa que eu quero ver respondidas toda semana. Pra cada uma, anote que número responde, quem olha e de quanto em quanto tempo. No fim, grave as 3 perguntas no CONTEXTO.md e me mostre.",
+s20:"Leia o CONTEXTO.md e o SISTEMAS.md. Se ainda não existir a pasta dados, crie e me diga onde pôr a planilha; depois leia a planilha. Me entreviste, uma pergunta de cada vez, até a gente achar as 3 perguntas sobre a minha empresa que eu quero ver respondidas toda semana. Pra cada uma, anote que número responde, quem olha e de quanto em quanto tempo. No fim, grave as 3 perguntas no CONTEXTO.md e me mostre.",
 s21:"Pra cada uma das 3 perguntas do CONTEXTO.md, me diga que dado eu preciso, de onde ele vem (planilha, sistema, marketplace, banco) e de quanto em quanto tempo ele muda. Olhe a planilha da pasta dados e separe o que eu já tenho do que falta. Desenhe as tabelas e como elas se ligam, como uma figura numa página. Grave o mapa no CONTEXTO.md.",
 s22:"Leia o CONTEXTO.md. Antes da spec, faça um mockup: uma página HTML só pra eu ver como seria a tela do meu sistema, com dados de exemplo, sem instalar nada. Me diga como abrir no navegador. Eu vou dizer o que entra e o que sai; ajuste até eu aprovar. Ainda não construa nada de verdade.",
 s23:"Mockup aprovado. Agora escreva a spec.html: cada tela e que pergunta ela responde, de onde vem cada dado (planilha, sistema, marketplace), as tabelas e colunas, a regra de cálculo de cada número e como eu confiro que está certo. Me faça as perguntas que faltarem, uma de cada vez. No fim, me explique o sistema como pra uma criança de 10 anos e grave no LEIAME.md. Ainda não construa nada.",
@@ -693,7 +988,7 @@ EXEMPLO: [um modelo de referência]
 RESTRIÇÕES: [o que não fazer, e o motivo]
 ANTES: Me faça perguntas se faltar algo e mostre o plano. Só depois, executa.`,
 perfil:`CONTEXTO: Acabei de te contar, nesta sessão, quem eu sou, o meu negócio, os meus objetivos e a minha dor.
-OBJETIVO: Transformar isso no meu perfil, que eu vou colar em Configurações › Seu Claude. Por quê: assim, em toda conversa e sessão nova, você já começa sabendo quem eu sou, sem eu precisar repetir. Depois disso, a gente dá uma memória pra você na pasta Meu Claude.
+OBJETIVO: Transformar isso no meu perfil, que eu vou colar em Configurações › Seu Claude. Por quê: assim, nos chats, você já começa sabendo quem eu sou, sem eu precisar repetir. Aqui no Code, quem faz isso é o PERFIL.md da pasta. Depois disso, a gente dá uma memória pra você na pasta Meu Claude.
 SUCESSO: Eu leio o perfil e penso "sou eu".
 TAREFA: Escreve o meu perfil usando só o que eu respondi.
 FORMATO: Regras curtas, em tópicos, nos mesmos blocos da ficha. Os meus objetivos e desejos ficam; a minha dor vai num bloco curto "Meu foco agora". No fim, estas regras:
@@ -777,7 +1072,7 @@ d3:`Com o que você sabe, faz a primeira versão do que ataca a dor do DOR.md: p
 d4:`Transforma o que a gente fez numa habilidade (skill). Depois testa com este outro arquivo: [nome do arquivo].`,
 d5:`Transforma esse resultado numa página que eu abro no navegador e entendo em 10 segundos (artefato). Me mostra como vai ficar antes de fazer.`,
 d6:`Compara o antes e o depois do DOR.md. Depois monta o meu plano dos próximos 7 dias e as próximas 3 dores pra atacar. Salva em PLANO.md.`,
-dep1:`Lê o PLANO.md e o CONTEXTO.md e me diz o passo de hoje. Uma tarefa só, que caiba em 30 minutos.`
+dep1:`Lê a memória (CONTEXTO.md e MEMORIA.md) e me diz o passo de hoje. Uma tarefa só, que caiba em 30 minutos.`
 });
 for(const k in P26)P26[k]=P26[k].replace(/a ficha de um funcionário novo/g,"a ficha de alguém novo na equipe").replace(/a página de boas-vindas de um funcionário novo na empresa/g,"a página de boas-vindas de quem acabou de entrar na empresa");
 P.p26=P26.SOZINHO;
@@ -853,6 +1148,8 @@ document.querySelectorAll("a.vai").forEach(a=>a.addEventListener("click",e=>{
   if(c&&c.closest("section[role=tabpanel]")){if(DIAS.includes(h))abre(h);else vai(c,c.classList.contains("cx")?"center":"start");return}
   const t=Date.now();let dia="sexta";
   if(t>=Date.parse("2026-12-04T21:00:00Z"))dia="instalar"; // sexta 4/12, 18h em SP
+  if(t>=Date.parse("2026-12-05T09:00:00Z"))dia="sabado";  // sábado 5/12, 6h em SP
+  if(t>=Date.parse("2026-12-06T09:00:00Z"))dia="depois";
   abre(dia);
 })();
 
