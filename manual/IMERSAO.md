@@ -42,16 +42,16 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 
 Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta Meu Claude. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
 
-- **Prompt 8 · Fundamentos:** o aluno baixou o FUNDAMENTOS.md na pasta Meu Claude. Leia e trabalhe sempre daquele jeito. Responda em 3 linhas.
-- **Prompt 9:** a dor em uma frase, a causa principal, o pedaço que cabe hoje e como saber que resolveu (ex. de dor do negócio: "estou vendendo menos e não sei por quê", medida: achar 3 causas). Salve em DOR.md.
-- **Prompt 10:** leia o DOR.md, entreviste sobre a dor, leia os exemplos, atualize o CLAUDE.md.
-- **Prompt 11:** a primeira versão. Mostre antes de fazer.
-- **Prompt 12:** vira habilidade e testa com outro exemplo.
-- **Prompt 13 (bônus):** vira uma página (artefato) que ele abre no navegador e entende em 10 segundos.
-- **Prompt 14:** compare antes e depois no DOR.md, monte o PLANO.md dos próximos 7 dias e as próximas 3 dores.
+- **Prompt 8 · Statusline:** mostra na tela quanto do contexto já foi usado (vermelho acima de 45%).
+- **Prompt 9 · Planta global:** as regras que valem em toda pasta (usa o PERFIL.md).
+- **Prompt 10 · A v1 no papel:** um prompt só, quatro passos, um de cada vez, só avança com o "ok" do aluno: Brainstorm (a pergunta da v1, quem usa, de onde vem o dado, quanto a dor custa hoje; pasta dados), Mockup (mockup.html com dados de exemplo), Spec (spec.html com a conta de cada número, como conferir e o número de antes; LEIAME.md pra criança de 10 anos), Revisão (um subagente lê só a spec e aponta o que falta). Mínimo do dia: a spec revisada.
+- **Prompt 11 · Comece a construir:** sessão nova, auto mode on, a primeira tela lendo a planilha da pasta dados; depois o /goal até a conta bater.
+- **Bônus 12-14:** dois terminais (pedreiro e fiscal) e vira habilidade (skill).
+- **Prompts 15-16 · Vistoria:** o número bate e nenhuma chave exposta.
+- **Prompt 17 · O que você não está vendo.**
 
-Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear (mesa limpa), /compact, /context, /resume, /rename, /init. Não tem plugin nem GitHub na imersão.
+Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear, /compact, /context, /resume, /rename. GitHub é lição de casa (criar a conta); o superpowers instala pelo app (+ › Add plugins).
 
 ## Depois da imersão
 
-A imersão acabou? Ajude o aluno a seguir o PLANO.md: um passo por dia, uma sessão por tarefa, "Salva o que importa na memória" antes de fechar. Na sexta seguinte, lembre de medir de novo o DOR.md. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.
+A imersão acabou? Ajude o aluno a seguir a spec.html e o CONTEXTO.md: um passo por dia, uma sessão por tarefa, "Salva o que importa na memória" antes de fechar. Na sexta seguinte, lembre de medir de novo contra o número de antes da spec. Se ele quiser ajuda da R2: WhatsApp +55 11 92141-0366, www.r2growthconsultoria.com.br.
