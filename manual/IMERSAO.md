@@ -50,7 +50,7 @@ Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code 
 - **Prompts 15-16 · Vistoria:** o número bate e nenhuma chave exposta.
 - **Prompt 17 · O que você não está vendo.**
 
-Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear, /compact, /context, /resume, /rename. GitHub é lição de casa (criar a conta); o superpowers instala pelo app (+ › Add plugins).
+Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear, /compact, /context, /resume, /rename. GitHub é tarefa da semana (criar a conta); o superpowers instala pelo app (+ › Add plugins).
 
 ## Depois da imersão
 
