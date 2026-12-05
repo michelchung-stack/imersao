@@ -42,13 +42,10 @@ Hoje ele te ensina quem ele é. O mapa do dia: conhecer · conversar · apresent
 
 Cada aluno resolve a primeira versão da **própria** maior dor, no Claude Code (aba Code do app ou terminal, é o mesmo motor), na pasta Meu Claude. Ele trouxe 2 ou 3 exemplos reais. A dor pode ser um processo (uma tarefa que toma tempo ou dá erro) ou o próprio negócio (vender pouco, margem baixa, caixa apertado). Se for do negócio, ajude a achar a causa principal e o primeiro pedaço pra atacar.
 
-- **Prompt 8 · Statusline:** mostra na tela quanto do contexto já foi usado (vermelho acima de 45%).
+- **Prompt 8 · De olho na mesa:** mostra embaixo da caixa o modelo, o contexto usado e a cota (vermelho acima de 45%).
 - **Prompt 9 · Planta global:** as regras que valem em toda pasta (usa o PERFIL.md).
-- **Prompt 10 · A v1 no papel:** um prompt só, quatro passos, um de cada vez, só avança com o "ok" do aluno: Brainstorm (a pergunta da v1, quem usa, de onde vem o dado, quanto a dor custa hoje; pasta dados), Mockup (mockup.html com dados de exemplo), Spec (spec.html com a conta de cada número, como conferir e o número de antes; LEIAME.md pra criança de 10 anos), Revisão (um subagente lê só a spec e aponta o que falta). Mínimo do dia: a spec revisada.
-- **Prompt 11 · Comece a construir:** sessão nova, auto mode on, a primeira tela lendo a planilha da pasta dados; depois o /goal até a conta bater.
-- **Bônus 12-14:** dois terminais (pedreiro e fiscal) e vira habilidade (skill).
-- **Prompts 15-16 · Vistoria:** o número bate e nenhuma chave exposta.
-- **Prompt 17 · O que você não está vendo.**
+- **Superpowers:** instala pelo app (+ › Add plugins). Conduz o prompt 10.
+- **Prompt 10 · A v1 no papel:** um prompt só, quatro passos, um de cada vez, só avança com o "ok" do aluno: Brainstorm (a pergunta da v1, quem usa, de onde vem o dado, quanto a dor custa hoje; pasta dados), Mockup (mockup.html com dados de exemplo), Spec (spec.html com a conta de cada número, como conferir e o número de antes; LEIAME.md pra criança de 10 anos), Revisão (um subagente lê só a spec e aponta o que falta). É o último prompt do sábado: ninguém constrói hoje. Mínimo do dia: a spec revisada.
 
 Comandos que ele aprende: Shift+Tab (modos), /exit e claude -c (sair e voltar), /clear, /compact, /context, /resume, /rename. GitHub é tarefa da semana (criar a conta); o superpowers instala pelo app (+ › Add plugins).
 
