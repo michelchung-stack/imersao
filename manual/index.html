@@ -165,6 +165,27 @@ details.mais[open]{display:flex;flex-direction:column;gap:10px}
 .sl-off{background:transparent;color:inherit;border:1.5px dashed currentColor;opacity:.6;cursor:not-allowed}
 .sl-grande{font-size:1.05rem;padding:12px 18px}
 
+/* Aba Instalação do terminal (11/12/2026) */
+.it-big{font-size:1.15rem}
+.it-dest{border:2px solid var(--accent)!important}
+.it-term{background:#0c0c0c;border-radius:10px;overflow:hidden;margin:8px 0;max-width:560px}
+.it-tb{background:#2b2b2b;padding:6px 10px;display:flex;gap:6px;align-items:center}
+.it-tb i{width:10px;height:10px;border-radius:50%;background:#666}
+.it-tb span{color:#bbb;font-size:12px;margin-left:8px}
+.it-term pre{margin:0;padding:12px 14px;color:#e6e6e6;font:13px/1.45 var(--mono);white-space:pre-wrap;background:transparent;border:0}
+.it-hl{background:#c9603a;color:#fff;border-radius:3px;padding:0 3px}
+.it-sel{color:#e48a66}
+.it-ok{display:block;margin-top:4px}
+.it-telas{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:8px 0}
+.it-tela{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.it-tela .it-term{margin:0 0 6px}
+.it-tela.it-warn{border:2px solid #c0392b}
+.it-n{position:absolute;top:-11px;left:-9px;background:var(--ink);color:var(--bg);border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.it-pt{color:var(--muted);font-style:italic}
+.it-rep{border:1.5px dashed var(--accent);border-radius:8px;padding:6px 10px;margin-top:4px}
+.it-erros{margin:0}.it-erros dt{font-weight:700;margin-top:10px}.it-erros dd{margin:2px 0 6px}
+#instalar kbd{font-family:var(--mono);font-size:.85em;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;background:var(--surface)}
+
 /* ===== skin.css · visual R2 do manual T5 (carregar DEPOIS de estilo-t3.css e extra.css) =====
    Só visual. Não depende do número dos prompts nem do texto.
    Ideia: app de celular. Topo escuro com o mascote, trilha de passos que fica verde,
@@ -549,73 +570,145 @@ pre code{background:none;padding:0}
 <section id="instalar" role="tabpanel" aria-labelledby="t-instalar" hidden>
 
   <article class="card" id="terminal">
-    <div class="card-h"><h2>Instale o terminal</h2><span class="s">10 minutos</span></div>
+    <div class="card-h"><h2>Instale o terminal</h2><span class="s">15 minutos</span></div>
     <div class="card-b">
-      <p>A aba Code já é o Claude Code. O terminal é o mesmo Claude, numa janela própria, e a gente usa no sábado. Instale na sexta à noite, se der. Não deu? Sábado às 8h30 a gente instala junto.</p>
+      <p class="it-big">Você vai sair daqui <b>conversando com o Claude no terminal</b>.</p>
+      <p>Instale na sexta à noite, se der. Não deu? Sábado às 8h30 a gente instala junto.</p>
+    </div>
+  </article>
+
+  <article class="card it-dest">
+    <div class="card-h"><h2>1 · O Claude te guia</h2></div>
+    <div class="card-b">
+      <p>Abra o <b>app do Claude</b> › conversa nova › cole o prompt. Ele vai um passo por vez. Travou? Mande um print pra ele.</p>
+      <div class="cx" data-p="inst" data-l="Prompt · Instalar o terminal" data-t="Comando"></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><h2>2 · O caminho, em 5 passos</h2></div>
+    <div class="card-b">
       <div class="os" role="tablist" aria-label="Seu computador">
         <button class="q" type="button" role="tab" data-os="mac" aria-selected="true">Mac</button>
         <button class="q" type="button" role="tab" data-os="win" aria-selected="false">Windows</button>
       </div>
-      <div class="os-p" data-os="mac">
-        <ol class="passos">
-          <li>Abra o Terminal: <code>Cmd + Espaço</code>, digite <code>Terminal</code> e Enter. Digite <code>cd</code> e um espaço, arraste a pasta <b>Meu Claude</b> pra janela e dê Enter.</li>
-          <li><b>Copie o comando</b>, cole (<code>Cmd + V</code>) e Enter. Parece parado, mas está baixando. Espere aparecer <code>successfully installed</code>.</li>
-        </ol>
-        <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div>
-        <ol class="passos" start="3">
-          <li>Feche o Terminal inteiro (<code>Cmd + Q</code>), abra de novo, entre na pasta do mesmo jeito (<code>cd</code> + arrastar) e digite <code>claude</code>.</li>
-        </ol>
-        <p class="nota">Atalho opcional: ligue em Ajustes do Sistema › Teclado › Atalhos de Teclado › Serviços › Arquivos e Pastas › <b>Novo Terminal na Pasta</b>. Depois é só botão direito na pasta › Serviços › Novo Terminal na Pasta.</p>
-      </div>
       <div class="os-p" data-os="win" hidden>
         <ol class="passos">
-          <li>Microsoft Store › busque <b>Windows Terminal</b> › Obter. No Windows 11 ele já vem: pule.</li>
-          <li>Explorador de Arquivos › botão direito na pasta <b>Meu Claude</b> › <b>Abrir no Terminal</b>.</li>
-          <li><b>Copie o comando</b>, cole (<code>Ctrl + V</code>) e Enter. Parece parado, mas está baixando. Espere aparecer <code>successfully installed</code>.</li>
-        </ol>
-        <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div>
-        <ol class="passos" start="4">
-          <li>Feche <b>todas</b> as janelas do terminal, abra de novo pela pasta e digite <code>claude</code>.</li>
+          <li><b>Abra o terminal dentro da pasta Meu Claude.</b> Botão direito na pasta › <b>Abrir no Terminal</b> (ou Open in Terminal).<br><span class="nota">Windows 10: segure Shift + botão direito › Abrir janela do PowerShell aqui.</span></li>
+          <li><b>Confira se está no lugar certo.</b>
+            <div class="it-term"><div class="it-tb"><i></i><i></i><i></i><span>Windows PowerShell</span></div><pre><span class="it-hl">PS</span> C:\Users\voce\<span class="it-hl">Meu Claude</span>&gt; </pre></div>
+            <span class="it-ok">✅ Começa com <b>PS</b> e termina em <b>Meu Claude</b>.</span>
+            <span class="it-ok">❌ Sem o PS? É o Prompt de Comando. Digite <code>powershell</code> e Enter.</span>
+            <span class="it-ok">❌ Outra pasta? Feche e volte ao passo 1.</span>
+            <span class="nota">Por que a pasta? O Claude trabalha onde o terminal abriu. Pasta errada, ele não vê seus arquivos.</span></li>
+          <li><b>Cole o comando e Enter.</b> Parece parado: está baixando. Espere <b>Claude Code successfully installed!</b>
+            <div class="cx" data-p="win" data-l="Instalar no Windows" data-t="Comando"></div></li>
+          <li><b>Feche TODAS as janelas do terminal.</b> Abra de novo na pasta, igual ao passo 1.<br><span class="nota">Sem isso o computador ainda não acha o claude.</span></li>
+          <li><b>Digite <code>claude</code> e Enter.</b> Agora vêm as telas em inglês, no cartão 3.</li>
         </ol>
       </div>
-      <p>Escolha o tema (Enter). No login, escolha a <b>1ª opção</b> (conta Claude com assinatura). Ele abre o navegador: entre com a mesma conta do app. Perguntou se confia na pasta? <b>Sim.</b> Apareceu a tela de boas-vindas? Pronto. Pra sair, <code>/exit</code>.</p>
-      <details class="erros">
-        <summary>Deu erro?</summary>
-        <div class="os-p" data-os="mac">
-          <dl>
-            <dt><code>command not found: claude</code></dt>
-            <dd>Feche o Terminal inteiro (<code>Cmd + Q</code>) e abra de novo. Continuou? Cole o comando abaixo e abra de novo.</dd>
-          </dl>
-          <div class="cx" data-p="pathmac" data-l="Se precisar · Mac" data-t="Comando"></div>
-          <dl>
-            <dt><code>dyld</code> ou <code>built for Mac OS X 13.0</code></dt>
-            <dd>macOS antigo. Na sala a gente resolve.</dd>
-          </dl>
-        </div>
-        <div class="os-p" data-os="win" hidden>
-          <dl>
-            <dt><code>O termo 'claude' não é reconhecido</code></dt>
-            <dd>Feche <b>todas</b> as janelas do terminal e abra de novo pela pasta. Continuou? Cole o comando abaixo, no mesmo terminal.</dd>
-          </dl>
-          <div class="cx" data-p="pathwin" data-l="Avisar o Windows onde o claude está" data-t="Comando"></div>
-          <dl>
-            <dt><code>'irm' não é reconhecido</code></dt>
-            <dd>O terminal abriu no Prompt de Comando (CMD). Cole este:</dd>
-          </dl>
-          <div class="cx" data-p="wincmd" data-l="Instalar pelo CMD" data-t="Comando"></div>
-          <dl>
-            <dt><code>Could not create SSL/TLS secure channel</code></dt>
-            <dd>Windows 10 antigo. Cole este:</dd>
-          </dl>
-          <div class="cx" data-p="tlswin" data-l="Windows 10 antigo" data-t="Comando"></div>
-          <dl>
-            <dt>Qualquer outro erro</dt>
-            <dd>Na sala a gente resolve.</dd>
-          </dl>
-        </div>
-        <p class="nota">Pediu pra assinar plano? O Claude Code só roda no Pro ou no Max.</p>
-      </details>
-      <label class="ok"><input type="checkbox" data-k="s9"><span>Digitei claude e ele abriu</span></label>
+      <div class="os-p" data-os="mac">
+        <ol class="passos">
+          <li><b>Abra o terminal dentro da pasta Meu Claude.</b> <code>Cmd + Espaço</code>, digite <code>Terminal</code> e Enter. Digite <code>cd</code> e um espaço, arraste a pasta <b>Meu Claude</b> pra janela e dê Enter.<br><span class="nota">Atalho opcional: Ajustes do Sistema › Teclado › Atalhos de Teclado › Serviços › Arquivos e Pastas › Novo Terminal na Pasta. Depois é botão direito na pasta › Serviços › Novo Terminal na Pasta.</span></li>
+          <li><b>Confira se está no lugar certo.</b>
+            <div class="it-term"><div class="it-tb"><i></i><i></i><i></i><span>Terminal</span></div><pre>voce@Mac <span class="it-hl">Meu Claude</span> % </pre></div>
+            <span class="it-ok">✅ Aparece <b>Meu Claude</b> antes do %.</span>
+            <span class="it-ok">❌ Outra pasta? Digite <code>cd</code>, um espaço, arraste a pasta de novo e Enter.</span>
+            <span class="nota">Por que a pasta? O Claude trabalha onde o terminal abriu. Pasta errada, ele não vê seus arquivos.</span></li>
+          <li><b>Cole o comando (<code>Cmd + V</code>) e Enter.</b> Parece parado: está baixando. Espere <b>Claude Code successfully installed!</b>
+            <div class="cx" data-p="mac" data-l="Instalar no Mac" data-t="Comando"></div></li>
+          <li><b>Feche o Terminal inteiro (<code>Cmd + Q</code>).</b> Abra de novo e entre na pasta, igual ao passo 1.<br><span class="nota">Sem isso o computador ainda não acha o claude.</span></li>
+          <li><b>Digite <code>claude</code> e Enter.</b> Agora vêm as telas em inglês, no cartão 3.</li>
+        </ol>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><h2>3 · As telas em inglês</h2></div>
+    <div class="card-b">
+      <p>Use as setas <kbd>↑</kbd> <kbd>↓</kbd> pra escolher e <kbd>Enter</kbd> pra confirmar. O mouse não funciona aqui.</p>
+      <div class="it-telas">
+        <div class="it-tela"><span class="it-n">1</span><div class="it-term"><pre>Choose the text style that looks
+best with your terminal
+
+ <span class="it-sel">❯</span> Auto (match terminal)
+   Dark mode
+   Light mode</pre></div><p class="it-pt">“Escolha as cores.”</p><p>Aperte <kbd>Enter</kbd>.</p></div>
+        <div class="it-tela"><span class="it-n">2</span><div class="it-term"><pre>Select login method:
+
+ <span class="it-sel">❯</span> 1. Claude account with subscription
+   2. Anthropic Console account
+   3. 3rd-party platform</pre></div><p class="it-pt">“Como você quer entrar?”</p><p>A 1ª já está marcada. <kbd>Enter</kbd>.</p></div>
+        <div class="it-tela"><span class="it-n">3</span><div class="it-term"><pre>Browser didn't open? Use the URL below
+to sign in (c to copy)
+
+Paste code here if prompted
+&gt; </pre></div><p class="it-pt">O navegador abre sozinho.</p><p>Entre com a <b>mesma conta do app</b> e clique em <b>Authorize</b>. Apareceu um código? Copie e cole aqui. Navegador não abriu? Aperte <kbd>c</kbd> e cole o link no navegador.</p></div>
+        <div class="it-tela"><span class="it-n">4</span><div class="it-term"><pre>Security notes:
+1. Claude can make mistakes.
+2. Due to prompt injection risks,
+   only use it with code you trust
+
+Press Enter to continue</pre></div><p class="it-pt">“Ele pode errar. Confira o que ele faz.”</p><p>Aperte <kbd>Enter</kbd>. <span class="nota">Apareceu “Login successful” antes? Também é <kbd>Enter</kbd>.</span></p></div>
+        <div class="it-tela it-warn"><span class="it-n">5</span><div class="it-term"><pre>Accessing workspace:
+…/Meu Claude
+
+Quick safety check: Is this a project
+you created or one you trust?
+
+ <span class="it-sel">❯</span> No, exit
+   Yes, I trust this folder</pre></div><p class="it-pt">“Você confia nesta pasta?”</p><p><b>Cuidado:</b> a marcada é <b>No, exit</b> (sair). Aperte <kbd>↓</kbd> até <b>Yes, I trust this folder</b> e depois <kbd>Enter</kbd>.</p><p class="it-rep">🔁 Ela volta <b>toda vez que você abrir o claude numa pasta nova</b>. A resposta é sempre a mesma: <kbd>↓</kbd> e <kbd>Enter</kbd>.</p></div>
+        <div class="it-tela"><span class="it-n">6</span><div class="it-term"><pre>✻ Claude Code
+  …/Meu Claude
+──────────────────────────────
+<span class="it-sel">❯</span> oi, me responda em português</pre></div><p class="it-pt">Deu certo. É aqui que você escreve.</p><p>Escreva <b>oi, me responda em português</b> e <kbd>Enter</kbd>. Ele respondeu? Pronto.</p></div>
+      </div>
+      <p class="nota">Pra sair: <code>/exit</code>. Pra voltar depois: abra o terminal na pasta Meu Claude e digite <code>claude</code>.</p>
+      <label class="ok"><input type="checkbox" data-k="s9"><span>Ele me respondeu em português no terminal</span></label>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><h2>4 · Deu erro?</h2></div>
+    <div class="card-b">
+      <div class="os-p" data-os="win" hidden>
+        <dl class="it-erros">
+          <dt><code>'irm' não é reconhecido</code></dt>
+          <dd>Você está no Prompt de Comando. Digite <code>powershell</code>, Enter, e cole o comando de novo.</dd>
+          <dt><code>O termo 'claude' não é reconhecido</code></dt>
+          <dd>Feche <b>todas</b> as janelas do terminal e abra de novo na pasta. Continuou? Cole este, no mesmo terminal:</dd>
+        </dl>
+        <div class="cx" data-p="pathwin" data-l="Avisar o Windows onde o claude está" data-t="Comando"></div>
+        <dl class="it-erros">
+          <dt><code>Could not create SSL/TLS secure channel</code></dt>
+          <dd>Windows 10 antigo. Cole este:</dd>
+        </dl>
+        <div class="cx" data-p="tlswin" data-l="Windows 10 antigo" data-t="Comando"></div>
+        <dl class="it-erros">
+          <dt>A pergunta da pasta aparece toda vez, até na mesma pasta</dt>
+          <dd>Você abriu na pasta do seu usuário (<code>C:\Users\seu-nome</code>), fora da Meu Claude. Volte ao passo 1.</dd>
+        </dl>
+      </div>
+      <div class="os-p" data-os="mac">
+        <dl class="it-erros">
+          <dt><code>command not found: claude</code></dt>
+          <dd>Feche o Terminal inteiro (<code>Cmd + Q</code>) e abra de novo. Continuou? Cole este e abra de novo:</dd>
+        </dl>
+        <div class="cx" data-p="pathmac" data-l="Se precisar · Mac" data-t="Comando"></div>
+        <dl class="it-erros">
+          <dt><code>dyld</code> ou <code>built for Mac OS X 13.0</code></dt>
+          <dd>macOS antigo. Na sala a gente resolve.</dd>
+          <dt>A pergunta da pasta aparece toda vez, até na mesma pasta</dt>
+          <dd>Você abriu fora da Meu Claude. Volte ao passo 1.</dd>
+        </dl>
+      </div>
+      <dl class="it-erros">
+        <dt>Pediu pra assinar plano</dt>
+        <dd>O Claude Code precisa de plano pago (Pro ou Max). No grátis não funciona.</dd>
+        <dt>Qualquer outro erro</dt>
+        <dd>Mande o print pro Claude do app (cartão 1). Ou traga pra sala.</dd>
+      </dl>
     </div>
   </article>
 </section>
@@ -884,6 +977,7 @@ l1:`Me entrevista sobre a minha empresa, uma pergunta por vez: produtos, regras 
 l2:`Com o que você já sabe de mim, quais três conectores (MCP) mais ajudam o meu negócio? Me diz o caminho pra ligar cada um.`,
 l3:`Agenda um resumo do meu e-mail pra toda segunda às 7h. Antes de salvar, me mostra como ficou.`,
 l4:`Com tudo o que eu te contei, quais três tarefas da minha semana você faria sozinho? Começa pela primeira agora e me chama só no fim.`,
+inst:"Quero instalar o Claude Code no terminal do meu computador e nunca usei terminal. Seja meu guia.\n\nComo você vai me guiar:\n- Português simples, frases curtas, como se eu tivesse 10 anos.\n- UM passo por vez. Depois de cada passo, pare e espere eu responder \"feito\" ou mandar um print. Nunca adiante o próximo passo.\n- Todo comando vem sozinho num bloco, pra eu copiar.\n- Quando eu mandar print, leia com calma e me diga exatamente o que clicar ou digitar.\n- Tudo que aparecer em inglês, traduza e diga qual tecla apertar.\n\nComece perguntando: Windows ou Mac? Se for Windows, pergunte se é 10 ou 11.\n\nO caminho é este, nesta ordem. Não pule nenhum:\n\n1. Abrir o terminal DENTRO da pasta \"Meu Claude\" (já criei essa pasta).\n   - Windows 11: botão direito na pasta › \"Abrir no Terminal\" (pode aparecer em inglês: \"Open in Terminal\").\n   - Windows 10: segurar Shift + botão direito na pasta › \"Abrir janela do PowerShell aqui\".\n   - Mac: Cmd + Espaço, digitar Terminal, Enter. Digitar cd e um espaço, arrastar a pasta Meu Claude pra janela, Enter.\n\n2. Conferir se estou no lugar certo. Me peça um print.\n   - Windows: a linha tem que começar com PS e terminar com Meu Claude>. Sem o PS, estou no Prompt de Comando: me mande digitar powershell e Enter.\n   - Mac: tem que aparecer Meu Claude antes do %.\n   - Se o nome da pasta não aparecer, volte ao passo 1.\n\n3. Colar o comando de instalação e Enter.\n   - Windows: irm https://claude.ai/install.ps1 | iex\n   - Mac: curl -fsSL https://claude.ai/install.sh | bash\n   Me avise que parece parado, mas está baixando. Acabou quando aparecer \"Claude Code successfully installed!\".\n\n4. Fechar TODAS as janelas do terminal (Mac: Cmd + Q). Abrir de novo do jeito do passo 1, na pasta Meu Claude. Sem isso o computador não acha o claude.\n\n5. Digitar claude e Enter.\n\n6. As telas em inglês do primeiro uso, uma por vez:\n   - \"Choose the text style\": é a cor. Enter.\n   - \"Select login method\": a 1ª opção, \"Claude account with subscription\". Enter.\n   - O navegador abre: entrar com a mesma conta do app do Claude e clicar em Authorize. Se aparecer um código, copiar e colar no terminal, em \"Paste code here\". Se o navegador não abrir, apertar c e colar o link no navegador.\n   - Se aparecer \"Login successful\" ou \"Press Enter to continue\": Enter.\n   - \"Security notes\": Enter.\n   - \"Accessing workspace / Is this a project you created or one you trust?\": ATENÇÃO, a opção marcada é \"No, exit\". Apertar a seta pra baixo até \"Yes, I trust this folder\" e depois Enter. Me avise que essa pergunta volta toda vez que eu abrir o claude numa pasta nova, e a resposta é sempre a mesma.\n\n7. Teste final: escrever \"oi, me responda em português\" e Enter. Ele respondeu? Acabou. Me dê parabéns e me lembre: pra sair é /exit; pra voltar é abrir o terminal na pasta Meu Claude e digitar claude.\n\nSe der erro:\n- \"'claude' não é reconhecido\" ou \"command not found: claude\": fechar TODAS as janelas e abrir de novo na pasta. Continuou? Windows, colar: $d = \"$env:USERPROFILE\\.local\\bin\"; $env:PATH = \"$d;$env:PATH\"; [Environment]::SetEnvironmentVariable('PATH', \"$([Environment]::GetEnvironmentVariable('PATH','User'));$d\", 'User'); claude --version\n  Mac, colar: echo 'export PATH=\"$HOME/.local/bin:$PATH\"' >> ~/.zshrc && source ~/.zshrc\n- \"'irm' não é reconhecido\": estou no Prompt de Comando. Digitar powershell, Enter, e colar o comando de novo.\n- \"Could not create SSL/TLS secure channel\" (Windows 10 antigo): [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://claude.ai/install.ps1 | iex\n- \"dyld\" ou \"built for Mac OS X 13.0\": o Mac é antigo demais. Me diga pra levar na imersão.\n- Pediu pra assinar plano: o Claude Code precisa de plano pago (Pro ou Max). No grátis não funciona.\n- A pergunta \"trust this folder\" aparece toda vez, até na mesma pasta: abri o terminal na pasta do meu usuário (C:\\Users\\meu-nome no Windows), fora da Meu Claude. Voltar ao passo 1.\n- Qualquer outro erro: me peça print e leia com calma antes de responder.\n\nNão instale nada além disso e não mude nada no computador sem me explicar antes.",
 mac:`curl -fsSL https://claude.ai/install.sh | bash`,
 win:`irm https://claude.ai/install.ps1 | iex`,
 ver:`claude --version`,
